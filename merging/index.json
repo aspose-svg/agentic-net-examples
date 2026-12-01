@@ -1,0 +1,370 @@
+{
+  "category": "merging",
+  "display_name": "Merging",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 14,
+  "generated": "2026-12-01",
+  "common_pattern": "Load → convert (image / PDF / XPS)",
+  "examples": [
+    {
+      "name": "combine-two-svg-renderings-into-a-single-pdfdevice-and-generate-a-pdf-cont-55490",
+      "file": "combine-two-svg-renderings-into-a-single-pdfdevice-and-generate-a-pdf-cont-55490/combine-two-svg-renderings-into-a-single-pdfdevice-and-generate-a-pdf-cont-55490.cs",
+      "task_id": 55490,
+      "task": "Combine two SVG renderings into a single PdfDevice and generate a PDF containing both graphics on separate pages; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "combine-two-svg-renderings-into-a-single-pdfdevice-and-generate-a-pdf-cont-55490/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "create-a-pdfdevice-load-three-svg-files-as-svgdocument-instances-render-ea-55492",
+      "file": "create-a-pdfdevice-load-three-svg-files-as-svgdocument-instances-render-ea-55492/create-a-pdfdevice-load-three-svg-files-as-svgdocument-instances-render-ea-55492.cs",
+      "task_id": 55492,
+      "task": "Create a PdfDevice, load three SVG files as SVGDocument instances, render each as a new page, and close device; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "create-a-pdfdevice-load-three-svg-files-as-svgdocument-instances-render-ea-55492/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "initialize-a-svgrenderer-load-three-svg-files-render-them-sequentially-to-55485",
+      "file": "initialize-a-svgrenderer-load-three-svg-files-render-them-sequentially-to-55485/initialize-a-svgrenderer-load-three-svg-files-render-them-sequentially-to-55485.cs",
+      "task_id": 55485,
+      "task": "Initialize a SvgRenderer, load three SVG files, render them sequentially to a PdfDevice, then close it; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "initialize-a-svgrenderer-load-three-svg-files-render-them-sequentially-to-55485/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "initialize-svgrenderer-load-five-svg-files-render-each-onto-a-pdfdevice-th-55494",
+      "file": "initialize-svgrenderer-load-five-svg-files-render-each-onto-a-pdfdevice-th-55494/initialize-svgrenderer-load-five-svg-files-render-each-onto-a-pdfdevice-th-55494.cs",
+      "task_id": 55494,
+      "task": "Initialize SvgRenderer, load five SVG files, render each onto a PdfDevice, then close device to produce PDF; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "initialize-svgrenderer-load-five-svg-files-render-each-onto-a-pdfdevice-th-55494/outputs/extra.svg",
+        "initialize-svgrenderer-load-five-svg-files-render-each-onto-a-pdfdevice-th-55494/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "initialize-svgrenderer-load-two-svg-files-render-them-onto-a-pdfdevice-and-55489",
+      "file": "initialize-svgrenderer-load-two-svg-files-render-them-onto-a-pdfdevice-and-55489/initialize-svgrenderer-load-two-svg-files-render-them-onto-a-pdfdevice-and-55489.cs",
+      "task_id": 55489,
+      "task": "Initialize SvgRenderer, load two SVG files, render them onto a PdfDevice, and close device to create two‑page PDF; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "initialize-svgrenderer-load-two-svg-files-render-them-onto-a-pdfdevice-and-55489/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486",
+      "file": "load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486/load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486.cs",
+      "task_id": 55486,
+      "task": "load five distinct SVG documents as SVGDocument instances, render each onto a PdfDevice, and finalize the PDF output; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486/outputs/extra.svg",
+        "load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486/outputs/extra2.svg",
+        "load-five-distinct-svg-documents-as-svgdocument-instances-render-each-onto-55486/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "load-five-svg-files-render-each-onto-a-pdfdevice-as-separate-pages-and-clo-55488",
+      "file": "load-five-svg-files-render-each-onto-a-pdfdevice-as-separate-pages-and-clo-55488/load-five-svg-files-render-each-onto-a-pdfdevice-as-separate-pages-and-clo-55488.cs",
+      "task_id": 55488,
+      "task": "Load five SVG files, render each onto a PdfDevice as separate pages, and close device to finalize PDF; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "load-five-svg-files-render-each-onto-a-pdfdevice-as-separate-pages-and-clo-55488/outputs/extra.svg",
+        "load-five-svg-files-render-each-onto-a-pdfdevice-as-separate-pages-and-clo-55488/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "load-four-svg-inputs-render-them-to-a-pdfdevice-as-separate-pages-and-clos-55493",
+      "file": "load-four-svg-inputs-render-them-to-a-pdfdevice-as-separate-pages-and-clos-55493/load-four-svg-inputs-render-them-to-a-pdfdevice-as-separate-pages-and-clos-55493.cs",
+      "task_id": 55493,
+      "task": "Load four SVG inputs, render them to a PdfDevice as separate pages, and close device to produce PDF; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "load-four-svg-inputs-render-them-to-a-pdfdevice-as-separate-pages-and-clos-55493/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "load-three-local-svg-documents-using-the-same-local-css-user-stylesheet-pa-54762",
+      "file": "load-three-local-svg-documents-using-the-same-local-css-user-stylesheet-pa-54762/load-three-local-svg-documents-using-the-same-local-css-user-stylesheet-pa-54762.cs",
+      "task_id": 54762,
+      "task": "Load three local SVG documents using the same local CSS user stylesheet, pass all three documents to SvgRenderer.Render with a PdfDevice, and save a three-page PDF.",
+      "outputs": [
+        "load-three-local-svg-documents-using-the-same-local-css-user-stylesheet-pa-54762/outputs/output.pdf",
+        "load-three-local-svg-documents-using-the-same-local-css-user-stylesheet-pa-54762/outputs/style.css"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "Aspose.Svg.Services",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761",
+      "file": "load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs",
+      "task_id": 54761,
+      "task": "Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.",
+      "outputs": [
+        "load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-create-a-pdf-55491",
+      "file": "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-create-a-pdf-55491/use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-create-a-pdf-55491.cs",
+      "task_id": 55491,
+      "task": "Use Renderer.Render with a PdfDevice to merge SVG content and create a PDF that maintains searchable text layers; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-create-a-pdf-55491/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-produce-a-se-55487",
+      "file": "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-produce-a-se-55487/use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-produce-a-se-55487.cs",
+      "task_id": 55487,
+      "task": "Use Renderer.Render with a PdfDevice to merge SVG content and produce a searchable PDF preserving vector graphics; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "use-renderer-render-with-a-pdfdevice-to-merge-svg-content-and-produce-a-se-55487/outputs/merged.pdf"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Pdf",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)",
+        "new PdfDevice(…)"
+      ]
+    },
+    {
+      "name": "use-svgrenderer-to-merge-svg-documents-and-export-the-combined-vector-outp-55495",
+      "file": "use-svgrenderer-to-merge-svg-documents-and-export-the-combined-vector-outp-55495/use-svgrenderer-to-merge-svg-documents-and-export-the-combined-vector-outp-55495.cs",
+      "task_id": 55495,
+      "task": "Use SvgRenderer to merge SVG documents and export the combined vector output directly to XPS format; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "use-svgrenderer-to-merge-svg-documents-and-export-the-combined-vector-outp-55495/outputs/merged.xps"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg",
+        "input.svgz"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Xps",
+        "System"
+      ],
+      "key_apis": [
+        "new SvgRenderer() + renderer.Render(device, …)"
+      ]
+    },
+    {
+      "name": "use-svgrenderer-to-merge-svg-files-and-export-the-result-as-an-xps-file-wh-55496",
+      "file": "use-svgrenderer-to-merge-svg-files-and-export-the-result-as-an-xps-file-wh-55496/use-svgrenderer-to-merge-svg-files-and-export-the-result-as-an-xps-file-wh-55496.cs",
+      "task_id": 55496,
+      "task": "Use SvgRenderer to merge SVG files and export the result as an XPS file while preserving vector quality; load each file as an SVGDocument, pass the documents together to SvgRenderer.Render, and dispose the output device after writing the local file.",
+      "outputs": [
+        "use-svgrenderer-to-merge-svg-files-and-export-the-result-as-an-xps-file-wh-55496/outputs/merged_output.xps"
+      ],
+      "inputs": [
+        "input.svg",
+        "shapes.svg",
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Rendering",
+        "Aspose.Svg.Rendering.Xps",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SvgRenderer() + renderer.Render(device, …)"
+      ]
+    }
+  ]
+}
