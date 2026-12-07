@@ -3,8 +3,8 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 835,
-  "total_categories": 9,
+  "total_examples": 866,
+  "total_categories": 10,
   "categories": [
     {
       "slug": "builders",
@@ -50,6 +50,11 @@
       "slug": "nodes",
       "display_name": "Nodes",
       "total": 84
+    },
+    {
+      "slug": "optimization",
+      "display_name": "Optimization",
+      "total": 31
     }
   ]
 }
