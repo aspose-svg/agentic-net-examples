@@ -1,0 +1,1664 @@
+{
+  "category": "builders",
+  "display_name": "Builders",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 75,
+  "generated": "2026-12-07",
+  "common_pattern": "Create → build with the Builder API → Save",
+  "examples": [
+    {
+      "name": "add-a-mask-definition-with-a-circle-using-adddefs-and-apply-it-to-another-54844",
+      "file": "add-a-mask-definition-with-a-circle-using-adddefs-and-apply-it-to-another-54844/add-a-mask-definition-with-a-circle-using-adddefs-and-apply-it-to-another-54844.cs",
+      "task_id": 54844,
+      "task": "Add a mask definition with a circle using AddDefs and apply it to another circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "add-a-mask-definition-with-a-circle-using-adddefs-and-apply-it-to-another-54844/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "add-a-text-element-using-addtext-then-apply-a-lambda-to-set-its-styles-bef-54878",
+      "file": "add-a-text-element-using-addtext-then-apply-a-lambda-to-set-its-styles-bef-54878/add-a-text-element-using-addtext-then-apply-a-lambda-to-set-its-styles-bef-54878.cs",
+      "task_id": 54878,
+      "task": "Add a text element using AddText, then apply a lambda to set its styles before saving the file; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "add-a-text-element-using-addtext-then-apply-a-lambda-to-set-its-styles-bef-54878/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "append-a-child-element-to-the-root-svg-using-appendchild-method-and-then-s-54889",
+      "file": "append-a-child-element-to-the-root-svg-using-appendchild-method-and-then-s-54889/append-a-child-element-to-the-root-svg-using-appendchild-method-and-then-s-54889.cs",
+      "task_id": 54889,
+      "task": "Append a child element to the root <svg> using AppendChild method and then Save the document.",
+      "outputs": [
+        "append-a-child-element-to-the-root-svg-using-appendchild-method-and-then-s-54889/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "append-a-newly-built-g-element-to-the-root-svg-using-appendchild-and-save",
+      "file": "append-a-newly-built-g-element-to-the-root-svg-using-appendchild-and-save/append-a-newly-built-g-element-to-the-root-svg-using-appendchild-and-save.cs",
+      "task_id": 54838,
+      "task": "Append a newly built <g> element to the root <svg> using AppendChild and save.",
+      "outputs": [
+        "append-a-newly-built-g-element-to-the-root-svg-using-appendchild-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "append-the-newly-created-circle-element-to-the-root-svg-element-and-then-b-54874",
+      "file": "append-the-newly-created-circle-element-to-the-root-svg-element-and-then-b-54874/append-the-newly-created-circle-element-to-the-root-svg-element-and-then-b-54874.cs",
+      "task_id": 54874,
+      "task": "Append the newly created <circle> element to the root <svg> element and then build the document; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "append-the-newly-created-circle-element-to-the-root-svg-element-and-then-b-54874/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "apply-a-lambda-to-assign-multiple-style-properties-to-a-polyline-element-t-54884",
+      "file": "apply-a-lambda-to-assign-multiple-style-properties-to-a-polyline-element-t-54884/apply-a-lambda-to-assign-multiple-style-properties-to-a-polyline-element-t-54884.cs",
+      "task_id": 54884,
+      "task": "Apply a lambda to assign multiple style properties to a <polyline> element, then append and save.",
+      "outputs": [
+        "apply-a-lambda-to-assign-multiple-style-properties-to-a-polyline-element-t-54884/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "apply-a-lambda-to-set-custom-attributes-on-a-circle-before-appending-to-ro-54897",
+      "file": "apply-a-lambda-to-set-custom-attributes-on-a-circle-before-appending-to-ro-54897/apply-a-lambda-to-set-custom-attributes-on-a-circle-before-appending-to-ro-54897.cs",
+      "task_id": 54897,
+      "task": "Apply a lambda to set custom attributes on a <circle> before appending to root and saving; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "apply-a-lambda-to-set-custom-attributes-on-a-circle-before-appending-to-ro-54897/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "build-a-filter-definition-containing-gaussian-blur-append-the-returned-fil-54860",
+      "file": "build-a-filter-definition-containing-gaussian-blur-append-the-returned-fil-54860/build-a-filter-definition-containing-gaussian-blur-append-the-returned-fil-54860.cs",
+      "task_id": 54860,
+      "task": "Build a filter definition containing Gaussian blur, append the returned filter to defs, reference it from a circle, and save SVG.",
+      "outputs": [
+        "build-a-filter-definition-containing-gaussian-blur-append-the-returned-fil-54860/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853",
+      "file": "build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853/build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853.cs",
+      "task_id": 54853,
+      "task": "Build a group with SVGGElementBuilder.Build(document), append the returned group to an existing SVG root, and save SVG.",
+      "outputs": [
+        "build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "build-a-mask-definition-inside-defs-reference-it-from-a-group-of-visible-s-54869",
+      "file": "build-a-mask-definition-inside-defs-reference-it-from-a-group-of-visible-s-54869/build-a-mask-definition-inside-defs-reference-it-from-a-group-of-visible-s-54869.cs",
+      "task_id": 54869,
+      "task": "Build a mask definition inside defs, reference it from a group of visible shapes, and save SVG.",
+      "outputs": [
+        "build-a-mask-definition-inside-defs-reference-it-from-a-group-of-visible-s-54869/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-a-polyline-with-points-using-its-element-builder-append-the-returned-54885",
+      "file": "build-a-polyline-with-points-using-its-element-builder-append-the-returned-54885/build-a-polyline-with-points-using-its-element-builder-append-the-returned-54885.cs",
+      "task_id": 54885,
+      "task": "Build a polyline with points using its element builder, append the returned element to an SVG root, and save the SVG document.",
+      "outputs": [
+        "build-a-polyline-with-points-using-its-element-builder-append-the-returned-54885/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "build-a-root-svg-element-add-a-defs-section-with-a-filter-and-save-use-ele-54846",
+      "file": "build-a-root-svg-element-add-a-defs-section-with-a-filter-and-save-use-ele-54846/build-a-root-svg-element-add-a-defs-section-with-a-filter-and-save-use-ele-54846.cs",
+      "task_id": 54846,
+      "task": "Build a root <svg> element, add a defs section with a filter, and save; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "build-a-root-svg-element-add-a-defs-section-with-a-filter-and-save-use-ele-54846/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-and-save-the-svg-document-after-configuring-attributes-for-all-added-54900",
+      "file": "build-and-save-the-svg-document-after-configuring-attributes-for-all-added-54900/build-and-save-the-svg-document-after-configuring-attributes-for-all-added-54900.cs",
+      "task_id": 54900,
+      "task": "Build and Save the SVG document after configuring attributes for all added elements using lambdas; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "build-and-save-the-svg-document-after-configuring-attributes-for-all-added-54900/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-the-document-after-modifying-multiple-existing-elements-with-their-r-54891",
+      "file": "build-the-document-after-modifying-multiple-existing-elements-with-their-r-54891/build-the-document-after-modifying-multiple-existing-elements-with-their-r-54891.cs",
+      "task_id": 54891,
+      "task": "Build the document after modifying multiple existing elements with their respective builders and save; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "build-the-document-after-modifying-multiple-existing-elements-with-their-r-54891/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "build-the-svg-document-after-chaining-multiple-element-builders-and-save-t-54882",
+      "file": "build-the-svg-document-after-chaining-multiple-element-builders-and-save-t-54882/build-the-svg-document-after-chaining-multiple-element-builders-and-save-t-54882.cs",
+      "task_id": 54882,
+      "task": "Build the SVG document after chaining multiple element builders and save the final output; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "build-the-svg-document-after-chaining-multiple-element-builders-and-save-t-54882/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "chain-builder-calls-to-create-nested-groups-of-elements-then-build-and-sav-54895",
+      "file": "chain-builder-calls-to-create-nested-groups-of-elements-then-build-and-sav-54895/chain-builder-calls-to-create-nested-groups-of-elements-then-build-and-sav-54895.cs",
+      "task_id": 54895,
+      "task": "Chain builder calls to create nested groups of elements, then Build and Save the SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "chain-builder-calls-to-create-nested-groups-of-elements-then-build-and-sav-54895/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "chain-multiple-builder-calls-to-create-a-circle-polyline-and-text-element-54881",
+      "file": "chain-multiple-builder-calls-to-create-a-circle-polyline-and-text-element-54881/chain-multiple-builder-calls-to-create-a-circle-polyline-and-text-element-54881.cs",
+      "task_id": 54881,
+      "task": "Chain multiple builder calls to create a <circle>, <polyline>, and text element within a single fluent statement; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "chain-multiple-builder-calls-to-create-a-circle-polyline-and-text-element-54881/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "configure-a-polyline-builder-s-attributes-with-a-lambda-expression-append-54876",
+      "file": "configure-a-polyline-builder-s-attributes-with-a-lambda-expression-append-54876/configure-a-polyline-builder-s-attributes-with-a-lambda-expression-append-54876.cs",
+      "task_id": 54876,
+      "task": "Configure a <polyline> builder's attributes with a lambda expression, append to root, and save the SVG.",
+      "outputs": [
+        "configure-a-polyline-builder-s-attributes-with-a-lambda-expression-append-54876/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-circle-element-set-custom-attributes-via-lambda-and-append-it-to-54892",
+      "file": "create-a-circle-element-set-custom-attributes-via-lambda-and-append-it-to-54892/create-a-circle-element-set-custom-attributes-via-lambda-and-append-it-to-54892.cs",
+      "task_id": 54892,
+      "task": "Create a <circle> element, set custom attributes via lambda, and append it to the root; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-circle-element-set-custom-attributes-via-lambda-and-append-it-to-54892/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save",
+      "file": "create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save/create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save.cs",
+      "task_id": 54873,
+      "task": "Create a <circle> element, set custom attributes via lambda, append to root, and save.",
+      "outputs": [
+        "create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-circle-element-with-a-builder-configure-its-attributes-and-append-54872",
+      "file": "create-a-circle-element-with-a-builder-configure-its-attributes-and-append-54872/create-a-circle-element-with-a-builder-configure-its-attributes-and-append-54872.cs",
+      "task_id": 54872,
+      "task": "Create a <circle> element with a builder, configure its attributes, and append it to the root <svg>; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-circle-element-with-a-builder-configure-its-attributes-and-append-54872/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "create-a-circle-element-with-a-single-fluent-call-and-save-the-svg-document",
+      "file": "create-a-circle-element-with-a-single-fluent-call-and-save-the-svg-document/create-a-circle-element-with-a-single-fluent-call-and-save-the-svg-document.cs",
+      "task_id": 54841,
+      "task": "Create a circle element with a single fluent call and save the SVG document.",
+      "outputs": [
+        "create-a-circle-element-with-a-single-fluent-call-and-save-the-svg-document/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-circle-mask-inside-the-root-defs-section-using-the-svg-builder-ap-54851",
+      "file": "create-a-circle-mask-inside-the-root-defs-section-using-the-svg-builder-ap-54851/create-a-circle-mask-inside-the-root-defs-section-using-the-svg-builder-ap-54851.cs",
+      "task_id": 54851,
+      "task": "Create a circle mask inside the root defs section using the SVG Builder API, reference it from a visible shape, and save SVG.",
+      "outputs": [
+        "create-a-circle-mask-inside-the-root-defs-section-using-the-svg-builder-ap-54851/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-circle-via-builder-configure-attributes-and-styles-with-a-lambda-54890",
+      "file": "create-a-circle-via-builder-configure-attributes-and-styles-with-a-lambda-54890/create-a-circle-via-builder-configure-attributes-and-styles-with-a-lambda-54890.cs",
+      "task_id": 54890,
+      "task": "Create a <circle> via builder, configure attributes and styles with a lambda, then build and save.",
+      "outputs": [
+        "create-a-circle-via-builder-configure-attributes-and-styles-with-a-lambda-54890/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-clippath-containing-a-circle-via-adddefs-and-use-it-to-clip-a-gro-54845",
+      "file": "create-a-clippath-containing-a-circle-via-adddefs-and-use-it-to-clip-a-gro-54845/create-a-clippath-containing-a-circle-via-adddefs-and-use-it-to-clip-a-gro-54845.cs",
+      "task_id": 54845,
+      "task": "Create a clipPath containing a circle via AddDefs and use it to clip a group; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-clippath-containing-a-circle-via-adddefs-and-use-it-to-clip-a-gro-54845/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-complex-svg-graphic-by-chaining-builders-for-shapes-lines-and-tex-54886",
+      "file": "create-a-complex-svg-graphic-by-chaining-builders-for-shapes-lines-and-tex-54886/create-a-complex-svg-graphic-by-chaining-builders-for-shapes-lines-and-tex-54886.cs",
+      "task_id": 54886,
+      "task": "Create a complex SVG graphic by chaining builders for shapes, lines, and text, then save it.",
+      "outputs": [
+        "create-a-complex-svg-graphic-by-chaining-builders-for-shapes-lines-and-tex-54886/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-group-element-using-addg-apply-a-rotation-transformation-and-appe-54836",
+      "file": "create-a-group-element-using-addg-apply-a-rotation-transformation-and-appe-54836/create-a-group-element-using-addg-apply-a-rotation-transformation-and-appe-54836.cs",
+      "task_id": 54836,
+      "task": "Create a group element using AddG, apply a rotation transformation, and append it to the root; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-group-element-using-addg-apply-a-rotation-transformation-and-appe-54836/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-group-using-addg-apply-scaling-then-add-a-filter-reference-to-a-c-54866",
+      "file": "create-a-group-using-addg-apply-scaling-then-add-a-filter-reference-to-a-c-54866/create-a-group-using-addg-apply-scaling-then-add-a-filter-reference-to-a-c-54866.cs",
+      "task_id": 54866,
+      "task": "Create a group using AddG, apply scaling, then add a filter reference to a child circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-group-using-addg-apply-scaling-then-add-a-filter-reference-to-a-c-54866/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-group-with-addg-apply-a-skewx-transform-through-the-builder-s-tra-54858",
+      "file": "create-a-group-with-addg-apply-a-skewx-transform-through-the-builder-s-tra-54858/create-a-group-with-addg-apply-a-skewx-transform-through-the-builder-s-tra-54858.cs",
+      "task_id": 54858,
+      "task": "Create a group with AddG, apply a skewX transform through the builder's transform configuration, add a circle, and save SVG.",
+      "outputs": [
+        "create-a-group-with-addg-apply-a-skewx-transform-through-the-builder-s-tra-54858/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-group-with-addg-apply-scaling-transformation-then-insert-a-circle-54849",
+      "file": "create-a-group-with-addg-apply-scaling-transformation-then-insert-a-circle-54849/create-a-group-with-addg-apply-scaling-transformation-then-insert-a-circle-54849.cs",
+      "task_id": 54849,
+      "task": "Create a group with AddG, apply scaling transformation, then insert a circle inside; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-group-with-addg-apply-scaling-transformation-then-insert-a-circle-54849/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-group-with-addg-apply-translation-then-modify-an-existing-circle-54862",
+      "file": "create-a-group-with-addg-apply-translation-then-modify-an-existing-circle-54862/create-a-group-with-addg-apply-translation-then-modify-an-existing-circle-54862.cs",
+      "task_id": 54862,
+      "task": "Create a group with AddG, apply translation, then modify an existing circle's radius via its builder; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-group-with-addg-apply-translation-then-modify-an-existing-circle-54862/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-nested-group-using-two-addg-calls-each-applying-different-transfo-54843",
+      "file": "create-a-nested-group-using-two-addg-calls-each-applying-different-transfo-54843/create-a-nested-group-using-two-addg-calls-each-applying-different-transfo-54843.cs",
+      "task_id": 54843,
+      "task": "Create a nested group using two AddG calls, each applying different transformations, then save.",
+      "outputs": [
+        "create-a-nested-group-using-two-addg-calls-each-applying-different-transfo-54843/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-polyline-element-set-custom-attributes-via-lambda-and-append-it-t-54899",
+      "file": "create-a-polyline-element-set-custom-attributes-via-lambda-and-append-it-t-54899/create-a-polyline-element-set-custom-attributes-via-lambda-and-append-it-t-54899.cs",
+      "task_id": 54899,
+      "task": "Create a <polyline> element, set custom attributes via lambda, and append it to the root; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-polyline-element-set-custom-attributes-via-lambda-and-append-it-t-54899/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-polyline-element-with-a-builder-define-its-attributes-and-append-54875",
+      "file": "create-a-polyline-element-with-a-builder-define-its-attributes-and-append-54875/create-a-polyline-element-with-a-builder-define-its-attributes-and-append-54875.cs",
+      "task_id": 54875,
+      "task": "Create a <polyline> element with a builder, define its attributes, and append it to the root <svg>; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "create-a-polyline-element-with-a-builder-define-its-attributes-and-append-54875/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-root-svg-element-using-svgsvgelementbuilder-and-save-the-svg-file-54832",
+      "file": "create-a-root-svg-element-using-svgsvgelementbuilder-and-save-the-svg-file-54832/create-a-root-svg-element-using-svgsvgelementbuilder-and-save-the-svg-file-54832.cs",
+      "task_id": 54832,
+      "task": "Create a root <svg> element using SVGSVGElementBuilder and save the SVG file; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "create-a-root-svg-element-using-svgsvgelementbuilder-and-save-the-svg-file-54832/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-an-svgdocument-call-svgsvgelementbuilder-build-document-to-construc-54839",
+      "file": "create-an-svgdocument-call-svgsvgelementbuilder-build-document-to-construc-54839/create-an-svgdocument-call-svgsvgelementbuilder-build-document-to-construc-54839.cs",
+      "task_id": 54839,
+      "task": "Create an SVGDocument, call SVGSVGElementBuilder.Build(document) to construct a root containing a circle, attach the returned element when needed, and save SVG.",
+      "outputs": [
+        "create-an-svgdocument-call-svgsvgelementbuilder-build-document-to-construc-54839/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-blur-filter-with-id-f11-in-defs-apply-it-to-a-visible-circle-rath-54870",
+      "file": "define-a-blur-filter-with-id-f11-in-defs-apply-it-to-a-visible-circle-rath-54870/define-a-blur-filter-with-id-f11-in-defs-apply-it-to-a-visible-circle-rath-54870.cs",
+      "task_id": 54870,
+      "task": "Define a blur filter with id f11 in defs, apply it to a visible circle rather than a clipPath definition, and save SVG.",
+      "outputs": [
+        "define-a-blur-filter-with-id-f11-in-defs-apply-it-to-a-visible-circle-rath-54870/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-clippath-with-id-clip1-using-adddefs-and-apply-it-to-a-group-elem-54854",
+      "file": "define-a-clippath-with-id-clip1-using-adddefs-and-apply-it-to-a-group-elem-54854/define-a-clippath-with-id-clip1-using-adddefs-and-apply-it-to-a-group-elem-54854.cs",
+      "task_id": 54854,
+      "task": "Define a clipPath with ID \"clip1\" using AddDefs and apply it to a group element; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-clippath-with-id-clip1-using-adddefs-and-apply-it-to-a-group-elem-54854/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-clippath-with-id-starclip-using-adddefs-and-apply-it-to-a-circle-54835",
+      "file": "define-a-clippath-with-id-starclip-using-adddefs-and-apply-it-to-a-circle-54835/define-a-clippath-with-id-starclip-using-adddefs-and-apply-it-to-a-circle-54835.cs",
+      "task_id": 54835,
+      "task": "Define a clipPath with ID \"starClip\" using AddDefs and apply it to a circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-clippath-with-id-starclip-using-adddefs-and-apply-it-to-a-circle-54835/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-filter-with-id-blurfilter-using-adddefs-and-add-it-to-the-documen-54833",
+      "file": "define-a-filter-with-id-blurfilter-using-adddefs-and-add-it-to-the-documen-54833/define-a-filter-with-id-blurfilter-using-adddefs-and-add-it-to-the-documen-54833.cs",
+      "task_id": 54833,
+      "task": "Define a filter with ID \"blurFilter\" using AddDefs and add it to the document; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-filter-with-id-blurfilter-using-adddefs-and-add-it-to-the-documen-54833/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-filter-with-id-glow-using-adddefs-and-apply-it-to-a-group-element-54857",
+      "file": "define-a-filter-with-id-glow-using-adddefs-and-apply-it-to-a-group-element-54857/define-a-filter-with-id-glow-using-adddefs-and-apply-it-to-a-group-element-54857.cs",
+      "task_id": 54857,
+      "task": "Define a filter with ID \"glow\" using AddDefs and apply it to a group element; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-filter-with-id-glow-using-adddefs-and-apply-it-to-a-group-element-54857/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-filter-with-id-shadow-using-adddefs-and-apply-it-to-a-circle-atta-54848",
+      "file": "define-a-filter-with-id-shadow-using-adddefs-and-apply-it-to-a-circle-atta-54848/define-a-filter-with-id-shadow-using-adddefs-and-apply-it-to-a-circle-atta-54848.cs",
+      "task_id": 54848,
+      "task": "Define a filter with ID \"shadow\" using AddDefs and apply it to a circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-filter-with-id-shadow-using-adddefs-and-apply-it-to-a-circle-atta-54848/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-mask-with-id-circlemask-using-adddefs-and-reference-it-from-a-cir-54834",
+      "file": "define-a-mask-with-id-circlemask-using-adddefs-and-reference-it-from-a-cir-54834/define-a-mask-with-id-circlemask-using-adddefs-and-reference-it-from-a-cir-54834.cs",
+      "task_id": 54834,
+      "task": "Define a mask with ID \"circleMask\" using AddDefs and reference it from a circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-mask-with-id-circlemask-using-adddefs-and-reference-it-from-a-cir-54834/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-mask-with-id-maskd-using-adddefs-and-apply-it-to-a-group-element-54867",
+      "file": "define-a-mask-with-id-maskd-using-adddefs-and-apply-it-to-a-group-element-54867/define-a-mask-with-id-maskd-using-adddefs-and-apply-it-to-a-group-element-54867.cs",
+      "task_id": 54867,
+      "task": "Define a mask with ID \"maskD\" using AddDefs and apply it to a group element; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-a-mask-with-id-maskd-using-adddefs-and-apply-it-to-a-group-element-54867/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-multiple-clippaths-with-unique-ids-using-adddefs-and-apply-each-to-54863",
+      "file": "define-multiple-clippaths-with-unique-ids-using-adddefs-and-apply-each-to-54863/define-multiple-clippaths-with-unique-ids-using-adddefs-and-apply-each-to-54863.cs",
+      "task_id": 54863,
+      "task": "Define multiple clipPaths with unique IDs using AddDefs and apply each to separate circles; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-multiple-clippaths-with-unique-ids-using-adddefs-and-apply-each-to-54863/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-multiple-filters-with-distinct-ids-using-adddefs-and-reference-each-54842",
+      "file": "define-multiple-filters-with-distinct-ids-using-adddefs-and-reference-each-54842/define-multiple-filters-with-distinct-ids-using-adddefs-and-reference-each-54842.cs",
+      "task_id": 54842,
+      "task": "Define multiple filters with distinct IDs using AddDefs and reference each from separate groups; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "define-multiple-filters-with-distinct-ids-using-adddefs-and-reference-each-54842/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file",
+      "file": "instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs",
+      "task_id": 54871,
+      "task": "Instantiate a new SVG document using the builder API and save it to a file.",
+      "outputs": [
+        "instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "instantiate-svggelementbuilder-add-a-circle-with-specific-id-and-save-the-54850",
+      "file": "instantiate-svggelementbuilder-add-a-circle-with-specific-id-and-save-the-54850/instantiate-svggelementbuilder-add-a-circle-with-specific-id-and-save-the-54850.cs",
+      "task_id": 54850,
+      "task": "Instantiate SVGGElementBuilder, add a circle with specific ID, and save the SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svggelementbuilder-add-a-circle-with-specific-id-and-save-the-54850/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "instantiate-svggelementbuilder-add-four-circles-with-ids-c15-to-c18-and-ex-54868",
+      "file": "instantiate-svggelementbuilder-add-four-circles-with-ids-c15-to-c18-and-ex-54868/instantiate-svggelementbuilder-add-four-circles-with-ids-c15-to-c18-and-ex-54868.cs",
+      "task_id": 54868,
+      "task": "Instantiate SVGGElementBuilder, add four circles with IDs \"c15\" to \"c18\", and export SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svggelementbuilder-add-four-circles-with-ids-c15-to-c18-and-ex-54868/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "instantiate-svggelementbuilder-add-three-circles-with-distinct-ids-and-exp-54859",
+      "file": "instantiate-svggelementbuilder-add-three-circles-with-distinct-ids-and-exp-54859/instantiate-svggelementbuilder-add-three-circles-with-distinct-ids-and-exp-54859.cs",
+      "task_id": 54859,
+      "task": "Instantiate SVGGElementBuilder, add three circles with distinct IDs, and export the SVG file; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svggelementbuilder-add-three-circles-with-distinct-ids-and-exp-54859/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "instantiate-svggelementbuilder-to-build-a-g-element-add-a-circle-child-and-54837",
+      "file": "instantiate-svggelementbuilder-to-build-a-g-element-add-a-circle-child-and-54837/instantiate-svggelementbuilder-to-build-a-g-element-add-a-circle-child-and-54837.cs",
+      "task_id": 54837,
+      "task": "Instantiate SVGGElementBuilder to build a <g> element, add a circle child, and save; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svggelementbuilder-to-build-a-g-element-add-a-circle-child-and-54837/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "instantiate-svgsvgelementbuilder-add-a-defs-block-containing-a-mask-and-sa-54855",
+      "file": "instantiate-svgsvgelementbuilder-add-a-defs-block-containing-a-mask-and-sa-54855/instantiate-svgsvgelementbuilder-add-a-defs-block-containing-a-mask-and-sa-54855.cs",
+      "task_id": 54855,
+      "task": "Instantiate SVGSVGElementBuilder, add a defs block containing a mask, and save the SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svgsvgelementbuilder-add-a-defs-block-containing-a-mask-and-sa-54855/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "instantiate-svgsvgelementbuilder-add-a-defs-block-with-two-filters-and-sav-54865",
+      "file": "instantiate-svgsvgelementbuilder-add-a-defs-block-with-two-filters-and-sav-54865/instantiate-svgsvgelementbuilder-add-a-defs-block-with-two-filters-and-sav-54865.cs",
+      "task_id": 54865,
+      "task": "Instantiate SVGSVGElementBuilder, add a defs block with two filters, and save the SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "instantiate-svgsvgelementbuilder-add-a-defs-block-with-two-filters-and-sav-54865/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "modify-an-existing-circle-element-s-radius-via-its-builder-and-save-the-up-54840",
+      "file": "modify-an-existing-circle-element-s-radius-via-its-builder-and-save-the-up-54840/modify-an-existing-circle-element-s-radius-via-its-builder-and-save-the-up-54840.cs",
+      "task_id": 54840,
+      "task": "Modify an existing circle element's radius via its builder and save the updated SVG.",
+      "outputs": [
+        "modify-an-existing-circle-element-s-radius-via-its-builder-and-save-the-up-54840/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "modify-an-existing-polyline-element-s-attributes-using-its-builder-and-reb-54894",
+      "file": "modify-an-existing-polyline-element-s-attributes-using-its-builder-and-reb-54894/modify-an-existing-polyline-element-s-attributes-using-its-builder-and-reb-54894.cs",
+      "task_id": 54894,
+      "task": "Modify an existing <polyline> element's attributes using its builder and rebuild the SVG document; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "modify-an-existing-polyline-element-s-attributes-using-its-builder-and-reb-54894/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "modify-an-existing-svgcircleelement-using-its-builder-adjust-its-attribute-54879",
+      "file": "modify-an-existing-svgcircleelement-using-its-builder-adjust-its-attribute-54879/modify-an-existing-svgcircleelement-using-its-builder-adjust-its-attribute-54879.cs",
+      "task_id": 54879,
+      "task": "Modify an existing SVGCircleElement using its builder, adjust its attributes, and rebuild the document; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "modify-an-existing-svgcircleelement-using-its-builder-adjust-its-attribute-54879/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "modify-the-position-of-an-existing-text-element-using-its-builder-and-rebu-54887",
+      "file": "modify-the-position-of-an-existing-text-element-using-its-builder-and-rebu-54887/modify-the-position-of-an-existing-text-element-using-its-builder-and-rebu-54887.cs",
+      "task_id": 54887,
+      "task": "Modify the position of an existing text element using its builder and rebuild the SVG; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "modify-the-position-of-an-existing-text-element-using-its-builder-and-rebu-54887/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "update-attributes-of-an-existing-svgcircleelement-through-its-builder-and-54880",
+      "file": "update-attributes-of-an-existing-svgcircleelement-through-its-builder-and-54880/update-attributes-of-an-existing-svgcircleelement-through-its-builder-and-54880.cs",
+      "task_id": 54880,
+      "task": "Update attributes of an existing SVGCircleElement through its builder and save the changes.",
+      "outputs": [
+        "update-attributes-of-an-existing-svgcircleelement-through-its-builder-and-54880/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "update-the-text-content-of-an-existing-text-element-using-its-builder-and-54898",
+      "file": "update-the-text-content-of-an-existing-text-element-using-its-builder-and-54898/update-the-text-content-of-an-existing-text-element-using-its-builder-and-54898.cs",
+      "task_id": 54898,
+      "task": "Update the text content of an existing text element using its builder and then Save the file.",
+      "outputs": [
+        "update-the-text-content-of-an-existing-text-element-using-its-builder-and-54898/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "use-adddefs-to-create-a-filter-with-id-blur-and-apply-it-to-a-group-elemen-54864",
+      "file": "use-adddefs-to-create-a-filter-with-id-blur-and-apply-it-to-a-group-elemen-54864/use-adddefs-to-create-a-filter-with-id-blur-and-apply-it-to-a-group-elemen-54864.cs",
+      "task_id": 54864,
+      "task": "Use AddDefs to create a filter with ID \"blur\" and apply it to a group element; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "use-adddefs-to-create-a-filter-with-id-blur-and-apply-it-to-a-group-elemen-54864/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-adddefs-to-define-a-mask-with-id-maska-containing-a-circle-and-referen-54861",
+      "file": "use-adddefs-to-define-a-mask-with-id-maska-containing-a-circle-and-referen-54861/use-adddefs-to-define-a-mask-with-id-maska-containing-a-circle-and-referen-54861.cs",
+      "task_id": 54861,
+      "task": "Use AddDefs to define a mask with ID \"maskA\" containing a circle and reference it; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "use-adddefs-to-define-a-mask-with-id-maska-containing-a-circle-and-referen-54861/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-addg-to-create-a-group-apply-translation-then-add-a-mask-reference-to-54852",
+      "file": "use-addg-to-create-a-group-apply-translation-then-add-a-mask-reference-to-54852/use-addg-to-create-a-group-apply-translation-then-add-a-mask-reference-to-54852.cs",
+      "task_id": 54852,
+      "task": "Use AddG to create a group, apply translation, then add a mask reference to a circle; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "use-addg-to-create-a-group-apply-translation-then-add-a-mask-reference-to-54852/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-addtext-method-to-add-a-text-element-with-content-and-position-to-the-54877",
+      "file": "use-addtext-method-to-add-a-text-element-with-content-and-position-to-the-54877/use-addtext-method-to-add-a-text-element-with-content-and-position-to-the-54877.cs",
+      "task_id": 54877,
+      "task": "Use AddText method to add a text element with content and position to the SVG; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "use-addtext-method-to-add-a-text-element-with-content-and-position-to-the-54877/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-addtext-to-place-a-label-at-specific-coordinates-then-configure-its-st-54893",
+      "file": "use-addtext-to-place-a-label-at-specific-coordinates-then-configure-its-st-54893/use-addtext-to-place-a-label-at-specific-coordinates-then-configure-its-st-54893.cs",
+      "task_id": 54893,
+      "task": "Use AddText to place a label at specific coordinates, then configure its style with a lambda; attach the constructed elements and save a local SVG document.",
+      "outputs": [
+        "use-addtext-to-place-a-label-at-specific-coordinates-then-configure-its-st-54893/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-svgelementbuilder-base-class-to-set-common-attributes-for-a-new-circle-54883",
+      "file": "use-svgelementbuilder-base-class-to-set-common-attributes-for-a-new-circle-54883/use-svgelementbuilder-base-class-to-set-common-attributes-for-a-new-circle-54883.cs",
+      "task_id": 54883,
+      "task": "Use SVGElementBuilder base class to set common attributes for a new <circle>, append it, and save; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "use-svgelementbuilder-base-class-to-set-common-attributes-for-a-new-circle-54883/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "use-svggelementbuilder-to-construct-a-group-add-two-circles-and-export-the-54847",
+      "file": "use-svggelementbuilder-to-construct-a-group-add-two-circles-and-export-the-54847/use-svggelementbuilder-to-construct-a-group-add-two-circles-and-export-the-54847.cs",
+      "task_id": 54847,
+      "task": "Use SVGGElementBuilder to construct a group, add two circles, and export the SVG; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "use-svggelementbuilder-to-construct-a-group-add-two-circles-and-export-the-54847/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-svgsvgelementbuilder-to-set-a-custom-attribute-via-lambda-before-addin-54888",
+      "file": "use-svgsvgelementbuilder-to-set-a-custom-attribute-via-lambda-before-addin-54888/use-svgsvgelementbuilder-to-set-a-custom-attribute-via-lambda-before-addin-54888.cs",
+      "task_id": 54888,
+      "task": "Use SVGSVGElementBuilder to set a custom attribute via lambda before adding child elements; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "use-svgsvgelementbuilder-to-set-a-custom-attribute-via-lambda-before-addin-54888/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "use-the-builder-api-to-create-multiple-circles-and-polylines-then-save-the-54701",
+      "file": "use-the-builder-api-to-create-multiple-circles-and-polylines-then-save-the-54701/use-the-builder-api-to-create-multiple-circles-and-polylines-then-save-the-54701.cs",
+      "task_id": 54701,
+      "task": "Use the builder API to create multiple circles and polylines, then save the SVG to a zip archive; implement the documented custom ResourceHandler using System.IO.Compression and package the SVG with local resources.",
+      "outputs": [
+        "use-the-builder-api-to-create-multiple-circles-and-polylines-then-save-the-54701/outputs/output.zip"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.Drawing",
+        "System.IO",
+        "System.IO.Compression"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-builder-api-to-generate-a-group-of-circles-and-save-the-svg-to-a-m-54711",
+      "file": "use-the-builder-api-to-generate-a-group-of-circles-and-save-the-svg-to-a-m-54711/use-the-builder-api-to-generate-a-group-of-circles-and-save-the-svg-to-a-m-54711.cs",
+      "task_id": 54711,
+      "task": "Use the builder API to generate a group of circles and save the SVG to a memory stream; write the resulting stream bytes to a local SVG file.",
+      "outputs": [
+        "use-the-builder-api-to-generate-a-group-of-circles-and-save-the-svg-to-a-m-54711/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.Drawing",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-fluent-builder-api-to-instantiate-a-new-svg-document-add-elements-54896",
+      "file": "use-the-fluent-builder-api-to-instantiate-a-new-svg-document-add-elements-54896/use-the-fluent-builder-api-to-instantiate-a-new-svg-document-add-elements-54896.cs",
+      "task_id": 54896,
+      "task": "Use the fluent Builder API to instantiate a new SVG document, add elements, and Save it; use element-builder Build(document), attach returned children to the SVG root, and save the document.",
+      "outputs": [
+        "use-the-fluent-builder-api-to-instantiate-a-new-svg-document-add-elements-54896/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-simplified-fluent-call-to-create-a-circle-element-with-id-c1-and-save",
+      "file": "use-the-simplified-fluent-call-to-create-a-circle-element-with-id-c1-and-save/use-the-simplified-fluent-call-to-create-a-circle-element-with-id-c1-and-save.cs",
+      "task_id": 54856,
+      "task": "Use the simplified fluent call to create a circle element with ID \"c1\" and save.",
+      "outputs": [
+        "use-the-simplified-fluent-call-to-create-a-circle-element-with-id-c1-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-build-a-group-containing-multiple-shapes-and-sa-54679",
+      "file": "use-the-svg-builder-api-to-build-a-group-containing-multiple-shapes-and-sa-54679/use-the-svg-builder-api-to-build-a-group-containing-multiple-shapes-and-sa-54679.cs",
+      "task_id": 54679,
+      "task": "Use the SVG Builder API to build a group containing multiple shapes and save as builder_group.svg.",
+      "outputs": [
+        "use-the-svg-builder-api-to-build-a-group-containing-multiple-shapes-and-sa-54679/outputs/builder_group.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-construct-a-rectangle-with-a-solid-fill-and-sav-54676",
+      "file": "use-the-svg-builder-api-to-construct-a-rectangle-with-a-solid-fill-and-sav-54676/use-the-svg-builder-api-to-construct-a-rectangle-with-a-solid-fill-and-sav-54676.cs",
+      "task_id": 54676,
+      "task": "Use the SVG Builder API to construct a rectangle with a solid fill and save as builder_rect.svg.",
+      "outputs": [
+        "use-the-svg-builder-api-to-construct-a-rectangle-with-a-solid-fill-and-sav-54676/outputs/builder_rect.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-define-symbols-in-a-defs-section-and-reference-54685",
+      "file": "use-the-svg-builder-api-to-define-symbols-in-a-defs-section-and-reference-54685/use-the-svg-builder-api-to-define-symbols-in-a-defs-section-and-reference-54685.cs",
+      "task_id": 54685,
+      "task": "Use the SVG Builder API to define symbols in a defs section and reference them, then save.",
+      "outputs": [
+        "use-the-svg-builder-api-to-define-symbols-in-a-defs-section-and-reference-54685/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-embed-a-raster-image-into-an-svg-document-and-save",
+      "file": "use-the-svg-builder-api-to-embed-a-raster-image-into-an-svg-document-and-save/use-the-svg-builder-api-to-embed-a-raster-image-into-an-svg-document-and-save.cs",
+      "task_id": 54686,
+      "task": "Use the SVG Builder API to embed a raster image into an SVG document and save.",
+      "outputs": [
+        "use-the-svg-builder-api-to-embed-a-raster-image-into-an-svg-document-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "image.png"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    }
+  ]
+}
