@@ -1,0 +1,6 @@
+
+                <svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'>
+                    <rect width='400' height='300' fill='lightblue' />
+                    <circle cx='200' cy='150' r='80' class='season' />
+                    <text x='200' y='260' text-anchor='middle'>Spring</text>
+                </svg>
