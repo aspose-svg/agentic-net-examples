@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 204
-categories: 3
+total_examples: 521
+categories: 4
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 204 in 3 categories |
+| Examples | 521 in 4 categories |
 
 ## Persona
 
@@ -88,17 +88,27 @@ The most used verified corrections across all categories:
 
 | API | Example |
 |-----|---------|
-| `new SVGDocument("input.svg")` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
+| `new SVGDocument("input.svg")` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
 | `new SVGDocument()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
-| `document.Save(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
+| `document.Save(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
 | `new SVGSVGElementBuilder()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
-| `new SVGSaveOptions { VectorizeText = true }` | [Configure IUserAgentService.FontsSettings.SetFontsLookupFolder before loading a local SVG, outline its text with SVGSaveOptions.VectorizeText, and save SVG.](configuration/configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979/configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979.cs) |
+| `Converter.ConvertSVG(…)` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
+| `new ImageSaveOptions(…)` | [Load a .svgz file with SVGDocument and render it directly to PNG, saving as output.png.](conversion/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492.cs) |
+| `new PdfSaveOptions(…)` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
+| `new XpsSaveOptions(…)` | [Load an SVG document from a file and convert it to XPS format, saving as output.xps.](conversion/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673.cs) |
+| `new SVGSaveOptions { VectorizeText = true }` | [Load an SVG, append a &lt;style&gt; element defining baseline shift and export to PDF; first save the outlined document with SVGSaveOptions.VectorizeText, then render the outlined document to a local PDF file.](conversion/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092.cs) |
+| `new ImageVectorizer(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
+| `SVGOptimizer.Optimize(…)` | [Load an SVG file, edit markup to collapse whitespace, optimize the document, and save the result as SVGZ; use documented SVGOptimizer options for cleanup and SVGDocument.Save with SVGSaveFormat.SVGZ for compression.](conversion/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755.cs) |
+| `new SvgRenderer() + renderer.Render(device, …)` | [Load a .svgz file with SVGDocument and render it directly to JPG, saving as output.jpg.](conversion/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-jpg-saving-as-54493/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-jpg-saving-as-54493.cs) |
+| `new ImageDevice(…)` | [Load SVGZ file and render it to PNG using RenderTo with ImageDevice, then save the image.](conversion/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431.cs) |
+| `new PdfDevice(…)` | [Load a local SVG document, configure page dimensions in PdfRenderingOptions, construct a PdfDevice with those options, call SVGDocument.RenderTo(device), and save the PDF.](conversion/load-a-local-svg-document-configure-page-dimensions-in-pdfrenderingoptions-54368/load-a-local-svg-document-configure-page-dimensions-in-pdfrenderingoptions-54368.cs) |
 | `document.QuerySelectorAll(…)` | [Load an SVG, select gradient stop children inside defs, update their stop-color attributes, and save.](colors/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196.cs) |
+| `document.GetElementById(…)` | [Apply inline style to a group element, then convert the SVG to PNG with the updated styling applied; save the resulting artifact to a local file.](conversion/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035.cs) |
 | `document.Evaluate(…) (XPath)` | [Load a local SVG file, use XPath "//rect[@id='background']" to change fill to "#FFFFFF", and save.](colors/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs) |
-| `document.CreateElementNS(…)` | [Load an SVG, create &lt;rect&gt; element with width 100, height 50, and stroke color #123456, then save.](colors/load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125/load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125.cs) |
+| `document.CreateElementNS(…)` | [Load an SVG file, apply global CSS rules, then convert to PDF with configurable save options, and save the PDF.](conversion/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993.cs) |
 | `element.SetAttribute(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
 | `element.Style.SetProperty(…)` | [Load an SVG, change stroke color of all &lt;polyline&gt; elements to the named color blue, then save.](colors/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106.cs) |
-| `new Configuration()` | [Configure IUserAgentService.FontsSettings.SetFontsLookupFolder before loading a local SVG, outline its text with SVGSaveOptions.VectorizeText, and save SVG.](configuration/configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979/configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979.cs) |
+| `new Configuration()` | [Load an SVG document, configure resource loading to use a local image folder, convert to PNG, and save.](conversion/load-an-svg-document-configure-resource-loading-to-use-a-local-image-folde-54760/load-an-svg-document-configure-resource-loading-to-use-a-local-image-folde-54760.cs) |
 
 ## Categories
 
@@ -107,6 +117,7 @@ The most used verified corrections across all categories:
 | [Builders](builders/) | 75 | building SVG documents in code with the fluent SVG Builder API (SVGSVGElementBuilder and the element builders) |
 | [Colors](colors/) | 126 | reading, converting and changing colors of SVG elements |
 | [Configuration](configuration/) | 3 | configuring the environment SVG documents load and render in (Configuration, services, sandboxing and user-agent settings) |
+| [Conversion](conversion/) | 317 | converting and rendering SVG to raster images, PDF and XPS, and vectorizing raster images to SVG |
 
 ## Sample Input Files
 
@@ -124,4 +135,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 204 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 521 examples · Updated 2026-12-07*
