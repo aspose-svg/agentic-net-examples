@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <rect id="r1" data-status="old" width="50" height="50" fill="red" />
+  <circle id="c1" cx="100" cy="100" r="30" fill="blue" />
+  <g id="g1" data-status="group">
+    <path d="M10 10 H 90 V 90 H 10 Z" data-status="path" />
+  </g>
+</svg>

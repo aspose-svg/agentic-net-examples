@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <rect id="r1" class="icon" x="10" y="10" width="50" height="50" fill="red"/>
+  <circle id="c1" class="icon" cx="100" cy="100" r="30" fill="green"/>
+  <path id="p1" d="M150 0 L150 50" stroke="blue"/>
+  <text id="t1" class="icon" x="10" y="180" font-size="16">Icon</text>
+</svg>
