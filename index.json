@@ -3,8 +3,8 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 589,
-  "total_categories": 5,
+  "total_examples": 686,
+  "total_categories": 6,
   "categories": [
     {
       "slug": "builders",
@@ -30,6 +30,11 @@
       "slug": "documents",
       "display_name": "Documents",
       "total": 68
+    },
+    {
+      "slug": "filters",
+      "display_name": "Filters",
+      "total": 97
     }
   ]
 }

@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 589
-categories: 5
+total_examples: 686
+categories: 6
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 589 in 5 categories |
+| Examples | 686 in 6 categories |
 
 ## Persona
 
@@ -119,6 +119,7 @@ The most used verified corrections across all categories:
 | [Configuration](configuration/) | 3 | configuring the environment SVG documents load and render in (Configuration, services, sandboxing and user-agent settings) |
 | [Conversion](conversion/) | 317 | converting and rendering SVG to raster images, PDF and XPS, and vectorizing raster images to SVG |
 | [Documents](documents/) | 68 | loading, saving and managing SVG documents and their external resources |
+| [Filters](filters/) | 97 | applying SVG filter effects such as blur, shadows, lighting and color matrices |
 
 ## Sample Input Files
 
@@ -136,4 +137,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 589 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 686 examples · Updated 2026-12-07*
