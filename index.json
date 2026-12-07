@@ -3,8 +3,8 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 737,
-  "total_categories": 7,
+  "total_examples": 751,
+  "total_categories": 8,
   "categories": [
     {
       "slug": "builders",
@@ -40,6 +40,11 @@
       "slug": "gradients",
       "display_name": "Gradients",
       "total": 51
+    },
+    {
+      "slug": "merging",
+      "display_name": "Merging",
+      "total": 14
     }
   ]
 }
