@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text>
+    <path id="p1" class="curve" d="M 10 50 Q 50 10 90 50" stroke="black"/>
+    <path id="p2" d="M0 0 L20 20" stroke="black"/>
+    <circle cx="50" cy="50" r="20" class="curve" fill="red"/>
+</svg>

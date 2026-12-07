@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <rect id="r1" x="10" y="10" width="50" height="50" fill="red" data-status="active"/>
+  <circle id="c1" cx="100" cy="50" r="30" fill="green"/>
+  <ellipse id="e1" cx="150" cy="150" rx="20" ry="10" fill="blue" data-status="inactive"/>
+  <g id="g1" data-status="active">
+    <line x1="0" y1="0" x2="200" y2="200" stroke="black"/>
+  </g>
+</svg>

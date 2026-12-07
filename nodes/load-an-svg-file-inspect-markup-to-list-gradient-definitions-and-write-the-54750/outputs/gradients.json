@@ -1,0 +1,10 @@
+[
+  {
+    "Id": "linearGradient1",
+    "Type": "linear"
+  },
+  {
+    "Id": "radialGradient1",
+    "Type": "radial"
+  }
+]

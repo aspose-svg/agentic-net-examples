@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 751
-categories: 8
+total_examples: 835
+categories: 9
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 751 in 8 categories |
+| Examples | 835 in 9 categories |
 
 ## Persona
 
@@ -122,6 +122,7 @@ The most used verified corrections across all categories:
 | [Filters](filters/) | 97 | applying SVG filter effects such as blur, shadows, lighting and color matrices |
 | [Gradients](gradients/) | 51 | creating and editing linear and radial gradients |
 | [Merging](merging/) | 14 | combining several SVG documents into one output |
+| [Nodes](nodes/) | 84 | navigating and editing the SVG DOM: elements, attributes, CSS selectors and XPath |
 
 ## Sample Input Files
 
@@ -139,4 +140,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 751 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 835 examples · Updated 2026-12-07*

@@ -1,0 +1,1969 @@
+{
+  "category": "nodes",
+  "display_name": "Nodes",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 84,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "load-a-local-svg-file-extract-all-element-ids-and-write-them-to-ids-json",
+      "file": "load-a-local-svg-file-extract-all-element-ids-and-write-them-to-ids-json/load-a-local-svg-file-extract-all-element-ids-and-write-them-to-ids-json.cs",
+      "task_id": 54660,
+      "task": "Load a local SVG file, extract all element IDs and write them to ids.json.",
+      "outputs": [
+        "load-a-local-svg-file-extract-all-element-ids-and-write-them-to-ids-json/outputs/ids.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-extract-metadata-element-content-and-write-to-metadata-xml",
+      "file": "load-a-local-svg-file-extract-metadata-element-content-and-write-to-metadata-xml/load-a-local-svg-file-extract-metadata-element-content-and-write-to-metadata-xml.cs",
+      "task_id": 54662,
+      "task": "Load a local SVG file, extract metadata element content and write to metadata.xml.",
+      "outputs": [
+        "load-a-local-svg-file-extract-metadata-element-content-and-write-to-metadata-xml/outputs/metadata.xml",
+        "load-a-local-svg-file-extract-metadata-element-content-and-write-to-metadata-xml/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-locate-a-node-using-xpath-set-its-stroke-width-attri-54642",
+      "file": "load-a-local-svg-file-locate-a-node-using-xpath-set-its-stroke-width-attri-54642/load-a-local-svg-file-locate-a-node-using-xpath-set-its-stroke-width-attri-54642.cs",
+      "task_id": 54642,
+      "task": "Load a local SVG file, locate a node using XPath, set its stroke-width attribute, and save.",
+      "outputs": [
+        "load-a-local-svg-file-locate-a-node-using-xpath-set-its-stroke-width-attri-54642/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-navigate-to-a-group-node-insert-a-new-child-element-54646",
+      "file": "load-a-local-svg-file-navigate-to-a-group-node-insert-a-new-child-element-54646/load-a-local-svg-file-navigate-to-a-group-node-insert-a-new-child-element-54646.cs",
+      "task_id": 54646,
+      "task": "Load a local SVG file, navigate to a group node, insert a new child element, and save.",
+      "outputs": [
+        "load-a-local-svg-file-navigate-to-a-group-node-insert-a-new-child-element-54646/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-select-all-elements-with-class-icon-combine-them-int-54667",
+      "file": "load-a-local-svg-file-select-all-elements-with-class-icon-combine-them-int-54667/load-a-local-svg-file-select-all-elements-with-class-icon-combine-them-int-54667.cs",
+      "task_id": 54667,
+      "task": "Load a local SVG file, select all elements with class \"icon\", combine them into a new SVG, and save as icons.svg.",
+      "outputs": [
+        "load-a-local-svg-file-select-all-elements-with-class-icon-combine-them-int-54667/outputs/icons.svg",
+        "load-a-local-svg-file-select-all-elements-with-class-icon-combine-them-int-54667/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-select-an-element-with-queryselector-change-its-fill-54640",
+      "file": "load-a-local-svg-file-select-an-element-with-queryselector-change-its-fill-54640/load-a-local-svg-file-select-an-element-with-queryselector-change-its-fill-54640.cs",
+      "task_id": 54640,
+      "task": "Load a local SVG file, select an element with QuerySelector, change its fill attribute, and save.",
+      "outputs": [
+        "load-a-local-svg-file-select-an-element-with-queryselector-change-its-fill-54640/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-select-multiple-elements-with-queryselectorall-updat-54641",
+      "file": "load-a-local-svg-file-select-multiple-elements-with-queryselectorall-updat-54641/load-a-local-svg-file-select-multiple-elements-with-queryselectorall-updat-54641.cs",
+      "task_id": 54641,
+      "task": "Load a local SVG file, select multiple elements with QuerySelectorAll, update their opacity, and save.",
+      "outputs": [
+        "load-a-local-svg-file-select-multiple-elements-with-queryselectorall-updat-54641/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-use-xpath-to-remove-all-comment-nodes-and-save",
+      "file": "load-a-local-svg-file-use-xpath-to-remove-all-comment-nodes-and-save/load-a-local-svg-file-use-xpath-to-remove-all-comment-nodes-and-save.cs",
+      "task_id": 54649,
+      "task": "Load a local SVG file, use XPath to remove all comment nodes, and save.",
+      "outputs": [
+        "load-a-local-svg-file-use-xpath-to-remove-all-comment-nodes-and-save/outputs/cleaned.svg",
+        "load-a-local-svg-file-use-xpath-to-remove-all-comment-nodes-and-save/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-find-path1-by-id-and-set-its-d-to-m-10-10-l-90-90-and-sav-54778",
+      "file": "load-a-local-svg-find-path1-by-id-and-set-its-d-to-m-10-10-l-90-90-and-sav-54778/load-a-local-svg-find-path1-by-id-and-set-its-d-to-m-10-10-l-90-90-and-sav-54778.cs",
+      "task_id": 54778,
+      "task": "Load a local SVG, find path1 by ID and set its d to M 10 10 L 90 90, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-find-path1-by-id-and-set-its-d-to-m-10-10-l-90-90-and-sav-54778/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-iterate-rectangles-with-a-custom-nodefilter-and-double-th-54812",
+      "file": "load-a-local-svg-iterate-rectangles-with-a-custom-nodefilter-and-double-th-54812/load-a-local-svg-iterate-rectangles-with-a-custom-nodefilter-and-double-th-54812.cs",
+      "task_id": 54812,
+      "task": "Load a local SVG, iterate rectangles with a custom NodeFilter and double their width and height, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-iterate-rectangles-with-a-custom-nodefilter-and-double-th-54812/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-circle-of-c-54825",
+      "file": "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-circle-of-c-54825/load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-circle-of-c-54825.cs",
+      "task_id": 54825,
+      "task": "Load a local SVG, replace a group's InnerHTML with a namespaced circle of cx 50, cy 50, r 20 and blue fill, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-circle-of-c-54825/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-rectangle-o-54823",
+      "file": "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-rectangle-o-54823/load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-rectangle-o-54823.cs",
+      "task_id": 54823,
+      "task": "Load a local SVG, replace a group's InnerHTML with a namespaced rectangle of width 80, height 40 and red fill, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-replace-a-group-s-innerhtml-with-a-namespaced-rectangle-o-54823/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-replace-defs-innerhtml-with-a-lineargradient-retaining-id-54824",
+      "file": "load-a-local-svg-replace-defs-innerhtml-with-a-lineargradient-retaining-id-54824/load-a-local-svg-replace-defs-innerhtml-with-a-lineargradient-retaining-id-54824.cs",
+      "task_id": 54824,
+      "task": "Load a local SVG, replace defs InnerHTML with a linearGradient retaining id grad1 and red/blue stops at 0 and 1; retain other referenced definitions, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-replace-defs-innerhtml-with-a-lineargradient-retaining-id-54824/outputs/input.svg",
+        "load-a-local-svg-replace-defs-innerhtml-with-a-lineargradient-retaining-id-54824/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-replace-path1-with-a-new-path-retaining-its-id-and-using-54781",
+      "file": "load-a-local-svg-replace-path1-with-a-new-path-retaining-its-id-and-using-54781/load-a-local-svg-replace-path1-with-a-new-path-retaining-its-id-and-using-54781.cs",
+      "task_id": 54781,
+      "task": "Load a local SVG, replace path1 with a new path retaining its ID and using d M 10 10 L 90 90, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-replace-path1-with-a-new-path-retaining-its-id-and-using-54781/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-replace-the-first-desc-text-with-updated-illustration-usi-54777",
+      "file": "load-a-local-svg-replace-the-first-desc-text-with-updated-illustration-usi-54777/load-a-local-svg-replace-the-first-desc-text-with-updated-illustration-usi-54777.cs",
+      "task_id": 54777,
+      "task": "Load a local SVG, replace the first desc text with \"Updated illustration\" using INodeIterator, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-replace-the-first-desc-text-with-updated-illustration-usi-54777/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-select-old-elements-and-replace-only-the-old-class-token-54791",
+      "file": "load-a-local-svg-select-old-elements-and-replace-only-the-old-class-token-54791/load-a-local-svg-select-old-elements-and-replace-only-the-old-class-token-54791.cs",
+      "task_id": 54791,
+      "task": "Load a local SVG, select .old elements and replace only the old class token with new, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-select-old-elements-and-replace-only-the-old-class-token-54791/outputs/source.svg",
+        "load-a-local-svg-select-old-elements-and-replace-only-the-old-class-token-54791/outputs/updated.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-select-path-curve-elements-and-set-their-d-to-m-10-50-q-5-54780",
+      "file": "load-a-local-svg-select-path-curve-elements-and-set-their-d-to-m-10-50-q-5-54780/load-a-local-svg-select-path-curve-elements-and-set-their-d-to-m-10-50-q-5-54780.cs",
+      "task_id": 54780,
+      "task": "Load a local SVG, select path.curve elements and set their d to M 10 50 Q 50 10 90 50, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-select-path-curve-elements-and-set-their-d-to-m-10-50-q-5-54780/outputs/source.svg",
+        "load-a-local-svg-select-path-curve-elements-and-set-their-d-to-m-10-50-q-5-54780/outputs/updated.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-select-wave-and-set-its-d-to-m-10-50-q-50-10-90-50-and-sa-54779",
+      "file": "load-a-local-svg-select-wave-and-set-its-d-to-m-10-50-q-50-10-90-50-and-sa-54779/load-a-local-svg-select-wave-and-set-its-d-to-m-10-50-q-50-10-90-50-and-sa-54779.cs",
+      "task_id": 54779,
+      "task": "Load a local SVG, select #wave and set its d to M 10 50 Q 50 10 90 50, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-select-wave-and-set-its-d-to-m-10-50-q-50-10-90-50-and-sa-54779/outputs/input.svg",
+        "load-a-local-svg-select-wave-and-set-its-d-to-m-10-50-q-50-10-90-50-and-sa-54779/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-set-root-width-to-400-and-height-to-300-and-save-the-upda-54774",
+      "file": "load-a-local-svg-set-root-width-to-400-and-height-to-300-and-save-the-upda-54774/load-a-local-svg-set-root-width-to-400-and-height-to-300-and-save-the-upda-54774.cs",
+      "task_id": 54774,
+      "task": "Load a local SVG, set root width to 400 and height to 300, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-set-root-width-to-400-and-height-to-300-and-save-the-upda-54774/outputs/updated.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "shapes.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-set-the-root-viewbox-to-0-0-400-300-and-save-the-updated-svg",
+      "file": "load-a-local-svg-set-the-root-viewbox-to-0-0-400-300-and-save-the-updated-svg/load-a-local-svg-set-the-root-viewbox-to-0-0-400-300-and-save-the-updated-svg.cs",
+      "task_id": 54772,
+      "task": "Load a local SVG, set the root viewBox to 0 0 400 300, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-set-the-root-viewbox-to-0-0-400-300-and-save-the-updated-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "shapes.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-set-the-title-text-to-updated-diagram-and-save-the-updated-svg",
+      "file": "load-a-local-svg-set-the-title-text-to-updated-diagram-and-save-the-updated-svg/load-a-local-svg-set-the-title-text-to-updated-diagram-and-save-the-updated-svg.cs",
+      "task_id": 54790,
+      "task": "Load a local SVG, set the title text to \"Updated diagram\", and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-set-the-title-text-to-updated-diagram-and-save-the-updated-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-document-extract-all-font-family-attributes-and-write-them-to-54751",
+      "file": "load-an-svg-document-extract-all-font-family-attributes-and-write-them-to-54751/load-an-svg-document-extract-all-font-family-attributes-and-write-them-to-54751.cs",
+      "task_id": 54751,
+      "task": "Load an SVG document, extract all font-family attributes, and write them to a JSON file.",
+      "outputs": [
+        "load-an-svg-document-extract-all-font-family-attributes-and-write-them-to-54751/outputs/font-families.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-document-inspect-markup-to-count-path-elements-and-write-the-c-54748",
+      "file": "load-an-svg-document-inspect-markup-to-count-path-elements-and-write-the-c-54748/load-an-svg-document-inspect-markup-to-count-path-elements-and-write-the-c-54748.cs",
+      "task_id": 54748,
+      "task": "Load an SVG document, inspect markup to count path elements, and write the count into a JSON file.",
+      "outputs": [
+        "load-an-svg-document-inspect-markup-to-count-path-elements-and-write-the-c-54748/outputs/path-count.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-document-inspect-markup-to-extract-metadata-attributes-and-exp-54749",
+      "file": "load-an-svg-document-inspect-markup-to-extract-metadata-attributes-and-exp-54749/load-an-svg-document-inspect-markup-to-extract-metadata-attributes-and-exp-54749.cs",
+      "task_id": 54749,
+      "task": "Load an SVG document, inspect markup to extract metadata attributes, and export them to a CSV file.",
+      "outputs": [
+        "load-an-svg-document-inspect-markup-to-extract-metadata-attributes-and-exp-54749/outputs/metadata.csv"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-document-inspect-markup-to-list-embedded-image-uris-and-write-54746",
+      "file": "load-an-svg-document-inspect-markup-to-list-embedded-image-uris-and-write-54746/load-an-svg-document-inspect-markup-to-list-embedded-image-uris-and-write-54746.cs",
+      "task_id": 54746,
+      "task": "Load an SVG document, inspect markup to list embedded image URIs, and write them to a text file.",
+      "outputs": [
+        "load-an-svg-document-inspect-markup-to-list-embedded-image-uris-and-write-54746/outputs/image-uris.txt",
+        "load-an-svg-document-inspect-markup-to-list-embedded-image-uris-and-write-54746/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "image.png"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-document-select-elements-using-the-css-selector-highlight-set-54764",
+      "file": "load-an-svg-document-select-elements-using-the-css-selector-highlight-set-54764/load-an-svg-document-select-elements-using-the-css-selector-highlight-set-54764.cs",
+      "task_id": 54764,
+      "task": "Load an SVG document, select elements using the CSS selector \".highlight\", set stroke-width to 2, then save.",
+      "outputs": [
+        "load-an-svg-document-select-elements-using-the-css-selector-highlight-set-54764/outputs/output.svg",
+        "load-an-svg-document-select-elements-using-the-css-selector-highlight-set-54764/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-attributes-of-all-rect-elements-using-the-css-selector-re-54769",
+      "file": "load-an-svg-edit-attributes-of-all-rect-elements-using-the-css-selector-re-54769/load-an-svg-edit-attributes-of-all-rect-elements-using-the-css-selector-re-54769.cs",
+      "task_id": 54769,
+      "task": "Load an SVG, edit attributes of all <rect> elements using the CSS selector \"rect\", and save the document.",
+      "outputs": [
+        "load-an-svg-edit-attributes-of-all-rect-elements-using-the-css-selector-re-54769/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-the-transform-attribute-of-a-g-element-selected-via-css-s-54773",
+      "file": "load-an-svg-edit-the-transform-attribute-of-a-g-element-selected-via-css-s-54773/load-an-svg-edit-the-transform-attribute-of-a-g-element-selected-via-css-s-54773.cs",
+      "task_id": 54773,
+      "task": "Load an SVG, edit the transform attribute of a <g> element selected via CSS selector \"#group1\", and save.",
+      "outputs": [
+        "load-an-svg-edit-the-transform-attribute-of-a-g-element-selected-via-css-s-54773/outputs/input.svg",
+        "load-an-svg-edit-the-transform-attribute-of-a-g-element-selected-via-css-s-54773/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-evaluate-xpath-svg-svg-svg-defs-svg-style-delete-that-node-and-54818",
+      "file": "load-an-svg-evaluate-xpath-svg-svg-svg-defs-svg-style-delete-that-node-and-54818/load-an-svg-evaluate-xpath-svg-svg-svg-defs-svg-style-delete-that-node-and-54818.cs",
+      "task_id": 54818,
+      "task": "Load an SVG, evaluate XPath \"//svg:svg/svg:defs/svg:style\", delete that node, and save the result; resolve the SVG namespace explicitly for XPath selection.",
+      "outputs": [
+        "load-an-svg-evaluate-xpath-svg-svg-svg-defs-svg-style-delete-that-node-and-54818/outputs/output.svg",
+        "load-an-svg-evaluate-xpath-svg-svg-svg-defs-svg-style-delete-that-node-and-54818/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-a-list-of-element-tag-names-using-nodefilter-and-write-54809",
+      "file": "load-an-svg-extract-a-list-of-element-tag-names-using-nodefilter-and-write-54809/load-an-svg-extract-a-list-of-element-tag-names-using-nodefilter-and-write-54809.cs",
+      "task_id": 54809,
+      "task": "Load an SVG, extract a list of element tag names using NodeFilter, and write them to a JSON file.",
+      "outputs": [
+        "load-an-svg-extract-a-list-of-element-tag-names-using-nodefilter-and-write-54809/outputs/tags.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-ids-of-all-path-elements-using-xpath-write-them-to-a-c-54806",
+      "file": "load-an-svg-extract-ids-of-all-path-elements-using-xpath-write-them-to-a-c-54806/load-an-svg-extract-ids-of-all-path-elements-using-xpath-write-them-to-a-c-54806.cs",
+      "task_id": 54806,
+      "task": "Load an SVG, extract IDs of all <path> elements using XPath, write them to a CSV file; resolve the SVG namespace explicitly for XPath selection.",
+      "outputs": [
+        "load-an-svg-extract-ids-of-all-path-elements-using-xpath-write-them-to-a-c-54806/outputs/paths.csv"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Evaluate(…) (XPath)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-the-ids-of-all-elements-selected-by-xpath-id-and-write-54805",
+      "file": "load-an-svg-extract-the-ids-of-all-elements-selected-by-xpath-id-and-write-54805/load-an-svg-extract-the-ids-of-all-elements-selected-by-xpath-id-and-write-54805.cs",
+      "task_id": 54805,
+      "task": "Load an SVG, extract the IDs of all elements selected by XPath \"//@id\", and write them to a CSV file; resolve the SVG namespace explicitly for XPath selection.",
+      "outputs": [
+        "load-an-svg-extract-the-ids-of-all-elements-selected-by-xpath-id-and-write-54805/outputs/ids.csv"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Evaluate(…) (XPath)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-the-innerhtml-of-each-symbol-element-concatenate-them-54802",
+      "file": "load-an-svg-extract-the-innerhtml-of-each-symbol-element-concatenate-them-54802/load-an-svg-extract-the-innerhtml-of-each-symbol-element-concatenate-them-54802.cs",
+      "task_id": 54802,
+      "task": "Load an SVG, extract the InnerHTML of each <symbol> element, concatenate them into a sprite sheet file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-extract-the-innerhtml-of-each-symbol-element-concatenate-them-54802/outputs/source.svg",
+        "load-an-svg-extract-the-innerhtml-of-each-symbol-element-concatenate-them-54802/outputs/sprite.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-the-outerhtml-of-all-path-elements-write-them-to-a-sep-54804",
+      "file": "load-an-svg-extract-the-outerhtml-of-all-path-elements-write-them-to-a-sep-54804/load-an-svg-extract-the-outerhtml-of-all-path-elements-write-them-to-a-sep-54804.cs",
+      "task_id": 54804,
+      "task": "Load an SVG, extract the OuterHTML of all <path> elements, write them to a separate SVG file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-extract-the-outerhtml-of-all-path-elements-write-them-to-a-sep-54804/outputs/paths_extracted.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-the-outerhtml-of-each-symbol-element-concatenate-them-54803",
+      "file": "load-an-svg-extract-the-outerhtml-of-each-symbol-element-concatenate-them-54803/load-an-svg-extract-the-outerhtml-of-each-symbol-element-concatenate-them-54803.cs",
+      "task_id": 54803,
+      "task": "Load an SVG, extract the OuterHTML of each <symbol> element, concatenate them, and write to a file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-extract-the-outerhtml-of-each-symbol-element-concatenate-them-54803/outputs/input.svg",
+        "load-an-svg-extract-the-outerhtml-of-each-symbol-element-concatenate-them-54803/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-evaluate-the-xpath-rect-id-target-set-fill-to-00aaff-and-54765",
+      "file": "load-an-svg-file-evaluate-the-xpath-rect-id-target-set-fill-to-00aaff-and-54765/load-an-svg-file-evaluate-the-xpath-rect-id-target-set-fill-to-00aaff-and-54765.cs",
+      "task_id": 54765,
+      "task": "Load an SVG file, evaluate the XPath \"//rect[@id='target']\", set fill to #00AAFF, and save the result; resolve the SVG namespace explicitly for XPath selection.",
+      "outputs": [
+        "load-an-svg-file-evaluate-the-xpath-rect-id-target-set-fill-to-00aaff-and-54765/outputs/output.svg",
+        "load-an-svg-file-evaluate-the-xpath-rect-id-target-set-fill-to-00aaff-and-54765/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-find-all-circle-elements-by-tag-name-set-fill-to-336699-a-54763",
+      "file": "load-an-svg-file-find-all-circle-elements-by-tag-name-set-fill-to-336699-a-54763/load-an-svg-file-find-all-circle-elements-by-tag-name-set-fill-to-336699-a-54763.cs",
+      "task_id": 54763,
+      "task": "Load an SVG file, find all <circle> elements by tag name, set fill to #336699, and save.",
+      "outputs": [
+        "load-an-svg-file-find-all-circle-elements-by-tag-name-set-fill-to-336699-a-54763/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-inspect-markup-to-extract-style-definitions-and-save-the-54747",
+      "file": "load-an-svg-file-inspect-markup-to-extract-style-definitions-and-save-the-54747/load-an-svg-file-inspect-markup-to-extract-style-definitions-and-save-the-54747.cs",
+      "task_id": 54747,
+      "task": "Load an SVG file, inspect markup to extract style definitions, and save the CSS as a separate file.",
+      "outputs": [
+        "load-an-svg-file-inspect-markup-to-extract-style-definitions-and-save-the-54747/outputs/styles.css"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-inspect-markup-to-list-gradient-definitions-and-write-the-54750",
+      "file": "load-an-svg-file-inspect-markup-to-list-gradient-definitions-and-write-the-54750/load-an-svg-file-inspect-markup-to-list-gradient-definitions-and-write-the-54750.cs",
+      "task_id": 54750,
+      "task": "Load an SVG file, inspect markup to list gradient definitions, and write the list to a JSON file.",
+      "outputs": [
+        "load-an-svg-file-inspect-markup-to-list-gradient-definitions-and-write-the-54750/outputs/gradients.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-find-all-text-elements-by-tag-name-set-fill-to-336699-and-save-54767",
+      "file": "load-an-svg-find-all-text-elements-by-tag-name-set-fill-to-336699-and-save-54767/load-an-svg-find-all-text-elements-by-tag-name-set-fill-to-336699-and-save-54767.cs",
+      "task_id": 54767,
+      "task": "Load an SVG, find all <text> elements by tag name, set fill to #336699, and save the modified document.",
+      "outputs": [
+        "load-an-svg-find-all-text-elements-by-tag-name-set-fill-to-336699-and-save-54767/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-find-group1-by-id-set-its-opacity-to-0-6-and-save-the-svg",
+      "file": "load-an-svg-find-group1-by-id-set-its-opacity-to-0-6-and-save-the-svg/load-an-svg-find-group1-by-id-set-its-opacity-to-0-6-and-save-the-svg.cs",
+      "task_id": 54786,
+      "task": "Load an SVG, find group1 by ID, set its opacity to 0.6, and save the SVG.",
+      "outputs": [
+        "load-an-svg-find-group1-by-id-set-its-opacity-to-0-6-and-save-the-svg/outputs/output.svg",
+        "load-an-svg-find-group1-by-id-set-its-opacity-to-0-6-and-save-the-svg/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-iterate-all-group-elements-by-tag-name-add-class-layer-and-sav-54788",
+      "file": "load-an-svg-iterate-all-group-elements-by-tag-name-add-class-layer-and-sav-54788/load-an-svg-iterate-all-group-elements-by-tag-name-add-class-layer-and-sav-54788.cs",
+      "task_id": 54788,
+      "task": "Load an SVG, iterate all group elements by tag name, add class layer, and save the SVG.",
+      "outputs": [
+        "load-an-svg-iterate-all-group-elements-by-tag-name-add-class-layer-and-sav-54788/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-iterate-circle-elements-with-a-custom-nodefilter-multiply-each-54813",
+      "file": "load-an-svg-iterate-circle-elements-with-a-custom-nodefilter-multiply-each-54813/load-an-svg-iterate-circle-elements-with-a-custom-nodefilter-multiply-each-54813.cs",
+      "task_id": 54813,
+      "task": "Load an SVG, iterate circle elements with a custom NodeFilter, multiply each r attribute by 1.5, and save.",
+      "outputs": [
+        "load-an-svg-iterate-circle-elements-with-a-custom-nodefilter-multiply-each-54813/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-iterate-line-elements-with-a-custom-nodefilter-extend-x2-and-y-54814",
+      "file": "load-an-svg-iterate-line-elements-with-a-custom-nodefilter-extend-x2-and-y-54814/load-an-svg-iterate-line-elements-with-a-custom-nodefilter-extend-x2-and-y-54814.cs",
+      "task_id": 54814,
+      "task": "Load an SVG, iterate line elements with a custom NodeFilter, extend x2 and y2 to double each line's length about x1 and y1, and save.",
+      "outputs": [
+        "load-an-svg-iterate-line-elements-with-a-custom-nodefilter-extend-x2-and-y-54814/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-iterate-over-all-text-nodes-using-a-custom-nodefilter-convert-54815",
+      "file": "load-an-svg-iterate-over-all-text-nodes-using-a-custom-nodefilter-convert-54815/load-an-svg-iterate-over-all-text-nodes-using-a-custom-nodefilter-convert-54815.cs",
+      "task_id": 54815,
+      "task": "Load an SVG, iterate over all <text> nodes using a custom NodeFilter, convert their content to uppercase, and save.",
+      "outputs": [
+        "load-an-svg-iterate-over-all-text-nodes-using-a-custom-nodefilter-convert-54815/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-move-the-content-of-each-text-element-into-a-tspan-child-while-54831",
+      "file": "load-an-svg-move-the-content-of-each-text-element-into-a-tspan-child-while-54831/load-an-svg-move-the-content-of-each-text-element-into-a-tspan-child-while-54831.cs",
+      "task_id": 54831,
+      "task": "Load an SVG, move the content of each text element into a tspan child while retaining the parent text element, and save.",
+      "outputs": [
+        "load-an-svg-move-the-content-of-each-text-element-into-a-tspan-child-while-54831/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-read-the-innerhtml-of-a-defs-element-and-export-it-to-a-separa-54799",
+      "file": "load-an-svg-read-the-innerhtml-of-a-defs-element-and-export-it-to-a-separa-54799/load-an-svg-read-the-innerhtml-of-a-defs-element-and-export-it-to-a-separa-54799.cs",
+      "task_id": 54799,
+      "task": "Load an SVG, read the InnerHTML of a <defs> element, and export it to a separate SVG fragment file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-read-the-innerhtml-of-a-defs-element-and-export-it-to-a-separa-54799/outputs/defs_fragment.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-read-the-innerhtml-of-a-foreignobject-element-and-export-it-to-54801",
+      "file": "load-an-svg-read-the-innerhtml-of-a-foreignobject-element-and-export-it-to-54801/load-an-svg-read-the-innerhtml-of-a-foreignobject-element-and-export-it-to-54801.cs",
+      "task_id": 54801,
+      "task": "Load an SVG, read the InnerHTML of a <foreignObject> element, and export it to an HTML file.",
+      "outputs": [
+        "load-an-svg-read-the-innerhtml-of-a-foreignobject-element-and-export-it-to-54801/outputs/output.html",
+        "load-an-svg-read-the-innerhtml-of-a-foreignobject-element-and-export-it-to-54801/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-read-the-innerhtml-of-a-symbol-element-and-export-it-to-a-sepa-54798",
+      "file": "load-an-svg-read-the-innerhtml-of-a-symbol-element-and-export-it-to-a-sepa-54798/load-an-svg-read-the-innerhtml-of-a-symbol-element-and-export-it-to-a-sepa-54798.cs",
+      "task_id": 54798,
+      "task": "Load an SVG, read the InnerHTML of a <symbol> element, and export it to a separate SVG file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-read-the-innerhtml-of-a-symbol-element-and-export-it-to-a-sepa-54798/outputs/symbol_extracted.svg",
+        "load-an-svg-read-the-innerhtml-of-a-symbol-element-and-export-it-to-a-sepa-54798/outputs/symbol_source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-read-the-innerhtml-of-the-defs-section-and-store-it-in-a-json-54800",
+      "file": "load-an-svg-read-the-innerhtml-of-the-defs-section-and-store-it-in-a-json-54800/load-an-svg-read-the-innerhtml-of-the-defs-section-and-store-it-in-a-json-54800.cs",
+      "task_id": 54800,
+      "task": "Load an SVG, read the InnerHTML of the <defs> section, and store it in a JSON configuration file.",
+      "outputs": [
+        "load-an-svg-read-the-innerhtml-of-the-defs-section-and-store-it-in-a-json-54800/outputs/defs.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-read-the-innerhtml-of-the-first-svg-element-and-store-it-in-a-54797",
+      "file": "load-an-svg-read-the-innerhtml-of-the-first-svg-element-and-store-it-in-a-54797/load-an-svg-read-the-innerhtml-of-the-first-svg-element-and-store-it-in-a-54797.cs",
+      "task_id": 54797,
+      "task": "Load an SVG, read the InnerHTML of the first <svg> element, and store it in a SVG snippet file; wrap extracted content in a namespaced SVG root and copy required definitions so the output is a complete SVG document.",
+      "outputs": [
+        "load-an-svg-read-the-innerhtml-of-the-first-svg-element-and-store-it-in-a-54797/outputs/snippet.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-read-the-outerhtml-of-a-path-element-and-store-it-in-a-json-file",
+      "file": "load-an-svg-read-the-outerhtml-of-a-path-element-and-store-it-in-a-json-file/load-an-svg-read-the-outerhtml-of-a-path-element-and-store-it-in-a-json-file.cs",
+      "task_id": 54796,
+      "task": "Load an SVG, read the OuterHTML of a <path> element, and store it in a JSON file.",
+      "outputs": [
+        "load-an-svg-read-the-outerhtml-of-a-path-element-and-store-it-in-a-json-file/outputs/path.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-read-the-outerhtml-of-the-document-root-element-and-write-it-t-54794",
+      "file": "load-an-svg-read-the-outerhtml-of-the-document-root-element-and-write-it-t-54794/load-an-svg-read-the-outerhtml-of-the-document-root-element-and-write-it-t-54794.cs",
+      "task_id": 54794,
+      "task": "Load an SVG, read the OuterHTML of the document root element, and write it to a text file.",
+      "outputs": [
+        "load-an-svg-read-the-outerhtml-of-the-document-root-element-and-write-it-t-54794/outputs/output.txt"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-read-the-outerhtml-of-the-first-g-element-and-store-it-in-an-h-54795",
+      "file": "load-an-svg-read-the-outerhtml-of-the-first-g-element-and-store-it-in-an-h-54795/load-an-svg-read-the-outerhtml-of-the-first-g-element-and-store-it-in-an-h-54795.cs",
+      "task_id": 54795,
+      "task": "Load an SVG, read the OuterHTML of the first <g> element, and store it in an HTML file.",
+      "outputs": [
+        "load-an-svg-read-the-outerhtml-of-the-first-g-element-and-store-it-in-an-h-54795/outputs/output.html"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-read-the-outerhtml-of-the-root-svg-element-embed-it-into-an-ht-54793",
+      "file": "load-an-svg-read-the-outerhtml-of-the-root-svg-element-embed-it-into-an-ht-54793/load-an-svg-read-the-outerhtml-of-the-root-svg-element-embed-it-into-an-ht-54793.cs",
+      "task_id": 54793,
+      "task": "Load an SVG, read the OuterHTML of the root <svg> element, embed it into an HTML template, and save.",
+      "outputs": [
+        "load-an-svg-read-the-outerhtml-of-the-root-svg-element-embed-it-into-an-ht-54793/outputs/output.html"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-remove-all-comment-nodes-using-inodeiterator-with-a-filter-and-54819",
+      "file": "load-an-svg-remove-all-comment-nodes-using-inodeiterator-with-a-filter-and-54819/load-an-svg-remove-all-comment-nodes-using-inodeiterator-with-a-filter-and-54819.cs",
+      "task_id": 54819,
+      "task": "Load an SVG, remove all comment nodes using INodeIterator with a filter, and save the cleaned SVG.",
+      "outputs": [
+        "load-an-svg-remove-all-comment-nodes-using-inodeiterator-with-a-filter-and-54819/outputs/cleaned.svg",
+        "load-an-svg-remove-all-comment-nodes-using-inodeiterator-with-a-filter-and-54819/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-remove-all-empty-g-groups-using-inodeiterator-with-a-filter-and-save",
+      "file": "load-an-svg-remove-all-empty-g-groups-using-inodeiterator-with-a-filter-and-save/load-an-svg-remove-all-empty-g-groups-using-inodeiterator-with-a-filter-and-save.cs",
+      "task_id": 54820,
+      "task": "Load an SVG, remove all empty <g> groups using INodeIterator with a filter, and save.",
+      "outputs": [
+        "load-an-svg-remove-all-empty-g-groups-using-inodeiterator-with-a-filter-and-save/outputs/output.svg",
+        "load-an-svg-remove-all-empty-g-groups-using-inodeiterator-with-a-filter-and-save/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-a-specific-circle-node-with-a-rect-node-using-node-rep-54782",
+      "file": "load-an-svg-replace-a-specific-circle-node-with-a-rect-node-using-node-rep-54782/load-an-svg-replace-a-specific-circle-node-with-a-rect-node-using-node-rep-54782.cs",
+      "task_id": 54782,
+      "task": "Load an SVG, replace a specific <circle> node with a <rect> node using node replacement, and save the file.",
+      "outputs": [
+        "load-an-svg-replace-a-specific-circle-node-with-a-rect-node-using-node-rep-54782/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-all-circle-elements-with-ellipse-elements-using-css-se-54783",
+      "file": "load-an-svg-replace-all-circle-elements-with-ellipse-elements-using-css-se-54783/load-an-svg-replace-all-circle-elements-with-ellipse-elements-using-css-se-54783.cs",
+      "task_id": 54783,
+      "task": "Load an SVG, replace all <circle> elements with <ellipse> elements using CSS selector \"circle\", and save the output.",
+      "outputs": [
+        "load-an-svg-replace-all-circle-elements-with-ellipse-elements-using-css-se-54783/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-each-circle-with-a-rect-of-equivalent-bounding-box-usi-54784",
+      "file": "load-an-svg-replace-each-circle-with-a-rect-of-equivalent-bounding-box-usi-54784/load-an-svg-replace-each-circle-with-a-rect-of-equivalent-bounding-box-usi-54784.cs",
+      "task_id": 54784,
+      "task": "Load an SVG, replace each <circle> with a <rect> of equivalent bounding box using NodeFilter, and save.",
+      "outputs": [
+        "load-an-svg-replace-each-circle-with-a-rect-of-equivalent-bounding-box-usi-54784/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-each-rect-with-a-circle-of-equivalent-area-using-nodef-54785",
+      "file": "load-an-svg-replace-each-rect-with-a-circle-of-equivalent-area-using-nodef-54785/load-an-svg-replace-each-rect-with-a-circle-of-equivalent-area-using-nodef-54785.cs",
+      "task_id": 54785,
+      "task": "Load an SVG, replace each <rect> with a <circle> of equivalent area using NodeFilter, and save.",
+      "outputs": [
+        "load-an-svg-replace-each-rect-with-a-circle-of-equivalent-area-using-nodef-54785/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-a-text-element-with-queryselector-set-font-size-to-18-a-54775",
+      "file": "load-an-svg-select-a-text-element-with-queryselector-set-font-size-to-18-a-54775/load-an-svg-select-a-text-element-with-queryselector-set-font-size-to-18-a-54775.cs",
+      "task_id": 54775,
+      "task": "Load an SVG, select a text element with QuerySelector, set font-size to 18, and save the SVG.",
+      "outputs": [
+        "load-an-svg-select-a-text-element-with-queryselector-set-font-size-to-18-a-54775/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-all-elements-with-css-selector-remove-their-data-status-54821",
+      "file": "load-an-svg-select-all-elements-with-css-selector-remove-their-data-status-54821/load-an-svg-select-all-elements-with-css-selector-remove-their-data-status-54821.cs",
+      "task_id": 54821,
+      "task": "Load an SVG, select all elements with CSS selector *, remove their data-status attribute, and save.",
+      "outputs": [
+        "load-an-svg-select-all-elements-with-css-selector-remove-their-data-status-54821/outputs/output.svg",
+        "load-an-svg-select-all-elements-with-css-selector-remove-their-data-status-54821/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-elements-using-queryselector-title-set-font-size-to-20-54768",
+      "file": "load-an-svg-select-elements-using-queryselector-title-set-font-size-to-20-54768/load-an-svg-select-elements-using-queryselector-title-set-font-size-to-20-54768.cs",
+      "task_id": 54768,
+      "task": "Load an SVG, select elements using QuerySelector(\".title\"), set font-size to 20, and save the result.",
+      "outputs": [
+        "load-an-svg-select-elements-using-queryselector-title-set-font-size-to-20-54768/outputs/output.svg",
+        "load-an-svg-select-elements-using-queryselector-title-set-font-size-to-20-54768/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-elements-with-class-old-style-remove-their-style-attrib-54822",
+      "file": "load-an-svg-select-elements-with-class-old-style-remove-their-style-attrib-54822/load-an-svg-select-elements-with-class-old-style-remove-their-style-attrib-54822.cs",
+      "task_id": 54822,
+      "task": "Load an SVG, select elements with class old-style, remove their style attribute, and save.",
+      "outputs": [
+        "load-an-svg-select-elements-with-class-old-style-remove-their-style-attrib-54822/outputs/output.svg",
+        "load-an-svg-select-elements-with-class-old-style-remove-their-style-attrib-54822/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-elements-with-class-transparent-set-fill-opacity-to-0-4-54792",
+      "file": "load-an-svg-select-elements-with-class-transparent-set-fill-opacity-to-0-4-54792/load-an-svg-select-elements-with-class-transparent-set-fill-opacity-to-0-4-54792.cs",
+      "task_id": 54792,
+      "task": "Load an SVG, select elements with class transparent, set fill-opacity to 0.4, and save the SVG.",
+      "outputs": [
+        "load-an-svg-select-elements-with-class-transparent-set-fill-opacity-to-0-4-54792/outputs/output.svg",
+        "load-an-svg-select-elements-with-class-transparent-set-fill-opacity-to-0-4-54792/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-ellipses-with-queryselectorall-increase-their-rx-attrib-54826",
+      "file": "load-an-svg-select-ellipses-with-queryselectorall-increase-their-rx-attrib-54826/load-an-svg-select-ellipses-with-queryselectorall-increase-their-rx-attrib-54826.cs",
+      "task_id": 54826,
+      "task": "Load an SVG, select ellipses with QuerySelectorAll, increase their rx attributes by 10%, and save.",
+      "outputs": [
+        "load-an-svg-select-ellipses-with-queryselectorall-increase-their-rx-attrib-54826/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-line-elements-with-queryselectorall-remove-their-stroke-54770",
+      "file": "load-an-svg-select-line-elements-with-queryselectorall-remove-their-stroke-54770/load-an-svg-select-line-elements-with-queryselectorall-remove-their-stroke-54770.cs",
+      "task_id": 54770,
+      "task": "Load an SVG, select line elements with QuerySelectorAll, remove their stroke-dasharray attributes, and save the SVG.",
+      "outputs": [
+        "load-an-svg-select-line-elements-with-queryselectorall-remove-their-stroke-54770/outputs/output.svg",
+        "load-an-svg-select-line-elements-with-queryselectorall-remove-their-stroke-54770/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-line-elements-with-queryselectorall-set-stroke-width-to-54771",
+      "file": "load-an-svg-select-line-elements-with-queryselectorall-set-stroke-width-to-54771/load-an-svg-select-line-elements-with-queryselectorall-set-stroke-width-to-54771.cs",
+      "task_id": 54771,
+      "task": "Load an SVG, select line elements with QuerySelectorAll, set stroke-width to 2, and save the SVG.",
+      "outputs": [
+        "load-an-svg-select-line-elements-with-queryselectorall-set-stroke-width-to-54771/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-path-dashed-with-queryselectorall-set-stroke-dasharray-54829",
+      "file": "load-an-svg-select-path-dashed-with-queryselectorall-set-stroke-dasharray-54829/load-an-svg-select-path-dashed-with-queryselectorall-set-stroke-dasharray-54829.cs",
+      "task_id": 54829,
+      "task": "Load an SVG, select path.dashed with QuerySelectorAll, set stroke-dasharray to 5 3, and save.",
+      "outputs": [
+        "load-an-svg-select-path-dashed-with-queryselectorall-set-stroke-dasharray-54829/outputs/output.svg",
+        "load-an-svg-select-path-dashed-with-queryselectorall-set-stroke-dasharray-54829/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-paths-with-queryselectorall-set-stroke-width-to-3-and-save",
+      "file": "load-an-svg-select-paths-with-queryselectorall-set-stroke-width-to-3-and-save/load-an-svg-select-paths-with-queryselectorall-set-stroke-width-to-3-and-save.cs",
+      "task_id": 54828,
+      "task": "Load an SVG, select paths with QuerySelectorAll, set stroke-width to 3, and save.",
+      "outputs": [
+        "load-an-svg-select-paths-with-queryselectorall-set-stroke-width-to-3-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-polylines-with-queryselectorall-set-stroke-linejoin-to-54827",
+      "file": "load-an-svg-select-polylines-with-queryselectorall-set-stroke-linejoin-to-54827/load-an-svg-select-polylines-with-queryselectorall-set-stroke-linejoin-to-54827.cs",
+      "task_id": 54827,
+      "task": "Load an SVG, select polylines with QuerySelectorAll, set stroke-linejoin to round, and save.",
+      "outputs": [
+        "load-an-svg-select-polylines-with-queryselectorall-set-stroke-linejoin-to-54827/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-rectangles-with-queryselectorall-set-fill-to-orange-and-54789",
+      "file": "load-an-svg-select-rectangles-with-queryselectorall-set-fill-to-orange-and-54789/load-an-svg-select-rectangles-with-queryselectorall-set-fill-to-orange-and-54789.cs",
+      "task_id": 54789,
+      "task": "Load an SVG, select rectangles with QuerySelectorAll, set fill to orange, and save the SVG.",
+      "outputs": [
+        "load-an-svg-select-rectangles-with-queryselectorall-set-fill-to-orange-and-54789/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-the-element-with-id-logo-clone-it-into-a-new-svg-docume-54695",
+      "file": "load-an-svg-select-the-element-with-id-logo-clone-it-into-a-new-svg-docume-54695/load-an-svg-select-the-element-with-id-logo-clone-it-into-a-new-svg-docume-54695.cs",
+      "task_id": 54695,
+      "task": "Load an SVG, select the element with id logo, clone it into a new SVG document while preserving required definitions and namespaces, and save logo.svg.",
+      "outputs": [
+        "load-an-svg-select-the-element-with-id-logo-clone-it-into-a-new-svg-docume-54695/outputs/input.svg",
+        "load-an-svg-select-the-element-with-id-logo-clone-it-into-a-new-svg-docume-54695/outputs/logo.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-a-custom-nodefilter-to-iterate-path-nodes-collect-ids-and-54807",
+      "file": "load-an-svg-use-a-custom-nodefilter-to-iterate-path-nodes-collect-ids-and-54807/load-an-svg-use-a-custom-nodefilter-to-iterate-path-nodes-collect-ids-and-54807.cs",
+      "task_id": 54807,
+      "task": "Load an SVG, use a custom NodeFilter to iterate <path> nodes, collect IDs, and write them to a text file.",
+      "outputs": [
+        "load-an-svg-use-a-custom-nodefilter-to-iterate-path-nodes-collect-ids-and-54807/outputs/path_ids.txt"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-a-custom-nodefilter-to-locate-highlighted-elements-toggle-54810",
+      "file": "load-an-svg-use-a-custom-nodefilter-to-locate-highlighted-elements-toggle-54810/load-an-svg-use-a-custom-nodefilter-to-locate-highlighted-elements-toggle-54810.cs",
+      "task_id": 54810,
+      "task": "Load an SVG, use a custom NodeFilter to locate highlighted elements, toggle opacity between 0.5 and 1, and save.",
+      "outputs": [
+        "load-an-svg-use-a-custom-nodefilter-to-locate-highlighted-elements-toggle-54810/outputs/output.svg",
+        "load-an-svg-use-a-custom-nodefilter-to-locate-highlighted-elements-toggle-54810/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-a-custom-nodefilter-to-select-elements-carrying-data-statu-54811",
+      "file": "load-an-svg-use-a-custom-nodefilter-to-select-elements-carrying-data-statu-54811/load-an-svg-use-a-custom-nodefilter-to-select-elements-carrying-data-statu-54811.cs",
+      "task_id": 54811,
+      "task": "Load an SVG, use a custom NodeFilter to select elements carrying data-status, toggle its value between active and inactive, and save.",
+      "outputs": [
+        "load-an-svg-use-a-custom-nodefilter-to-select-elements-carrying-data-statu-54811/outputs/output.svg",
+        "load-an-svg-use-a-custom-nodefilter-to-select-elements-carrying-data-statu-54811/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-a-namespace-resolved-xpath-to-select-rectangles-with-class-54816",
+      "file": "load-an-svg-use-a-namespace-resolved-xpath-to-select-rectangles-with-class-54816/load-an-svg-use-a-namespace-resolved-xpath-to-select-rectangles-with-class-54816.cs",
+      "task_id": 54816,
+      "task": "Load an SVG, use a namespace-resolved XPath to select rectangles with class highlight, increase each width by 10%, and save.",
+      "outputs": [
+        "load-an-svg-use-a-namespace-resolved-xpath-to-select-rectangles-with-class-54816/outputs/output.svg",
+        "load-an-svg-use-a-namespace-resolved-xpath-to-select-rectangles-with-class-54816/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-a-namespace-resolved-xpath-to-select-unfilled-rectangles-w-54817",
+      "file": "load-an-svg-use-a-namespace-resolved-xpath-to-select-unfilled-rectangles-w-54817/load-an-svg-use-a-namespace-resolved-xpath-to-select-unfilled-rectangles-w-54817.cs",
+      "task_id": 54817,
+      "task": "Load an SVG, use a namespace-resolved XPath to select unfilled rectangles within groups, set stroke to #333333, and save.",
+      "outputs": [
+        "load-an-svg-use-a-namespace-resolved-xpath-to-select-unfilled-rectangles-w-54817/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-locate-item-add-th-54787",
+      "file": "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-locate-item-add-th-54787/load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-locate-item-add-th-54787.cs",
+      "task_id": 54787,
+      "task": "Load an SVG, use an SVG namespace resolver with XPath to locate item, add the class highlight, and save.",
+      "outputs": [
+        "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-locate-item-add-th-54787/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-select-elements-wh-54776",
+      "file": "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-select-elements-wh-54776/load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-select-elements-wh-54776.cs",
+      "task_id": 54776,
+      "task": "Load an SVG, use an SVG namespace resolver with XPath to select elements whose stroke is black, change their stroke to blue, and save.",
+      "outputs": [
+        "load-an-svg-use-an-svg-namespace-resolver-with-xpath-to-select-elements-wh-54776/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-inodeiterator-with-a-nodefilter-to-traverse-child-nodes-co-54808",
+      "file": "load-an-svg-use-inodeiterator-with-a-nodefilter-to-traverse-child-nodes-co-54808/load-an-svg-use-inodeiterator-with-a-nodefilter-to-traverse-child-nodes-co-54808.cs",
+      "task_id": 54808,
+      "task": "Load an SVG, use INodeIterator with a NodeFilter to traverse child nodes, count them, and write count to a file.",
+      "outputs": [
+        "load-an-svg-use-inodeiterator-with-a-nodefilter-to-traverse-child-nodes-co-54808/outputs/nodecount.txt"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Traversal",
+        "Aspose.Svg.Dom.Traversal.Filters",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-an-svg-use-namespace-resolved-xpath-to-select-text-elements-set-text-54830",
+      "file": "load-an-svg-use-namespace-resolved-xpath-to-select-text-elements-set-text-54830/load-an-svg-use-namespace-resolved-xpath-to-select-text-elements-set-text-54830.cs",
+      "task_id": 54830,
+      "task": "Load an SVG, use namespace-resolved XPath to select text elements, set text-anchor to middle, and save.",
+      "outputs": [
+        "load-an-svg-use-namespace-resolved-xpath-to-select-text-elements-set-text-54830/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-use-queryselectorall-g-line-to-retrieve-line-elements-set-fill-54766",
+      "file": "load-an-svg-use-queryselectorall-g-line-to-retrieve-line-elements-set-fill-54766/load-an-svg-use-queryselectorall-g-line-to-retrieve-line-elements-set-fill-54766.cs",
+      "task_id": 54766,
+      "task": "Load an SVG, use QuerySelectorAll(\"g > line\") to retrieve line elements, set fill to #336699, and save the document.",
+      "outputs": [
+        "load-an-svg-use-queryselectorall-g-line-to-retrieve-line-elements-set-fill-54766/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    }
+  ]
+}

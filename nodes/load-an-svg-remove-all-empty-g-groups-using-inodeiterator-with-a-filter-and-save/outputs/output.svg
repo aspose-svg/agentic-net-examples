@@ -1,0 +1,15 @@
+<!--version="1.0" encoding="UTF-8"--><svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text>
+  <!-- Empty group -->
+  
+
+  <!-- Non‑empty group -->
+  <g id="nonempty">
+    <rect id="r1" x="10" y="10" width="50" height="50" fill="blue"/>
+  </g>
+
+  <!-- Another empty group -->
+  
+
+  <!-- Some other element -->
+  <circle id="c1" cx="150" cy="150" r="30" fill="red"/>
+</svg>
