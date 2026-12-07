@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 1038
-categories: 14
+total_examples: 1184
+categories: 15
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 1038 in 14 categories |
+| Examples | 1184 in 15 categories |
 
 ## Persona
 
@@ -103,7 +103,7 @@ The most used verified corrections across all categories:
 | `new ImageDevice(…)` | [Load SVGZ file and render it to PNG using RenderTo with ImageDevice, then save the image.](conversion/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431.cs) |
 | `new PdfDevice(…)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
 | `document.QuerySelectorAll(…)` | [Load an SVG, select gradient stop children inside defs, update their stop-color attributes, and save.](colors/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196.cs) |
-| `document.GetElementById(…)` | [Apply inline style to a group element, then convert the SVG to PNG with the updated styling applied; save the resulting artifact to a local file.](conversion/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035.cs) |
+| `document.GetElementById(…)` | [Load an SVG, modify a polyline's transform attribute, and save to a file.](transformations/load-an-svg-modify-a-polyline-s-transform-attribute-and-save-to-a-file/load-an-svg-modify-a-polyline-s-transform-attribute-and-save-to-a-file.cs) |
 | `document.Evaluate(…) (XPath)` | [Load a local SVG file, use XPath "//rect[@id='background']" to change fill to "#FFFFFF", and save.](colors/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs) |
 | `document.CreateElementNS(…)` | [Load an SVG file, apply global CSS rules, then convert to PDF with configurable save options, and save the PDF.](conversion/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993.cs) |
 | `element.SetAttribute(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
@@ -128,6 +128,7 @@ The most used verified corrections across all categories:
 | [Paths](paths/) | 35 | creating and editing SVG paths and basic shapes |
 | [Styles](styles/) | 78 | styling SVG with CSS: style sheets, classes, inline styles and fonts |
 | [Text](text/) | 29 | SVG text: fonts, text on a path, and converting text to outlines (VectorizeText) |
+| [Transformations](transformations/) | 146 | translating, rotating, scaling and skewing SVG elements |
 
 ## Sample Input Files
 
@@ -145,4 +146,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 1038 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 1184 examples · Updated 2026-12-07*
