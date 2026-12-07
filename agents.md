@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 1009
-categories: 13
+total_examples: 1038
+categories: 14
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 1009 in 13 categories |
+| Examples | 1038 in 14 categories |
 
 ## Persona
 
@@ -96,7 +96,7 @@ The most used verified corrections across all categories:
 | `new ImageSaveOptions(…)` | [Load a .svgz file with SVGDocument and render it directly to PNG, saving as output.png.](conversion/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492.cs) |
 | `new PdfSaveOptions(…)` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
 | `new XpsSaveOptions(…)` | [Load an SVG document from a file and convert it to XPS format, saving as output.xps.](conversion/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673.cs) |
-| `new SVGSaveOptions { VectorizeText = true }` | [Load an SVG, append a &lt;style&gt; element defining baseline shift and export to PDF; first save the outlined document with SVGSaveOptions.VectorizeText, then render the outlined document to a local PDF file.](conversion/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092.cs) |
+| `new SVGSaveOptions { VectorizeText = true }` | [Process an SVG illustration with text labels, enable SVGSaveOptions.VectorizeText, and export the resulting SVG.](text/process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549/process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549.cs) |
 | `new ImageVectorizer(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
 | `SVGOptimizer.Optimize(…)` | [Load an SVG file, set PathOptimizationOptions.FloatPrecision to 2, enable CollapseGroups, call Optimize(), and save the result; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.](optimization/load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497/load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497.cs) |
 | `new SvgRenderer() + renderer.Render(device, …)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
@@ -127,6 +127,7 @@ The most used verified corrections across all categories:
 | [Paints](paints/) | 30 | fills, strokes and patterns of SVG elements |
 | [Paths](paths/) | 35 | creating and editing SVG paths and basic shapes |
 | [Styles](styles/) | 78 | styling SVG with CSS: style sheets, classes, inline styles and fonts |
+| [Text](text/) | 29 | SVG text: fonts, text on a path, and converting text to outlines (VectorizeText) |
 
 ## Sample Input Files
 
@@ -144,4 +145,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 1009 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 1038 examples · Updated 2026-12-07*
