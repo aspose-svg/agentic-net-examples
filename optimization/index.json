@@ -1,0 +1,706 @@
+{
+  "category": "optimization",
+  "display_name": "Optimization",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 31,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → optimize → Save",
+  "examples": [
+    {
+      "name": "load-an-svg-document-enable-removedescriptions-and-removeemptyattributes-r-55498",
+      "file": "load-an-svg-document-enable-removedescriptions-and-removeemptyattributes-r-55498/load-an-svg-document-enable-removedescriptions-and-removeemptyattributes-r-55498.cs",
+      "task_id": 55498,
+      "task": "Load an SVG document, enable RemoveDescriptions and RemoveEmptyAttributes, run Optimize(), then write the optimized SVG to disk; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-an-svg-document-enable-removedescriptions-and-removeemptyattributes-r-55498/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497",
+      "file": "load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497/load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497.cs",
+      "task_id": 55497,
+      "task": "Load an SVG file, set PathOptimizationOptions.FloatPrecision to 2, enable CollapseGroups, call Optimize(), and save the result; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497/outputs/optimized_custom.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-disable-collapsegroups-while-keeping-other-defaults-call-optimize-55522",
+      "file": "load-svg-disable-collapsegroups-while-keeping-other-defaults-call-optimize-55522/load-svg-disable-collapsegroups-while-keeping-other-defaults-call-optimize-55522.cs",
+      "task_id": 55522,
+      "task": "Load SVG, disable CollapseGroups while keeping other defaults, call Optimize(), and produce an SVG without group merging; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-disable-collapsegroups-while-keeping-other-defaults-call-optimize-55522/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-disable-removeemptyattributes-while-keeping-other-defaults-call-o-55507",
+      "file": "load-svg-disable-removeemptyattributes-while-keeping-other-defaults-call-o-55507/load-svg-disable-removeemptyattributes-while-keeping-other-defaults-call-o-55507.cs",
+      "task_id": 55507,
+      "task": "Load SVG, disable RemoveEmptyAttributes while keeping other defaults, call Optimize(), and store the partially optimized SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-disable-removeemptyattributes-while-keeping-other-defaults-call-o-55507/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-enable-cleanlistofvalues-enable-removeemptyattributes-optimize-an-55525",
+      "file": "load-svg-enable-cleanlistofvalues-enable-removeemptyattributes-optimize-an-55525/load-svg-enable-cleanlistofvalues-enable-removeemptyattributes-optimize-an-55525.cs",
+      "task_id": 55525,
+      "task": "Load SVG, enable CleanListOfValues, enable RemoveEmptyAttributes, Optimize(), and store the SVG with rounded attribute values; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-enable-cleanlistofvalues-enable-removeemptyattributes-optimize-an-55525/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-enable-cleanlistofvalues-to-round-numeric-values-call-optimize-an-55501",
+      "file": "load-svg-enable-cleanlistofvalues-to-round-numeric-values-call-optimize-an-55501/load-svg-enable-cleanlistofvalues-to-round-numeric-values-call-optimize-an-55501.cs",
+      "task_id": 55501,
+      "task": "Load SVG, enable CleanListOfValues to round numeric values, call Optimize(), and output the cleaned SVG file; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-enable-cleanlistofvalues-to-round-numeric-values-call-optimize-an-55501/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-enable-cleanlistofvalues-to-round-values-enable-removeemptyattrib-55513",
+      "file": "load-svg-enable-cleanlistofvalues-to-round-values-enable-removeemptyattrib-55513/load-svg-enable-cleanlistofvalues-to-round-values-enable-removeemptyattrib-55513.cs",
+      "task_id": 55513,
+      "task": "Load SVG, enable CleanListOfValues to round values, enable RemoveEmptyAttributes, Optimize(), and save cleaned SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-enable-cleanlistofvalues-to-round-values-enable-removeemptyattrib-55513/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55504",
+      "file": "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55504/load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55504.cs",
+      "task_id": 55504,
+      "task": "Load SVG, enable RemoveDescriptions, RemoveEmptyAttributes, RemoveEmptyContainers, and RemoveEmptyText, then Optimize() and save minimal SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55504/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55516",
+      "file": "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55516/load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55516.cs",
+      "task_id": 55516,
+      "task": "Load SVG, enable RemoveDescriptions, RemoveEmptyAttributes, RemoveEmptyContainers, RemoveEmptyText, and CollapseGroups, then Optimize() and save fully optimized SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-enable-removedescriptions-removeemptyattributes-removeemptycontai-55516/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-pathoptimizationoptions-floatprecision-to-2-remove-empty-node-55519",
+      "file": "load-svg-set-pathoptimizationoptions-floatprecision-to-2-remove-empty-node-55519/load-svg-set-pathoptimizationoptions-floatprecision-to-2-remove-empty-node-55519.cs",
+      "task_id": 55519,
+      "task": "Load SVG, set PathOptimizationOptions.FloatPrecision to 2, remove empty nodes, Optimize(), then write the compact SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-set-pathoptimizationoptions-floatprecision-to-2-remove-empty-node-55519/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-pathoptimizationoptions-floatprecision-to-4-enable-removeempt-55510",
+      "file": "load-svg-set-pathoptimizationoptions-floatprecision-to-4-enable-removeempt-55510/load-svg-set-pathoptimizationoptions-floatprecision-to-4-enable-removeempt-55510.cs",
+      "task_id": 55510,
+      "task": "Load SVG, set PathOptimizationOptions.FloatPrecision to 4, enable RemoveEmptyContainers, Optimize(), and write the high‑precision SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "load-svg-set-pathoptimizationoptions-floatprecision-to-4-enable-removeempt-55510/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-an-svg-file-activate-removeemptycontainers-and-removeemptytext-execut-55499",
+      "file": "open-an-svg-file-activate-removeemptycontainers-and-removeemptytext-execut-55499/open-an-svg-file-activate-removeemptycontainers-and-removeemptytext-execut-55499.cs",
+      "task_id": 55499,
+      "task": "Open an SVG file, activate RemoveEmptyContainers and RemoveEmptyText, execute Optimize(), and store the resulting SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-an-svg-file-activate-removeemptycontainers-and-removeemptytext-execut-55499/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-apply-pathoptimizationoptions-applytransforms-enable-collapsegrou-55520",
+      "file": "open-svg-apply-pathoptimizationoptions-applytransforms-enable-collapsegrou-55520/open-svg-apply-pathoptimizationoptions-applytransforms-enable-collapsegrou-55520.cs",
+      "task_id": 55520,
+      "task": "Open SVG, apply PathOptimizationOptions.ApplyTransforms, enable CollapseGroups, Optimize(), and save the transformed and collapsed SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-apply-pathoptimizationoptions-applytransforms-enable-collapsegrou-55520/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-configure-both-path-optimization-options-and-svg-optimization-opt-55526",
+      "file": "open-svg-configure-both-path-optimization-options-and-svg-optimization-opt-55526/open-svg-configure-both-path-optimization-options-and-svg-optimization-opt-55526.cs",
+      "task_id": 55526,
+      "task": "Open SVG, configure both Path Optimization Options and SVG Optimization Options, run Optimize(), and save the result; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file; set PathOptimizationOptions.FloatPrecision to 3.",
+      "outputs": [
+        "open-svg-configure-both-path-optimization-options-and-svg-optimization-opt-55526/outputs/optimized_custom.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-configure-path-optimization-options-run-optimize-and-output-an-sv-55517",
+      "file": "open-svg-configure-path-optimization-options-run-optimize-and-output-an-sv-55517/open-svg-configure-path-optimization-options-run-optimize-and-output-an-sv-55517.cs",
+      "task_id": 55517,
+      "task": "Open SVG, configure Path Optimization Options, run Optimize(), and output an SVG with simplified paths; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file; set PathOptimizationOptions.FloatPrecision to 3.",
+      "outputs": [
+        "open-svg-configure-path-optimization-options-run-optimize-and-output-an-sv-55517/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-disable-other-cleanup-options-and-enable-removedescriptions-run-o-55508",
+      "file": "open-svg-disable-other-cleanup-options-and-enable-removedescriptions-run-o-55508/open-svg-disable-other-cleanup-options-and-enable-removedescriptions-run-o-55508.cs",
+      "task_id": 55508,
+      "task": "Open SVG, disable other cleanup options and enable RemoveDescriptions, run Optimize(), and save the SVG with removed editor descriptions or empty description nodes; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-disable-other-cleanup-options-and-enable-removedescriptions-run-o-55508/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-enable-collapsegroups-and-removeemptytext-run-optimize-then-save-55511",
+      "file": "open-svg-enable-collapsegroups-and-removeemptytext-run-optimize-then-save-55511/open-svg-enable-collapsegroups-and-removeemptytext-run-optimize-then-save-55511.cs",
+      "task_id": 55511,
+      "task": "Open SVG, enable CollapseGroups and RemoveEmptyText, run Optimize(), then save the streamlined SVG document; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-enable-collapsegroups-and-removeemptytext-run-optimize-then-save-55511/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-enable-removeemptytext-apply-pathoptimizationoptions-applytransfo-55523",
+      "file": "open-svg-enable-removeemptytext-apply-pathoptimizationoptions-applytransfo-55523/open-svg-enable-removeemptytext-apply-pathoptimizationoptions-applytransfo-55523.cs",
+      "task_id": 55523,
+      "task": "Open SVG, enable RemoveEmptyText, apply PathOptimizationOptions.ApplyTransforms, Optimize(), then save the SVG with trimmed text nodes; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-enable-removeemptytext-apply-pathoptimizationoptions-applytransfo-55523/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-file-set-pathoptimizationoptions-floatprecision-to-1-apply-pathop-55505",
+      "file": "open-svg-file-set-pathoptimizationoptions-floatprecision-to-1-apply-pathop-55505/open-svg-file-set-pathoptimizationoptions-floatprecision-to-1-apply-pathop-55505.cs",
+      "task_id": 55505,
+      "task": "Open SVG file, set PathOptimizationOptions.FloatPrecision to 1, apply PathOptimizationOptions.ApplyTransforms, run Optimize(), and save the result; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-file-set-pathoptimizationoptions-floatprecision-to-1-apply-pathop-55505/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-set-pathoptimizationoptions-floatprecision-to-0-collapse-groups-o-55514",
+      "file": "open-svg-set-pathoptimizationoptions-floatprecision-to-0-collapse-groups-o-55514/open-svg-set-pathoptimizationoptions-floatprecision-to-0-collapse-groups-o-55514.cs",
+      "task_id": 55514,
+      "task": "Open SVG, set PathOptimizationOptions.FloatPrecision to 0, collapse groups, Optimize(), and produce a highly compressed SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-set-pathoptimizationoptions-floatprecision-to-0-collapse-groups-o-55514/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "open-svg-set-pathoptimizationoptions-floatprecision-to-3-enable-path-compr-55502",
+      "file": "open-svg-set-pathoptimizationoptions-floatprecision-to-3-enable-path-compr-55502/open-svg-set-pathoptimizationoptions-floatprecision-to-3-enable-path-compr-55502.cs",
+      "task_id": 55502,
+      "task": "Open SVG, set PathOptimizationOptions.FloatPrecision to 3, enable path compression heuristics, run Optimize(), and write the optimized file; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "open-svg-set-pathoptimizationoptions-floatprecision-to-3-enable-path-compr-55502/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-an-svg-apply-the-pathoptimizationoptions-applytransforms-operation-to-55500",
+      "file": "read-an-svg-apply-the-pathoptimizationoptions-applytransforms-operation-to-55500/read-an-svg-apply-the-pathoptimizationoptions-applytransforms-operation-to-55500.cs",
+      "task_id": 55500,
+      "task": "Read an SVG, apply the PathOptimizationOptions.ApplyTransforms operation to paths, then call Optimize() and save the transformed SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-an-svg-apply-the-pathoptimizationoptions-applytransforms-operation-to-55500/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-apply-path-compression-heuristics-via-optimize-and-output-a-small-55512",
+      "file": "read-svg-apply-path-compression-heuristics-via-optimize-and-output-a-small-55512/read-svg-apply-path-compression-heuristics-via-optimize-and-output-a-small-55512.cs",
+      "task_id": 55512,
+      "task": "Read SVG, apply path compression heuristics via Optimize(), and output a smaller SVG file; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-apply-path-compression-heuristics-via-optimize-and-output-a-small-55512/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-apply-pathoptimizationoptions-applytransforms-then-enable-cleanli-55509",
+      "file": "read-svg-apply-pathoptimizationoptions-applytransforms-then-enable-cleanli-55509/read-svg-apply-pathoptimizationoptions-applytransforms-then-enable-cleanli-55509.cs",
+      "task_id": 55509,
+      "task": "Read SVG, apply PathOptimizationOptions.ApplyTransforms, then enable CleanListOfValues, Optimize(), and output the refined SVG file; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-apply-pathoptimizationoptions-applytransforms-then-enable-cleanli-55509/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-collap-55506",
+      "file": "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-collap-55506/read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-collap-55506.cs",
+      "task_id": 55506,
+      "task": "Read SVG, enable CleanListOfValues for three‑decimal rounding, enable CollapseGroups, Optimize(), then write optimized SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-collap-55506/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-remove-55521",
+      "file": "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-remove-55521/read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-remove-55521.cs",
+      "task_id": 55521,
+      "task": "Read SVG, enable CleanListOfValues for three‑decimal rounding, enable RemoveEmptyContainers, Optimize(), and output refined SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-enable-cleanlistofvalues-for-three-decimal-rounding-enable-remove-55521/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-enable-collapsegroups-remove-unused-elements-call-optimize-and-sa-55503",
+      "file": "read-svg-enable-collapsegroups-remove-unused-elements-call-optimize-and-sa-55503/read-svg-enable-collapsegroups-remove-unused-elements-call-optimize-and-sa-55503.cs",
+      "task_id": 55503,
+      "task": "Read SVG, enable CollapseGroups, remove unused elements, call Optimize(), and save the compacted SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-enable-collapsegroups-remove-unused-elements-call-optimize-and-sa-55503/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-enable-removedescriptions-enable-cleanlistofvalues-optimize-and-s-55518",
+      "file": "read-svg-enable-removedescriptions-enable-cleanlistofvalues-optimize-and-s-55518/read-svg-enable-removedescriptions-enable-cleanlistofvalues-optimize-and-s-55518.cs",
+      "task_id": 55518,
+      "task": "Read SVG, enable RemoveDescriptions, enable CleanListOfValues, Optimize(), and store the metadata‑reduced final SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-enable-removedescriptions-enable-cleanlistofvalues-optimize-and-s-55518/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-enable-removeemptycontainers-and-removeemptytext-apply-pathoptimi-55515",
+      "file": "read-svg-enable-removeemptycontainers-and-removeemptytext-apply-pathoptimi-55515/read-svg-enable-removeemptycontainers-and-removeemptytext-apply-pathoptimi-55515.cs",
+      "task_id": 55515,
+      "task": "Read SVG, enable RemoveEmptyContainers and RemoveEmptyText, apply PathOptimizationOptions.ApplyTransforms, Optimize(), then write optimized SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-enable-removeemptycontainers-and-removeemptytext-apply-pathoptimi-55515/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "read-svg-set-pathoptimizationoptions-floatprecision-to-5-enable-removedesc-55524",
+      "file": "read-svg-set-pathoptimizationoptions-floatprecision-to-5-enable-removedesc-55524/read-svg-set-pathoptimizationoptions-floatprecision-to-5-enable-removedesc-55524.cs",
+      "task_id": 55524,
+      "task": "Read SVG, set PathOptimizationOptions.FloatPrecision to 5, enable RemoveDescriptions, RemoveEmptyAttributes, RemoveEmptyContainers, RemoveEmptyText, Optimize(), and write highly optimized SVG; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.",
+      "outputs": [
+        "read-svg-set-pathoptimizationoptions-floatprecision-to-5-enable-removedesc-55524/outputs/optimized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Toolkit.Optimizers",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "SVGOptimizer.Optimize(…)"
+      ]
+    },
+    {
+      "name": "remove-all-unused-definitions-from-an-svg-dom-then-save-the-cleaned-svg-file",
+      "file": "remove-all-unused-definitions-from-an-svg-dom-then-save-the-cleaned-svg-file/remove-all-unused-definitions-from-an-svg-dom-then-save-the-cleaned-svg-file.cs",
+      "task_id": 54612,
+      "task": "Remove all unused definitions from an SVG DOM, then save the cleaned SVG file.",
+      "outputs": [
+        "remove-all-unused-definitions-from-an-svg-dom-then-save-the-cleaned-svg-file/outputs/cleaned.svg",
+        "remove-all-unused-definitions-from-an-svg-dom-then-save-the-cleaned-svg-file/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.RegularExpressions"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    }
+  ]
+}

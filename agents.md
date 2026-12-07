@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 835
-categories: 9
+total_examples: 866
+categories: 10
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 835 in 9 categories |
+| Examples | 866 in 10 categories |
 
 ## Persona
 
@@ -98,7 +98,7 @@ The most used verified corrections across all categories:
 | `new XpsSaveOptions(…)` | [Load an SVG document from a file and convert it to XPS format, saving as output.xps.](conversion/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673/load-an-svg-document-from-a-file-and-convert-it-to-xps-format-saving-as-ou-54673.cs) |
 | `new SVGSaveOptions { VectorizeText = true }` | [Load an SVG, append a &lt;style&gt; element defining baseline shift and export to PDF; first save the outlined document with SVGSaveOptions.VectorizeText, then render the outlined document to a local PDF file.](conversion/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092.cs) |
 | `new ImageVectorizer(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
-| `SVGOptimizer.Optimize(…)` | [Load an SVG file, edit markup to collapse whitespace, optimize the document, and save the result as SVGZ; use documented SVGOptimizer options for cleanup and SVGDocument.Save with SVGSaveFormat.SVGZ for compression.](conversion/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755.cs) |
+| `SVGOptimizer.Optimize(…)` | [Load an SVG file, set PathOptimizationOptions.FloatPrecision to 2, enable CollapseGroups, call Optimize(), and save the result; configure SVGOptimizationOptions and its PathOptimizationOptions, call SVGOptimizer.Optimize(document, options), and save SVGDocument to a local SVG file.](optimization/load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497/load-an-svg-file-set-pathoptimizationoptions-floatprecision-to-2-enable-co-55497.cs) |
 | `new SvgRenderer() + renderer.Render(device, …)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
 | `new ImageDevice(…)` | [Load SVGZ file and render it to PNG using RenderTo with ImageDevice, then save the image.](conversion/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431.cs) |
 | `new PdfDevice(…)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
@@ -123,6 +123,7 @@ The most used verified corrections across all categories:
 | [Gradients](gradients/) | 51 | creating and editing linear and radial gradients |
 | [Merging](merging/) | 14 | combining several SVG documents into one output |
 | [Nodes](nodes/) | 84 | navigating and editing the SVG DOM: elements, attributes, CSS selectors and XPath |
+| [Optimization](optimization/) | 31 | reducing SVG size with SVGOptimizer (path precision, collapsing groups, removing metadata) |
 
 ## Sample Input Files
 
@@ -140,4 +141,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 835 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 866 examples · Updated 2026-12-07*
