@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 896
-categories: 11
+total_examples: 931
+categories: 12
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 896 in 11 categories |
+| Examples | 931 in 12 categories |
 
 ## Persona
 
@@ -125,6 +125,7 @@ The most used verified corrections across all categories:
 | [Nodes](nodes/) | 84 | navigating and editing the SVG DOM: elements, attributes, CSS selectors and XPath |
 | [Optimization](optimization/) | 31 | reducing SVG size with SVGOptimizer (path precision, collapsing groups, removing metadata) |
 | [Paints](paints/) | 30 | fills, strokes and patterns of SVG elements |
+| [Paths](paths/) | 35 | creating and editing SVG paths and basic shapes |
 
 ## Sample Input Files
 
@@ -142,4 +143,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 896 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 931 examples · Updated 2026-12-07*
