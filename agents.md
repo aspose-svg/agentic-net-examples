@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 521
-categories: 4
+total_examples: 589
+categories: 5
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 521 in 4 categories |
+| Examples | 589 in 5 categories |
 
 ## Persona
 
@@ -89,8 +89,8 @@ The most used verified corrections across all categories:
 | API | Example |
 |-----|---------|
 | `new SVGDocument("input.svg")` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
-| `new SVGDocument()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
-| `document.Save(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
+| `new SVGDocument()` | [Create an empty SVG document using the default constructor and save as empty.svg.](documents/create-an-empty-svg-document-using-the-default-constructor-and-save-as-empty-svg/create-an-empty-svg-document-using-the-default-constructor-and-save-as-empty-svg.cs) |
+| `document.Save(…)` | [Create an empty SVG document using the default constructor and save as empty.svg.](documents/create-an-empty-svg-document-using-the-default-constructor-and-save-as-empty-svg/create-an-empty-svg-document-using-the-default-constructor-and-save-as-empty-svg.cs) |
 | `new SVGSVGElementBuilder()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
 | `Converter.ConvertSVG(…)` | [Load a .svgz file, render to PDF with default rendering options, saving as default.pdf.](conversion/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517/load-a-svgz-file-render-to-pdf-with-default-rendering-options-saving-as-de-54517.cs) |
 | `new ImageSaveOptions(…)` | [Load a .svgz file with SVGDocument and render it directly to PNG, saving as output.png.](conversion/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-png-saving-as-54492.cs) |
@@ -118,6 +118,7 @@ The most used verified corrections across all categories:
 | [Colors](colors/) | 126 | reading, converting and changing colors of SVG elements |
 | [Configuration](configuration/) | 3 | configuring the environment SVG documents load and render in (Configuration, services, sandboxing and user-agent settings) |
 | [Conversion](conversion/) | 317 | converting and rendering SVG to raster images, PDF and XPS, and vectorizing raster images to SVG |
+| [Documents](documents/) | 68 | loading, saving and managing SVG documents and their external resources |
 
 ## Sample Input Files
 
@@ -135,4 +136,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 521 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 589 examples · Updated 2026-12-07*
