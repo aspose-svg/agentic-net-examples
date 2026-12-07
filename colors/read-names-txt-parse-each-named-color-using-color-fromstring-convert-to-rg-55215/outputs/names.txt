@@ -1,0 +1,5 @@
+red
+green
+blue
+#ff8800
+rgb(128, 0, 255)
