@@ -1,0 +1,743 @@
+{
+  "category": "text",
+  "display_name": "Text",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 29,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "convert-an-svg-document-containing-text-to-vector-paths-by-enabling-svgsav-54546",
+      "file": "convert-an-svg-document-containing-text-to-vector-paths-by-enabling-svgsav-54546/convert-an-svg-document-containing-text-to-vector-paths-by-enabling-svgsav-54546.cs",
+      "task_id": 54546,
+      "task": "Convert an SVG document containing text to vector paths by enabling SVGSaveOptions.VectorizeText and save the SVG.",
+      "outputs": [
+        "convert-an-svg-document-containing-text-to-vector-paths-by-enabling-svgsav-54546/outputs/text_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "convert-an-svg-document-with-text-and-shapes-to-vector-paths-by-enabling-s-54550",
+      "file": "convert-an-svg-document-with-text-and-shapes-to-vector-paths-by-enabling-s-54550/convert-an-svg-document-with-text-and-shapes-to-vector-paths-by-enabling-s-54550.cs",
+      "task_id": 54550,
+      "task": "Convert an SVG document with text and shapes to vector paths by enabling SVGSaveOptions.VectorizeText and save the SVG.",
+      "outputs": [
+        "convert-an-svg-document-with-text-and-shapes-to-vector-paths-by-enabling-s-54550/outputs/output_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "convert-an-svg-file-with-multiple-text-elements-to-vector-paths-using-svgs-54547",
+      "file": "convert-an-svg-file-with-multiple-text-elements-to-vector-paths-using-svgs-54547/convert-an-svg-file-with-multiple-text-elements-to-vector-paths-using-svgs-54547.cs",
+      "task_id": 54547,
+      "task": "Convert an SVG file with multiple text elements to vector paths using SVGSaveOptions.VectorizeText and store the SVG.",
+      "outputs": [
+        "convert-an-svg-file-with-multiple-text-elements-to-vector-paths-using-svgs-54547/outputs/text_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-a-style-block-defining-a-text-stroke-set-svgsaveoptions-ve-55076",
+      "file": "load-an-svg-add-a-style-block-defining-a-text-stroke-set-svgsaveoptions-ve-55076/load-an-svg-add-a-style-block-defining-a-text-stroke-set-svgsaveoptions-ve-55076.cs",
+      "task_id": 55076,
+      "task": "Load an SVG, add a <style> block defining a text stroke, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the stroked SVG.",
+      "outputs": [
+        "load-an-svg-add-a-style-block-defining-a-text-stroke-set-svgsaveoptions-ve-55076/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Drawing",
+        "Aspose.Svg.Saving"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-an-font-face-rule-referencing-a-local-font-folder-apply-th-55066",
+      "file": "load-an-svg-add-an-font-face-rule-referencing-a-local-font-folder-apply-th-55066/load-an-svg-add-an-font-face-rule-referencing-a-local-font-folder-apply-th-55066.cs",
+      "task_id": 55066,
+      "task": "Load an SVG, add an @font-face rule referencing a local font folder, apply the font to text, and save the SVG with its local font resources through a resource handler.",
+      "outputs": [
+        "load-an-svg-add-an-font-face-rule-referencing-a-local-font-folder-apply-th-55066/outputs/output.svg"
+      ],
+      "left_out": [
+        "f.ttf"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "Aspose.Svg.Services",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "load-an-svg-append-a-style-element-defining-font-fallback-rules-and-save-t-55069",
+      "file": "load-an-svg-append-a-style-element-defining-font-fallback-rules-and-save-t-55069/load-an-svg-append-a-style-element-defining-font-fallback-rules-and-save-t-55069.cs",
+      "task_id": 55069,
+      "task": "Load an SVG, append a <style> element defining font fallback rules, and save the modified SVG.",
+      "outputs": [
+        "load-an-svg-append-a-style-element-defining-font-fallback-rules-and-save-t-55069/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-blur-filter-to-a-text-element-set-svgsaveoptions-vecto-55079",
+      "file": "load-an-svg-apply-a-blur-filter-to-a-text-element-set-svgsaveoptions-vecto-55079/load-an-svg-apply-a-blur-filter-to-a-text-element-set-svgsaveoptions-vecto-55079.cs",
+      "task_id": 55079,
+      "task": "Load an SVG, apply a blur filter to a text element, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the filtered SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-blur-filter-to-a-text-element-set-svgsaveoptions-vecto-55079/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Filters",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.GetElementById(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-contrast-filter-to-vectorized-text-set-svgsaveoptions-55086",
+      "file": "load-an-svg-apply-a-contrast-filter-to-vectorized-text-set-svgsaveoptions-55086/load-an-svg-apply-a-contrast-filter-to-vectorized-text-set-svgsaveoptions-55086.cs",
+      "task_id": 55086,
+      "task": "Load an SVG, apply a contrast filter to vectorized text, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the high-contrast SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-contrast-filter-to-vectorized-text-set-svgsaveoptions-55086/outputs/high_contrast.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.GetElementById(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-drop-shadow-filter-to-vectorized-text-set-svgsaveoptio-55084",
+      "file": "load-an-svg-apply-a-drop-shadow-filter-to-vectorized-text-set-svgsaveoptio-55084/load-an-svg-apply-a-drop-shadow-filter-to-vectorized-text-set-svgsaveoptio-55084.cs",
+      "task_id": 55084,
+      "task": "Load an SVG, apply a drop shadow filter to vectorized text, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the shadowed SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-drop-shadow-filter-to-vectorized-text-set-svgsaveoptio-55084/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Filters",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.GetElementById(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-gradient-fill-to-a-text-element-set-svgsaveoptions-vec-55082",
+      "file": "load-an-svg-apply-a-gradient-fill-to-a-text-element-set-svgsaveoptions-vec-55082/load-an-svg-apply-a-gradient-fill-to-a-text-element-set-svgsaveoptions-vec-55082.cs",
+      "task_id": 55082,
+      "task": "Load an SVG, apply a gradient fill to a text element, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the gradient SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-gradient-fill-to-a-text-element-set-svgsaveoptions-vec-55082/outputs/gradient_text.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-hue-rotation-filter-to-vectorized-text-set-svgsaveopti-55085",
+      "file": "load-an-svg-apply-a-hue-rotation-filter-to-vectorized-text-set-svgsaveopti-55085/load-an-svg-apply-a-hue-rotation-filter-to-vectorized-text-set-svgsaveopti-55085.cs",
+      "task_id": 55085,
+      "task": "Load an SVG, apply a hue rotation filter to vectorized text, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the hue-adjusted SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-hue-rotation-filter-to-vectorized-text-set-svgsaveopti-55085/outputs/text_hue_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Filters",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-mask-to-a-text-element-set-svgsaveoptions-vectorizetex-55081",
+      "file": "load-an-svg-apply-a-mask-to-a-text-element-set-svgsaveoptions-vectorizetex-55081/load-an-svg-apply-a-mask-to-a-text-element-set-svgsaveoptions-vectorizetex-55081.cs",
+      "task_id": 55081,
+      "task": "Load an SVG, apply a mask to a text element, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the masked SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-mask-to-a-text-element-set-svgsaveoptions-vectorizetex-55081/outputs/masked_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.GetElementById(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-a-saturation-increase-to-vectorized-text-set-svgsaveopti-55087",
+      "file": "load-an-svg-apply-a-saturation-increase-to-vectorized-text-set-svgsaveopti-55087/load-an-svg-apply-a-saturation-increase-to-vectorized-text-set-svgsaveopti-55087.cs",
+      "task_id": 55087,
+      "task": "Load an SVG, apply a saturation increase to vectorized text, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the saturated SVG.",
+      "outputs": [
+        "load-an-svg-apply-a-saturation-increase-to-vectorized-text-set-svgsaveopti-55087/outputs/saturated_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-opacity-to-a-text-element-set-svgsaveoptions-vectorizete-55080",
+      "file": "load-an-svg-apply-opacity-to-a-text-element-set-svgsaveoptions-vectorizete-55080/load-an-svg-apply-opacity-to-a-text-element-set-svgsaveoptions-vectorizete-55080.cs",
+      "task_id": 55080,
+      "task": "Load an SVG, apply opacity to a text element, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the resulting SVG.",
+      "outputs": [
+        "load-an-svg-apply-opacity-to-a-text-element-set-svgsaveoptions-vectorizete-55080/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-styled-text-element-with-underline-decoration-set-svg-55074",
+      "file": "load-an-svg-create-a-styled-text-element-with-underline-decoration-set-svg-55074/load-an-svg-create-a-styled-text-element-with-underline-decoration-set-svg-55074.cs",
+      "task_id": 55074,
+      "task": "Load an SVG, create a styled text element with underline decoration, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the SVG.",
+      "outputs": [
+        "load-an-svg-create-a-styled-text-element-with-underline-decoration-set-svg-55074/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-text-element-with-a-clip-path-set-svgsaveoptions-vect-55094",
+      "file": "load-an-svg-create-a-text-element-with-a-clip-path-set-svgsaveoptions-vect-55094/load-an-svg-create-a-text-element-with-a-clip-path-set-svgsaveoptions-vect-55094.cs",
+      "task_id": 55094,
+      "task": "Load an SVG, create a text element with a clip-path, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the clipped SVG.",
+      "outputs": [
+        "load-an-svg-create-a-text-element-with-a-clip-path-set-svgsaveoptions-vect-55094/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-text-element-with-a-pattern-fill-set-svgsaveoptions-v-55093",
+      "file": "load-an-svg-create-a-text-element-with-a-pattern-fill-set-svgsaveoptions-v-55093/load-an-svg-create-a-text-element-with-a-pattern-fill-set-svgsaveoptions-v-55093.cs",
+      "task_id": 55093,
+      "task": "Load an SVG, create a text element with a pattern fill, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the patterned SVG.",
+      "outputs": [
+        "load-an-svg-create-a-text-element-with-a-pattern-fill-set-svgsaveoptions-v-55093/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-text-element-with-a-pattern-stroke-set-svgsaveoptions-55095",
+      "file": "load-an-svg-create-a-text-element-with-a-pattern-stroke-set-svgsaveoptions-55095/load-an-svg-create-a-text-element-with-a-pattern-stroke-set-svgsaveoptions-55095.cs",
+      "task_id": 55095,
+      "task": "Load an SVG, create a text element with a pattern stroke, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the patterned-stroke SVG.",
+      "outputs": [
+        "load-an-svg-create-a-text-element-with-a-pattern-stroke-set-svgsaveoptions-55095/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Drawing",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-text-element-with-a-specific-font-family-add-to-root-55072",
+      "file": "load-an-svg-create-a-text-element-with-a-specific-font-family-add-to-root-55072/load-an-svg-create-a-text-element-with-a-specific-font-family-add-to-root-55072.cs",
+      "task_id": 55072,
+      "task": "Load an SVG, create a text element with a specific font family, add to root, and save SVG.",
+      "outputs": [
+        "load-an-svg-create-a-text-element-with-a-specific-font-family-add-to-root-55072/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-text-element-with-rotation-transform-set-svgsaveoptio-55075",
+      "file": "load-an-svg-create-a-text-element-with-rotation-transform-set-svgsaveoptio-55075/load-an-svg-create-a-text-element-with-rotation-transform-set-svgsaveoptio-55075.cs",
+      "task_id": 55075,
+      "task": "Load an SVG, create a text element with rotation transform, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the rotated SVG.",
+      "outputs": [
+        "load-an-svg-create-a-text-element-with-rotation-transform-set-svgsaveoptio-55075/outputs/rotated.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-multiple-text-elements-with-different-embedded-fonts-se-55073",
+      "file": "load-an-svg-create-multiple-text-elements-with-different-embedded-fonts-se-55073/load-an-svg-create-multiple-text-elements-with-different-embedded-fonts-se-55073.cs",
+      "task_id": 55073,
+      "task": "Load an SVG, create multiple text elements with different embedded fonts, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the composite SVG.",
+      "outputs": [
+        "load-an-svg-create-multiple-text-elements-with-different-embedded-fonts-se-55073/outputs/output.svg"
+      ],
+      "left_out": [
+        "arial.ttf",
+        "output_files/arial.ttf",
+        "output_files/times.ttf",
+        "times.ttf"
+      ],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "load-an-svg-embed-multiple-custom-fonts-via-font-face-set-svgsaveoptions-v-55068",
+      "file": "load-an-svg-embed-multiple-custom-fonts-via-font-face-set-svgsaveoptions-v-55068/load-an-svg-embed-multiple-custom-fonts-via-font-face-set-svgsaveoptions-v-55068.cs",
+      "task_id": 55068,
+      "task": "Load an SVG, embed multiple custom fonts via @font-face, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, and save the multi-font SVG.",
+      "outputs": [],
+      "left_out": [
+        "multi_font_vectorized.svg"
+      ],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Saving",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-svgsaveoptions-vectorizetext-to-true-for-svgdocument-save-55088",
+      "file": "load-an-svg-set-svgsaveoptions-vectorizetext-to-true-for-svgdocument-save-55088/load-an-svg-set-svgsaveoptions-vectorizetext-to-true-for-svgdocument-save-55088.cs",
+      "task_id": 55088,
+      "task": "Load an SVG, set SVGSaveOptions.VectorizeText to true for SVGDocument.Save, scale the text using a transform attribute, and save the scaled SVG.",
+      "outputs": [
+        "load-an-svg-set-svgsaveoptions-vectorizetext-to-true-for-svgdocument-save-55088/outputs/scaled_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-vectorizetext-true-on-svgsaveoptions-and-save-the-vectorized-svg",
+      "file": "load-an-svg-set-vectorizetext-true-on-svgsaveoptions-and-save-the-vectorized-svg/load-an-svg-set-vectorizetext-true-on-svgsaveoptions-and-save-the-vectorized-svg.cs",
+      "task_id": 55098,
+      "task": "Load an SVG, set VectorizeText = true on SVGSaveOptions, and save the vectorized SVG.",
+      "outputs": [
+        "load-an-svg-set-vectorizetext-true-on-svgsaveoptions-and-save-the-vectorized-svg/outputs/input_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549",
+      "file": "process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549/process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549.cs",
+      "task_id": 54549,
+      "task": "Process an SVG illustration with text labels, enable SVGSaveOptions.VectorizeText, and export the resulting SVG.",
+      "outputs": [
+        "process-an-svg-illustration-with-text-labels-enable-svgsaveoptions-vectori-54549/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "process-an-svg-logo-containing-text-elements-set-svgsaveoptions-vectorizet-54551",
+      "file": "process-an-svg-logo-containing-text-elements-set-svgsaveoptions-vectorizet-54551/process-an-svg-logo-containing-text-elements-set-svgsaveoptions-vectorizet-54551.cs",
+      "task_id": 54551,
+      "task": "Process an SVG logo containing text elements, set SVGSaveOptions.VectorizeText to true, and export the fully vectorized SVG.",
+      "outputs": [
+        "process-an-svg-logo-containing-text-elements-set-svgsaveoptions-vectorizet-54551/outputs/output_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "transform-an-svg-diagram-with-embedded-fonts-to-pure-vector-paths-by-enabl-54548",
+      "file": "transform-an-svg-diagram-with-embedded-fonts-to-pure-vector-paths-by-enabl-54548/transform-an-svg-diagram-with-embedded-fonts-to-pure-vector-paths-by-enabl-54548.cs",
+      "task_id": 54548,
+      "task": "Transform an SVG diagram with embedded fonts to pure vector paths by enabling SVGSaveOptions.VectorizeText and save the SVG.",
+      "outputs": [
+        "transform-an-svg-diagram-with-embedded-fonts-to-pure-vector-paths-by-enabl-54548/outputs/output.svg"
+      ],
+      "left_out": [
+        "myfont.ttf",
+        "output_files/myfont.ttf"
+      ],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "transform-an-svg-infographic-with-multiple-text-blocks-into-vector-paths-u-54552",
+      "file": "transform-an-svg-infographic-with-multiple-text-blocks-into-vector-paths-u-54552/transform-an-svg-infographic-with-multiple-text-blocks-into-vector-paths-u-54552.cs",
+      "task_id": 54552,
+      "task": "Transform an SVG infographic with multiple text blocks into vector paths using SVGSaveOptions.VectorizeText and save the output SVG.",
+      "outputs": [
+        "transform-an-svg-infographic-with-multiple-text-blocks-into-vector-paths-u-54552/outputs/text_vectorized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-add-a-text-element-with-specific-font-settings-54678",
+      "file": "use-the-svg-builder-api-to-add-a-text-element-with-specific-font-settings-54678/use-the-svg-builder-api-to-add-a-text-element-with-specific-font-settings-54678.cs",
+      "task_id": 54678,
+      "task": "Use the SVG Builder API to add a text element with specific font settings and save as builder_text.svg.",
+      "outputs": [
+        "use-the-svg-builder-api-to-add-a-text-element-with-specific-font-settings-54678/outputs/builder_text.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    }
+  ]
+}
