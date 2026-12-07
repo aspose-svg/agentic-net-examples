@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 75
-categories: 1
+total_examples: 201
+categories: 2
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 75 in 1 categories |
+| Examples | 201 in 2 categories |
 
 ## Persona
 
@@ -88,17 +88,22 @@ The most used verified corrections across all categories:
 
 | API | Example |
 |-----|---------|
-| `new SVGDocument("input.svg")` | [Build a group with SVGGElementBuilder.Build(document), append the returned group to an existing SVG root, and save SVG.](builders/build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853/build-a-group-with-svggelementbuilder-build-document-append-the-returned-g-54853.cs) |
+| `new SVGDocument("input.svg")` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
 | `new SVGDocument()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
-| `document.Save(…)` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
+| `document.Save(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
 | `new SVGSVGElementBuilder()` | [Instantiate a new SVG document using the builder API and save it to a file.](builders/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file/instantiate-a-new-svg-document-using-the-builder-api-and-save-it-to-a-file.cs) |
-| `element.SetAttribute(…)` | [Create a &lt;circle&gt; element, set custom attributes via lambda, append to root, and save.](builders/create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save/create-a-circle-element-set-custom-attributes-via-lambda-append-to-root-and-save.cs) |
+| `document.QuerySelectorAll(…)` | [Load an SVG, select gradient stop children inside defs, update their stop-color attributes, and save.](colors/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196.cs) |
+| `document.Evaluate(…) (XPath)` | [Load a local SVG file, use XPath "//rect[@id='background']" to change fill to "#FFFFFF", and save.](colors/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs) |
+| `document.CreateElementNS(…)` | [Load an SVG, create &lt;rect&gt; element with width 100, height 50, and stroke color #123456, then save.](colors/load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125/load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125.cs) |
+| `element.SetAttribute(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
+| `element.Style.SetProperty(…)` | [Load an SVG, change stroke color of all &lt;polyline&gt; elements to the named color blue, then save.](colors/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106.cs) |
 
 ## Categories
 
 | Category | Examples | Covers |
 |----------|----------|--------|
 | [Builders](builders/) | 75 | building SVG documents in code with the fluent SVG Builder API (SVGSVGElementBuilder and the element builders) |
+| [Colors](colors/) | 126 | reading, converting and changing colors of SVG elements |
 
 ## Sample Input Files
 
@@ -116,4 +121,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 75 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 201 examples · Updated 2026-12-07*
