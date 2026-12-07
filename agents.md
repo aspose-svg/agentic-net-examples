@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 931
-categories: 12
+total_examples: 1009
+categories: 13
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 931 in 12 categories |
+| Examples | 1009 in 13 categories |
 
 ## Persona
 
@@ -107,7 +107,7 @@ The most used verified corrections across all categories:
 | `document.Evaluate(…) (XPath)` | [Load a local SVG file, use XPath "//rect[@id='background']" to change fill to "#FFFFFF", and save.](colors/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs) |
 | `document.CreateElementNS(…)` | [Load an SVG file, apply global CSS rules, then convert to PDF with configurable save options, and save the PDF.](conversion/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993/load-an-svg-file-apply-global-css-rules-then-convert-to-pdf-with-configura-54993.cs) |
 | `element.SetAttribute(…)` | [Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.](colors/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs) |
-| `element.Style.SetProperty(…)` | [Load an SVG, change stroke color of all &lt;polyline&gt; elements to the named color blue, then save.](colors/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106.cs) |
+| `element.Style.SetProperty(…)` | [Load an SVG file, change the stroke width of path elements via code, and save the resulting SVG.](styles/load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978/load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978.cs) |
 | `new Configuration()` | [Load an SVG document, configure resource loading to use a local image folder, convert to PNG, and save.](conversion/load-an-svg-document-configure-resource-loading-to-use-a-local-image-folde-54760/load-an-svg-document-configure-resource-loading-to-use-a-local-image-folde-54760.cs) |
 
 ## Categories
@@ -126,6 +126,7 @@ The most used verified corrections across all categories:
 | [Optimization](optimization/) | 31 | reducing SVG size with SVGOptimizer (path precision, collapsing groups, removing metadata) |
 | [Paints](paints/) | 30 | fills, strokes and patterns of SVG elements |
 | [Paths](paths/) | 35 | creating and editing SVG paths and basic shapes |
+| [Styles](styles/) | 78 | styling SVG with CSS: style sheets, classes, inline styles and fonts |
 
 ## Sample Input Files
 
@@ -143,4 +144,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 931 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 1009 examples · Updated 2026-12-07*

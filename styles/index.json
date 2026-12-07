@@ -1,0 +1,1765 @@
+{
+  "category": "styles",
+  "display_name": "Styles",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 78,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "add-a-css-rule-for-polygons-then-apply-an-inline-style-overriding-fill-col-54941",
+      "file": "add-a-css-rule-for-polygons-then-apply-an-inline-style-overriding-fill-col-54941/add-a-css-rule-for-polygons-then-apply-an-inline-style-overriding-fill-col-54941.cs",
+      "task_id": 54941,
+      "task": "Add a CSS rule for polygons, then apply an inline style overriding fill color, and save SVG.",
+      "outputs": [
+        "add-a-css-rule-for-polygons-then-apply-an-inline-style-overriding-fill-col-54941/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-a-selector-for-paths-setting-fill-rule-evenodd-and-clip-rule-nonzero-t-54960",
+      "file": "add-a-selector-for-paths-setting-fill-rule-evenodd-and-clip-rule-nonzero-t-54960/add-a-selector-for-paths-setting-fill-rule-evenodd-and-clip-rule-nonzero-t-54960.cs",
+      "task_id": 54960,
+      "task": "Add a selector for paths setting fill-rule evenodd and clip-rule nonzero, then save SVG.",
+      "outputs": [
+        "add-a-selector-for-paths-setting-fill-rule-evenodd-and-clip-rule-nonzero-t-54960/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-a-selector-for-text-elements-setting-font-weight-bold-and-text-anchor-54952",
+      "file": "add-a-selector-for-text-elements-setting-font-weight-bold-and-text-anchor-54952/add-a-selector-for-text-elements-setting-font-weight-bold-and-text-anchor-54952.cs",
+      "task_id": 54952,
+      "task": "Add a selector for text elements setting font-weight bold and text-anchor middle, then save SVG.",
+      "outputs": [
+        "add-a-selector-for-text-elements-setting-font-weight-bold-and-text-anchor-54952/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-an-important-css-declaration-to-a-fill-property-then-save-svg-with-the-55015",
+      "file": "add-an-important-css-declaration-to-a-fill-property-then-save-svg-with-the-55015/add-an-important-css-declaration-to-a-fill-property-then-save-svg-with-the-55015.cs",
+      "task_id": 55015,
+      "task": "Add an !important CSS declaration to a fill property, then save SVG with the updated styling applied.",
+      "outputs": [
+        "add-an-important-css-declaration-to-a-fill-property-then-save-svg-with-the-55015/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-an-important-declaration-in-a-css-rule-to-override-inline-styles-then-55006",
+      "file": "add-an-important-declaration-in-a-css-rule-to-override-inline-styles-then-55006/add-an-important-declaration-in-a-css-rule-to-override-inline-styles-then-55006.cs",
+      "task_id": 55006,
+      "task": "Add an !important declaration in a CSS rule to override inline styles, then save the SVG.",
+      "outputs": [
+        "add-an-important-declaration-in-a-css-rule-to-override-inline-styles-then-55006/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-font-face-rule-with-data-uri-source-and-apply-embedded-font-to-caption-54968",
+      "file": "add-font-face-rule-with-data-uri-source-and-apply-embedded-font-to-caption-54968/add-font-face-rule-with-data-uri-source-and-apply-embedded-font-to-caption-54968.cs",
+      "task_id": 54968,
+      "task": "Add @font-face rule with data URI source and apply embedded font to captions via CSS, then save SVG.",
+      "outputs": [],
+      "left_out": [
+        "arial.ttf",
+        "output.svg"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-font-face-rule-with-local-font-path-and-apply-to-headings-via-css-sele-54953",
+      "file": "add-font-face-rule-with-local-font-path-and-apply-to-headings-via-css-sele-54953/add-font-face-rule-with-local-font-path-and-apply-to-headings-via-css-sele-54953.cs",
+      "task_id": 54953,
+      "task": "Add @font-face rule with local font path and apply to headings via CSS selector, then save SVG.",
+      "outputs": [],
+      "left_out": [
+        "arial.ttf",
+        "output.svg"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "add-multiple-text-elements-with-consistent-styling-using-a-global-css-bloc-55011",
+      "file": "add-multiple-text-elements-with-consistent-styling-using-a-global-css-bloc-55011/add-multiple-text-elements-with-consistent-styling-using-a-global-css-bloc-55011.cs",
+      "task_id": 55011,
+      "task": "Add multiple text elements with consistent styling using a global CSS block, then save SVG.",
+      "outputs": [
+        "add-multiple-text-elements-with-consistent-styling-using-a-global-css-bloc-55011/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "apply-both-css-important-and-inline-style-to-same-attribute-then-save-svg-55025",
+      "file": "apply-both-css-important-and-inline-style-to-same-attribute-then-save-svg-55025/apply-both-css-important-and-inline-style-to-same-attribute-then-save-svg-55025.cs",
+      "task_id": 55025,
+      "task": "Apply both CSS !important and inline style to same attribute, then save SVG with the updated styling applied.",
+      "outputs": [
+        "apply-both-css-important-and-inline-style-to-same-attribute-then-save-svg-55025/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "apply-global-css-styles-to-an-entire-svg-document-then-save-the-fully-styl-55013",
+      "file": "apply-global-css-styles-to-an-entire-svg-document-then-save-the-fully-styl-55013/apply-global-css-styles-to-an-entire-svg-document-then-save-the-fully-styl-55013.cs",
+      "task_id": 55013,
+      "task": "Apply global CSS styles to an entire SVG document, then save the fully styled SVG file.",
+      "outputs": [
+        "apply-global-css-styles-to-an-entire-svg-document-then-save-the-fully-styl-55013/outputs/styled.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "apply-inline-style-attributes-to-specific-svg-elements-then-save-the-modif-55004",
+      "file": "apply-inline-style-attributes-to-specific-svg-elements-then-save-the-modif-55004/apply-inline-style-attributes-to-specific-svg-elements-then-save-the-modif-55004.cs",
+      "task_id": 55004,
+      "task": "Apply inline style attributes to specific SVG elements, then save the modified SVG file.",
+      "outputs": [
+        "apply-inline-style-attributes-to-specific-svg-elements-then-save-the-modif-55004/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-css-rule-for-groups-then-add-inline-styles-on-elements-to-overrid-54958",
+      "file": "create-a-css-rule-for-groups-then-add-inline-styles-on-elements-to-overrid-54958/create-a-css-rule-for-groups-then-add-inline-styles-on-elements-to-overrid-54958.cs",
+      "task_id": 54958,
+      "task": "Create a CSS rule for groups, then add inline styles on elements to override color, and save SVG.",
+      "outputs": [
+        "create-a-css-rule-for-groups-then-add-inline-styles-on-elements-to-overrid-54958/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-css-selector-applying-the-custom-font-face-font-to-text-elements-54935",
+      "file": "create-a-css-selector-applying-the-custom-font-face-font-to-text-elements-54935/create-a-css-selector-applying-the-custom-font-face-font-to-text-elements-54935.cs",
+      "task_id": 54935,
+      "task": "Create a CSS selector applying the custom @font-face font to text elements, then save SVG.",
+      "outputs": [],
+      "left_out": [
+        "customfont.ttf",
+        "output.svg"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-css-selector-for-svg-text-setting-font-size-and-text-decoration-a-54961",
+      "file": "create-a-css-selector-for-svg-text-setting-font-size-and-text-decoration-a-54961/create-a-css-selector-for-svg-text-setting-font-size-and-text-decoration-a-54961.cs",
+      "task_id": 54961,
+      "task": "Create a CSS selector for SVG text setting font-size and text-decoration, apply it to visible text, and save SVG.",
+      "outputs": [
+        "create-a-css-selector-for-svg-text-setting-font-size-and-text-decoration-a-54961/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-new-style-element-containing-global-css-append-it-to-the-svg-root-55003",
+      "file": "create-a-new-style-element-containing-global-css-append-it-to-the-svg-root-55003/create-a-new-style-element-containing-global-css-append-it-to-the-svg-root-55003.cs",
+      "task_id": 55003,
+      "task": "Create a new Style element containing global CSS, append it to the SVG root, and save the document.",
+      "outputs": [
+        "create-a-new-style-element-containing-global-css-append-it-to-the-svg-root-55003/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "create-a-selector-for-lines-setting-marker-start-to-a-custom-arrow-defined-54969",
+      "file": "create-a-selector-for-lines-setting-marker-start-to-a-custom-arrow-defined-54969/create-a-selector-for-lines-setting-marker-start-to-a-custom-arrow-defined-54969.cs",
+      "task_id": 54969,
+      "task": "Create a selector for lines setting marker-start to a custom arrow defined in defs, then save SVG.",
+      "outputs": [
+        "create-a-selector-for-lines-setting-marker-start-to-a-custom-arrow-defined-54969/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-style-element-that-defines-font-family-append-to-svg-root-and-sav-55024",
+      "file": "create-a-style-element-that-defines-font-family-append-to-svg-root-and-sav-55024/create-a-style-element-that-defines-font-family-append-to-svg-root-and-sav-55024.cs",
+      "task_id": 55024,
+      "task": "Create a style element that defines font-family, append to SVG root, and save document.",
+      "outputs": [
+        "create-a-style-element-that-defines-font-family-append-to-svg-root-and-sav-55024/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "create-a-styled-circle-using-rulebuilder-assigning-fill-and-stroke-from-de-54936",
+      "file": "create-a-styled-circle-using-rulebuilder-assigning-fill-and-stroke-from-de-54936/create-a-styled-circle-using-rulebuilder-assigning-fill-and-stroke-from-de-54936.cs",
+      "task_id": 54936,
+      "task": "Create a styled circle using RuleBuilder, assigning fill and stroke from defined CSS rules, then save.",
+      "outputs": [
+        "create-a-styled-circle-using-rulebuilder-assigning-fill-and-stroke-from-de-54936/outputs/styled-circle.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "create-an-svg-containing-a-canvas-sized-background-rectangle-style-that-re-55030",
+      "file": "create-an-svg-containing-a-canvas-sized-background-rectangle-style-that-re-55030/create-an-svg-containing-a-canvas-sized-background-rectangle-style-that-re-55030.cs",
+      "task_id": 55030,
+      "task": "Create an SVG containing a canvas-sized background rectangle, style that rectangle with a CSS fill rule, and save SVG.",
+      "outputs": [
+        "create-an-svg-containing-a-canvas-sized-background-rectangle-style-that-re-55030/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "create-an-svg-style-element-with-css-rules-for-text-specifying-font-size-a-54944",
+      "file": "create-an-svg-style-element-with-css-rules-for-text-specifying-font-size-a-54944/create-an-svg-style-element-with-css-rules-for-text-specifying-font-size-a-54944.cs",
+      "task_id": 54944,
+      "task": "Create an SVG style element with CSS rules for text specifying font-size and fill, add text using those rules, and save SVG.",
+      "outputs": [
+        "create-an-svg-style-element-with-css-rules-for-text-specifying-font-size-a-54944/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-an-svg-with-both-presentation-attributes-and-inline-styles-then-sav-55014",
+      "file": "create-an-svg-with-both-presentation-attributes-and-inline-styles-then-sav-55014/create-an-svg-with-both-presentation-attributes-and-inline-styles-then-sav-55014.cs",
+      "task_id": 55014,
+      "task": "Create an SVG with both presentation attributes and inline styles, then save with the updated styling applied.",
+      "outputs": [
+        "create-an-svg-with-both-presentation-attributes-and-inline-styles-then-sav-55014/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-an-svgstyleelementbuilder-call-addstyle-to-insert-a-style-block-wit-54932",
+      "file": "create-an-svgstyleelementbuilder-call-addstyle-to-insert-a-style-block-wit-54932/create-an-svgstyleelementbuilder-call-addstyle-to-insert-a-style-block-wit-54932.cs",
+      "task_id": 54932,
+      "task": "Create an SVGStyleElementBuilder, call AddStyle to insert a <style> block with global text styling, then save.",
+      "outputs": [
+        "create-an-svgstyleelementbuilder-call-addstyle-to-insert-a-style-block-wit-54932/outputs/styled.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-css-rule-for-links-then-apply-an-inline-style-changing-fill-and-s-54949",
+      "file": "define-a-css-rule-for-links-then-apply-an-inline-style-changing-fill-and-s-54949/define-a-css-rule-for-links-then-apply-an-inline-style-changing-fill-and-s-54949.cs",
+      "task_id": 54949,
+      "task": "Define a CSS rule for links, then apply an inline style changing fill, and save SVG.",
+      "outputs": [
+        "define-a-css-rule-for-links-then-apply-an-inline-style-changing-fill-and-s-54949/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "ensure-font-face-src-points-to-local-otf-file-render-subtitles-then-save-svg",
+      "file": "ensure-font-face-src-points-to-local-otf-file-render-subtitles-then-save-svg/ensure-font-face-src-points-to-local-otf-file-render-subtitles-then-save-svg.cs",
+      "task_id": 54966,
+      "task": "Ensure @font-face src points to local .otf file, render subtitles, then save SVG.",
+      "outputs": [
+        "ensure-font-face-src-points-to-local-otf-file-render-subtitles-then-save-svg/outputs/output.svg"
+      ],
+      "left_out": [
+        "customfont.ttf",
+        "output_files/customfont.ttf"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "initialize-a-rulebuilder-and-add-a-selector-for-groups-setting-opacity-and-54943",
+      "file": "initialize-a-rulebuilder-and-add-a-selector-for-groups-setting-opacity-and-54943/initialize-a-rulebuilder-and-add-a-selector-for-groups-setting-opacity-and-54943.cs",
+      "task_id": 54943,
+      "task": "Initialize a RuleBuilder and add a selector for groups setting opacity and visibility, then save SVG.",
+      "outputs": [
+        "initialize-a-rulebuilder-and-add-a-selector-for-groups-setting-opacity-and-54943/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "initialize-a-rulebuilder-and-create-a-css-selector-that-sets-circle-fill-c-54931",
+      "file": "initialize-a-rulebuilder-and-create-a-css-selector-that-sets-circle-fill-c-54931/initialize-a-rulebuilder-and-create-a-css-selector-that-sets-circle-fill-c-54931.cs",
+      "task_id": 54931,
+      "task": "Initialize a RuleBuilder and create a CSS selector that sets circle fill color to blue, then save SVG.",
+      "outputs": [
+        "initialize-a-rulebuilder-and-create-a-css-selector-that-sets-circle-fill-c-54931/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "inject-a-style-element-containing-multiple-css-selectors-append-to-root-an-55033",
+      "file": "inject-a-style-element-containing-multiple-css-selectors-append-to-root-an-55033/inject-a-style-element-containing-multiple-css-selectors-append-to-root-an-55033.cs",
+      "task_id": 55033,
+      "task": "Inject a style element containing multiple CSS selectors, append to root, and save SVG.",
+      "outputs": [
+        "inject-a-style-element-containing-multiple-css-selectors-append-to-root-an-55033/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "inspect-presentation-attributes-of-a-shape-element-using-dom-inspection-to-55008",
+      "file": "inspect-presentation-attributes-of-a-shape-element-using-dom-inspection-to-55008/inspect-presentation-attributes-of-a-shape-element-using-dom-inspection-to-55008.cs",
+      "task_id": 55008,
+      "task": "Inspect presentation attributes of a shape element using DOM inspection tools and export the SVG.",
+      "outputs": [
+        "inspect-presentation-attributes-of-a-shape-element-using-dom-inspection-to-55008/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-extract-all-style-definitions-and-save-them-to-styles-css",
+      "file": "load-a-local-svg-file-extract-all-style-definitions-and-save-them-to-styles-css/load-a-local-svg-file-extract-all-style-definitions-and-save-them-to-styles-css.cs",
+      "task_id": 54661,
+      "task": "Load a local SVG file, extract all style definitions and save them to styles.css.",
+      "outputs": [
+        "load-a-local-svg-file-extract-all-style-definitions-and-save-them-to-styles-css/outputs/styles.css"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-extract-the-content-of-the-style-element-and-save-as-54669",
+      "file": "load-a-local-svg-file-extract-the-content-of-the-style-element-and-save-as-54669/load-a-local-svg-file-extract-the-content-of-the-style-element-and-save-as-54669.cs",
+      "task_id": 54669,
+      "task": "Load a local SVG file, extract the content of the style element and save as extracted_style.css.",
+      "outputs": [
+        "load-a-local-svg-file-extract-the-content-of-the-style-element-and-save-as-54669/outputs/extracted_style.css"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "load-a-local-svg-file-select-an-element-with-class-highlight-set-its-style-54664",
+      "file": "load-a-local-svg-file-select-an-element-with-class-highlight-set-its-style-54664/load-a-local-svg-file-select-an-element-with-class-highlight-set-its-style-54664.cs",
+      "task_id": 54664,
+      "task": "Load a local SVG file, select an element with class \"highlight\", set its style to \"stroke:red\", and save.",
+      "outputs": [
+        "load-a-local-svg-file-select-an-element-with-class-highlight-set-its-style-54664/outputs/output.svg",
+        "load-a-local-svg-file-select-an-element-with-class-highlight-set-its-style-54664/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-use-queryselectorall-to-increase-stroke-width-of-sel-54648",
+      "file": "load-a-local-svg-file-use-queryselectorall-to-increase-stroke-width-of-sel-54648/load-a-local-svg-file-use-queryselectorall-to-increase-stroke-width-of-sel-54648.cs",
+      "task_id": 54648,
+      "task": "Load a local SVG file, use QuerySelectorAll to increase stroke width of selected <line> elements, and save.",
+      "outputs": [
+        "load-a-local-svg-file-use-queryselectorall-to-increase-stroke-width-of-sel-54648/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Css",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-truetype-font-from-relative-path-link-it-in-font-face-rule-then-save-svg",
+      "file": "load-a-truetype-font-from-relative-path-link-it-in-font-face-rule-then-save-svg/load-a-truetype-font-from-relative-path-link-it-in-font-face-rule-then-save-svg.cs",
+      "task_id": 54951,
+      "task": "Load a TrueType font from relative path, link it in @font-face rule, then save SVG.",
+      "outputs": [],
+      "left_out": [
+        "customfont.ttf",
+        "output.svg"
+      ],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-a-global-css-rule-targeting-class-highlight-and-save-the-svg",
+      "file": "load-an-svg-add-a-global-css-rule-targeting-class-highlight-and-save-the-svg/load-an-svg-add-a-global-css-rule-targeting-class-highlight-and-save-the-svg.cs",
+      "task_id": 55022,
+      "task": "Load an SVG, add a global CSS rule targeting class .highlight, and save the SVG.",
+      "outputs": [
+        "load-an-svg-add-a-global-css-rule-targeting-class-highlight-and-save-the-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-a-style-element-whose-textcontent-contains-an-font-face-ru-54934",
+      "file": "load-an-svg-add-a-style-element-whose-textcontent-contains-an-font-face-ru-54934/load-an-svg-add-a-style-element-whose-textcontent-contains-an-font-face-ru-54934.cs",
+      "task_id": 54934,
+      "task": "Load an SVG, add a style element whose TextContent contains an @font-face rule referencing a local TrueType font, apply that font to visible text, and save SVG.",
+      "outputs": [],
+      "left_out": [
+        "arial.ttf",
+        "output.svg"
+      ],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-multiple-shape-elements-with-shared-css-class-and-save-the-svg",
+      "file": "load-an-svg-add-multiple-shape-elements-with-shared-css-class-and-save-the-svg/load-an-svg-add-multiple-shape-elements-with-shared-css-class-and-save-the-svg.cs",
+      "task_id": 55026,
+      "task": "Load an SVG, add multiple shape elements with shared CSS class, and save the SVG.",
+      "outputs": [
+        "load-an-svg-add-multiple-shape-elements-with-shared-css-class-and-save-the-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-both-presentation-attributes-and-css-rules-and-save-the-55012",
+      "file": "load-an-svg-apply-both-presentation-attributes-and-css-rules-and-save-the-55012/load-an-svg-apply-both-presentation-attributes-and-css-rules-and-save-the-55012.cs",
+      "task_id": 55012,
+      "task": "Load an SVG, apply both presentation attributes and CSS rules, and save the combined styled SVG.",
+      "outputs": [
+        "load-an-svg-apply-both-presentation-attributes-and-css-rules-and-save-the-55012/outputs/styled_output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-css-rule-with-important-to-override-existing-inline-colo-55031",
+      "file": "load-an-svg-apply-css-rule-with-important-to-override-existing-inline-colo-55031/load-an-svg-apply-css-rule-with-important-to-override-existing-inline-colo-55031.cs",
+      "task_id": 55031,
+      "task": "Load an SVG, apply CSS rule with !important to override existing inline color, save SVG.",
+      "outputs": [
+        "load-an-svg-apply-css-rule-with-important-to-override-existing-inline-colo-55031/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-collect-presentation-attributes-inline-declarations-and-matchi-54983",
+      "file": "load-an-svg-collect-presentation-attributes-inline-declarations-and-matchi-54983/load-an-svg-collect-presentation-attributes-inline-declarations-and-matchi-54983.cs",
+      "task_id": 54983,
+      "task": "Load an SVG, collect presentation attributes, inline declarations and matching style rules for a selected element, and save a JSON inventory without claiming a computed cascade result.",
+      "outputs": [
+        "load-an-svg-collect-presentation-attributes-inline-declarations-and-matchi-54983/outputs/inventory.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-consistent-styling-using-presentation-attributes-an-54988",
+      "file": "load-an-svg-file-apply-consistent-styling-using-presentation-attributes-an-54988/load-an-svg-file-apply-consistent-styling-using-presentation-attributes-an-54988.cs",
+      "task_id": 54988,
+      "task": "Load an SVG file, apply consistent styling using presentation attributes, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-consistent-styling-using-presentation-attributes-an-54988/outputs/styled.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-global-css-rules-after-normalization-then-save-the-svg",
+      "file": "load-an-svg-file-apply-global-css-rules-after-normalization-then-save-the-svg/load-an-svg-file-apply-global-css-rules-after-normalization-then-save-the-svg.cs",
+      "task_id": 54982,
+      "task": "Load an SVG file, apply global CSS rules after normalization, then save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-global-css-rules-after-normalization-then-save-the-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-global-css-rules-to-all-elements-and-save-the-updated-svg",
+      "file": "load-an-svg-file-apply-global-css-rules-to-all-elements-and-save-the-updated-svg/load-an-svg-file-apply-global-css-rules-to-all-elements-and-save-the-updated-svg.cs",
+      "task_id": 54974,
+      "task": "Load an SVG file, apply global CSS rules to all elements, and save the updated SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-global-css-rules-to-all-elements-and-save-the-updated-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-global-css-then-rewrite-inline-styles-to-presentati-54996",
+      "file": "load-an-svg-file-apply-global-css-then-rewrite-inline-styles-to-presentati-54996/load-an-svg-file-apply-global-css-then-rewrite-inline-styles-to-presentati-54996.cs",
+      "task_id": 54996,
+      "task": "Load an SVG file, apply global CSS then rewrite inline styles to presentation attributes, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-global-css-then-rewrite-inline-styles-to-presentati-54996/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-presentation-attributes-to-all-tspan-elements-and-s-55001",
+      "file": "load-an-svg-file-apply-presentation-attributes-to-all-tspan-elements-and-s-55001/load-an-svg-file-apply-presentation-attributes-to-all-tspan-elements-and-s-55001.cs",
+      "task_id": 55001,
+      "task": "Load an SVG file, apply presentation attributes to all <tspan> elements, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-presentation-attributes-to-all-tspan-elements-and-s-55001/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-presentation-attributes-to-both-text-and-all-tspan-54984",
+      "file": "load-an-svg-file-apply-presentation-attributes-to-both-text-and-all-tspan-54984/load-an-svg-file-apply-presentation-attributes-to-both-text-and-all-tspan-54984.cs",
+      "task_id": 54984,
+      "task": "Load an SVG file, apply presentation attributes to both <text> and all <tspan> elements, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-presentation-attributes-to-both-text-and-all-tspan-54984/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "text.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-apply-presentation-attributes-to-text-elements-only-and-s-55000",
+      "file": "load-an-svg-file-apply-presentation-attributes-to-text-elements-only-and-s-55000/load-an-svg-file-apply-presentation-attributes-to-text-elements-only-and-s-55000.cs",
+      "task_id": 55000,
+      "task": "Load an SVG file, apply presentation attributes to <text> elements only, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-apply-presentation-attributes-to-text-elements-only-and-s-55000/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-change-fill-by-rewriting-inline-styles-and-save-the-modif-54989",
+      "file": "load-an-svg-file-change-fill-by-rewriting-inline-styles-and-save-the-modif-54989/load-an-svg-file-change-fill-by-rewriting-inline-styles-and-save-the-modif-54989.cs",
+      "task_id": 54989,
+      "task": "Load an SVG file, change fill by rewriting inline styles, and save the modified SVG.",
+      "outputs": [
+        "load-an-svg-file-change-fill-by-rewriting-inline-styles-and-save-the-modif-54989/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Css",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-change-the-fill-property-of-every-shape-via-code-and-save-54977",
+      "file": "load-an-svg-file-change-the-fill-property-of-every-shape-via-code-and-save-54977/load-an-svg-file-change-the-fill-property-of-every-shape-via-code-and-save-54977.cs",
+      "task_id": 54977,
+      "task": "Load an SVG file, change the fill property of every shape via code, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-change-the-fill-property-of-every-shape-via-code-and-save-54977/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978",
+      "file": "load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978/load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978.cs",
+      "task_id": 54978,
+      "task": "Load an SVG file, change the stroke width of path elements via code, and save the resulting SVG.",
+      "outputs": [
+        "load-an-svg-file-change-the-stroke-width-of-path-elements-via-code-and-sav-54978/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-inject-a-style-element-with-css-rules-and-save-the-updated-svg",
+      "file": "load-an-svg-file-inject-a-style-element-with-css-rules-and-save-the-updated-svg/load-an-svg-file-inject-a-style-element-with-css-rules-and-save-the-updated-svg.cs",
+      "task_id": 55002,
+      "task": "Load an SVG file, inject a <style> element with CSS rules, and save the updated SVG.",
+      "outputs": [
+        "load-an-svg-file-inject-a-style-element-with-css-rules-and-save-the-updated-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-inspect-inline-style-attributes-to-decide-modification-st-54991",
+      "file": "load-an-svg-file-inspect-inline-style-attributes-to-decide-modification-st-54991/load-an-svg-file-inspect-inline-style-attributes-to-decide-modification-st-54991.cs",
+      "task_id": 54991,
+      "task": "Load an SVG file, inspect inline style attributes to decide modification strategy, and save a CSV of elements and styles.",
+      "outputs": [
+        "load-an-svg-file-inspect-inline-style-attributes-to-decide-modification-st-54991/outputs/modified.svg",
+        "load-an-svg-file-inspect-inline-style-attributes-to-decide-modification-st-54991/outputs/styles.csv"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-inspect-style-sources-before-making-changes-and-output-a-54995",
+      "file": "load-an-svg-file-inspect-style-sources-before-making-changes-and-output-a-54995/load-an-svg-file-inspect-style-sources-before-making-changes-and-output-a-54995.cs",
+      "task_id": 54995,
+      "task": "Load an SVG file, inspect style sources before making changes, and output a summary text file.",
+      "outputs": [
+        "load-an-svg-file-inspect-style-sources-before-making-changes-and-output-a-54995/outputs/summary.txt"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-normalize-its-styling-and-save-the-normalized-svg-document",
+      "file": "load-an-svg-file-normalize-its-styling-and-save-the-normalized-svg-document/load-an-svg-file-normalize-its-styling-and-save-the-normalized-svg-document.cs",
+      "task_id": 54973,
+      "task": "Load an SVG file, normalize its styling, and save the normalized SVG document.",
+      "outputs": [
+        "load-an-svg-file-normalize-its-styling-and-save-the-normalized-svg-document/outputs/normalized.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-normalize-styling-then-rewrite-inline-styles-to-presentat-54987",
+      "file": "load-an-svg-file-normalize-styling-then-rewrite-inline-styles-to-presentat-54987/load-an-svg-file-normalize-styling-then-rewrite-inline-styles-to-presentat-54987.cs",
+      "task_id": 54987,
+      "task": "Load an SVG file, normalize styling then rewrite inline styles to presentation attributes, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-normalize-styling-then-rewrite-inline-styles-to-presentat-54987/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-remove-all-inline-style-attributes-and-save-the-cleaned-s-54976",
+      "file": "load-an-svg-file-remove-all-inline-style-attributes-and-save-the-cleaned-s-54976/load-an-svg-file-remove-all-inline-style-attributes-and-save-the-cleaned-s-54976.cs",
+      "task_id": 54976,
+      "task": "Load an SVG file, remove all inline style attributes, and save the cleaned SVG document.",
+      "outputs": [
+        "load-an-svg-file-remove-all-inline-style-attributes-and-save-the-cleaned-s-54976/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-remove-inline-style-attributes-when-necessary-and-save-th-54990",
+      "file": "load-an-svg-file-remove-inline-style-attributes-when-necessary-and-save-th-54990/load-an-svg-file-remove-inline-style-attributes-when-necessary-and-save-th-54990.cs",
+      "task_id": 54990,
+      "task": "Load an SVG file, remove inline style attributes when necessary, and save the cleaned SVG.",
+      "outputs": [
+        "load-an-svg-file-remove-inline-style-attributes-when-necessary-and-save-th-54990/outputs/cleaned.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-replace-inline-styles-with-a-centralized-style-element-an-54985",
+      "file": "load-an-svg-file-replace-inline-styles-with-a-centralized-style-element-an-54985/load-an-svg-file-replace-inline-styles-with-a-centralized-style-element-an-54985.cs",
+      "task_id": 54985,
+      "task": "Load an SVG file, replace inline styles with a centralized <style> element, and save the SVG.",
+      "outputs": [
+        "load-an-svg-file-replace-inline-styles-with-a-centralized-style-element-an-54985/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-file-rewrite-inline-style-attributes-as-presentation-attribute-54975",
+      "file": "load-an-svg-file-rewrite-inline-style-attributes-as-presentation-attribute-54975/load-an-svg-file-rewrite-inline-style-attributes-as-presentation-attribute-54975.cs",
+      "task_id": 54975,
+      "task": "Load an SVG file, rewrite inline style attributes as presentation attributes, and save the modified SVG.",
+      "outputs": [
+        "load-an-svg-file-rewrite-inline-style-attributes-as-presentation-attribute-54975/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-remove-conflicting-inline-fill-declarations-from-selected-shap-54998",
+      "file": "load-an-svg-remove-conflicting-inline-fill-declarations-from-selected-shap-54998/load-an-svg-remove-conflicting-inline-fill-declarations-from-selected-shap-54998.cs",
+      "task_id": 54998,
+      "task": "Load an SVG, remove conflicting inline fill declarations from selected shapes, assign a centralized fill rule, and save the cleaned SVG.",
+      "outputs": [
+        "load-an-svg-remove-conflicting-inline-fill-declarations-from-selected-shap-54998/outputs/cleaned.svg",
+        "load-an-svg-remove-conflicting-inline-fill-declarations-from-selected-shap-54998/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-an-obsolete-style-block-with-css-rules-changing-circle-55019",
+      "file": "load-an-svg-replace-an-obsolete-style-block-with-css-rules-changing-circle-55019/load-an-svg-replace-an-obsolete-style-block-with-css-rules-changing-circle-55019.cs",
+      "task_id": 55019,
+      "task": "Load an SVG, replace an obsolete style block with CSS rules changing circle fill to blue, and save SVG.",
+      "outputs": [
+        "load-an-svg-replace-an-obsolete-style-block-with-css-rules-changing-circle-55019/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-its-style-element-with-new-css-that-changes-stroke-wid-55016",
+      "file": "load-an-svg-replace-its-style-element-with-new-css-that-changes-stroke-wid-55016/load-an-svg-replace-its-style-element-with-new-css-that-changes-stroke-wid-55016.cs",
+      "task_id": 55016,
+      "task": "Load an SVG, replace its style element with new CSS that changes stroke width, and save.",
+      "outputs": [
+        "load-an-svg-replace-its-style-element-with-new-css-that-changes-stroke-wid-55016/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-resolve-a-fill-conflict-by-removing-the-selected-element-s-inl-54972",
+      "file": "load-an-svg-resolve-a-fill-conflict-by-removing-the-selected-element-s-inl-54972/load-an-svg-resolve-a-fill-conflict-by-removing-the-selected-element-s-inl-54972.cs",
+      "task_id": 54972,
+      "task": "Load an SVG, resolve a fill conflict by removing the selected element's inline fill declaration and applying a centralized CSS rule, then save SVG.",
+      "outputs": [
+        "load-an-svg-resolve-a-fill-conflict-by-removing-the-selected-element-s-inl-54972/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.Css",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-presentation-attribute-opacity-add-css-rule-for-same-prope-55036",
+      "file": "load-an-svg-set-presentation-attribute-opacity-add-css-rule-for-same-prope-55036/load-an-svg-set-presentation-attribute-opacity-add-css-rule-for-same-prope-55036.cs",
+      "task_id": 55036,
+      "task": "Load an SVG, set presentation attribute opacity, add CSS rule for same property, save SVG.",
+      "outputs": [
+        "load-an-svg-set-presentation-attribute-opacity-add-css-rule-for-same-prope-55036/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "programmatically-modify-svg-attributes-via-dom-methods-inspect-changes-and-55007",
+      "file": "programmatically-modify-svg-attributes-via-dom-methods-inspect-changes-and-55007/programmatically-modify-svg-attributes-via-dom-methods-inspect-changes-and-55007.cs",
+      "task_id": 55007,
+      "task": "Programmatically modify SVG attributes via DOM methods, inspect changes, and save the resulting SVG.",
+      "outputs": [
+        "programmatically-modify-svg-attributes-via-dom-methods-inspect-changes-and-55007/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "remove-all-inline-styles-from-an-svg-rely-on-css-rules-and-save-the-cleaned-svg",
+      "file": "remove-all-inline-styles-from-an-svg-rely-on-css-rules-and-save-the-cleaned-svg/remove-all-inline-styles-from-an-svg-rely-on-css-rules-and-save-the-cleaned-svg.cs",
+      "task_id": 55023,
+      "task": "Remove all inline styles from an SVG, rely on CSS rules, and save the cleaned SVG.",
+      "outputs": [
+        "remove-all-inline-styles-from-an-svg-rely-on-css-rules-and-save-the-cleaned-svg/outputs/cleaned.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "remove-inline-style-attributes-from-elements-to-allow-css-rules-to-take-ef-55010",
+      "file": "remove-inline-style-attributes-from-elements-to-allow-css-rules-to-take-ef-55010/remove-inline-style-attributes-from-elements-to-allow-css-rules-to-take-ef-55010.cs",
+      "task_id": 55010,
+      "task": "Remove inline style attributes from elements to allow CSS rules to take effect, then save SVG.",
+      "outputs": [
+        "remove-inline-style-attributes-from-elements-to-allow-css-rules-to-take-ef-55010/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "remove-the-existing-style-element-add-a-new-one-with-updated-rules-and-save-svg",
+      "file": "remove-the-existing-style-element-add-a-new-one-with-updated-rules-and-save-svg/remove-the-existing-style-element-add-a-new-one-with-updated-rules-and-save-svg.cs",
+      "task_id": 55034,
+      "task": "Remove the existing style element, add a new one with updated rules, and save SVG.",
+      "outputs": [
+        "remove-the-existing-style-element-add-a-new-one-with-updated-rules-and-save-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "replace-an-existing-style-element-with-updated-css-rules-then-save-the-mod-55009",
+      "file": "replace-an-existing-style-element-with-updated-css-rules-then-save-the-mod-55009/replace-an-existing-style-element-with-updated-css-rules-then-save-the-mod-55009.cs",
+      "task_id": 55009,
+      "task": "Replace an existing <style> element with updated CSS rules, then save the modified SVG.",
+      "outputs": [
+        "replace-an-existing-style-element-with-updated-css-rules-then-save-the-mod-55009/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "replace-presentation-attribute-fill-with-css-rule-then-save-svg-with-the-u-55028",
+      "file": "replace-presentation-attribute-fill-with-css-rule-then-save-svg-with-the-u-55028/replace-presentation-attribute-fill-with-css-rule-then-save-svg-with-the-u-55028.cs",
+      "task_id": 55028,
+      "task": "Replace presentation attribute fill with CSS rule, then save SVG with the updated styling applied.",
+      "outputs": [
+        "replace-presentation-attribute-fill-with-css-rule-then-save-svg-with-the-u-55028/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Text"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "set-base-level-styling-using-presentation-attributes-like-fill-and-stroke-55005",
+      "file": "set-base-level-styling-using-presentation-attributes-like-fill-and-stroke-55005/set-base-level-styling-using-presentation-attributes-like-fill-and-stroke-55005.cs",
+      "task_id": 55005,
+      "task": "Set base-level styling using presentation attributes like fill and stroke, and save the SVG.",
+      "outputs": [
+        "set-base-level-styling-using-presentation-attributes-like-fill-and-stroke-55005/outputs/styled.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "set-polygon-fill-to-reference-a-predefined-gradient-id-via-builder-api-the-54964",
+      "file": "set-polygon-fill-to-reference-a-predefined-gradient-id-via-builder-api-the-54964/set-polygon-fill-to-reference-a-predefined-gradient-id-via-builder-api-the-54964.cs",
+      "task_id": 54964,
+      "task": "Set polygon fill to reference a predefined gradient ID via Builder API, then save SVG.",
+      "outputs": [
+        "set-polygon-fill-to-reference-a-predefined-gradient-id-via-builder-api-the-54964/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "update-line-stroke-attribute-via-builder-api-setting-color-123456-and-widt-54940",
+      "file": "update-line-stroke-attribute-via-builder-api-setting-color-123456-and-widt-54940/update-line-stroke-attribute-via-builder-api-setting-color-123456-and-widt-54940.cs",
+      "task_id": 54940,
+      "task": "Update line stroke attribute via Builder API, setting color #123456 and width 2, then save.",
+      "outputs": [
+        "update-line-stroke-attribute-via-builder-api-setting-color-123456-and-widt-54940/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "update-path-fill-attribute-via-builder-api-to-reference-predefined-gradien-54939",
+      "file": "update-path-fill-attribute-via-builder-api-to-reference-predefined-gradien-54939/update-path-fill-attribute-via-builder-api-to-reference-predefined-gradien-54939.cs",
+      "task_id": 54939,
+      "task": "Update path fill attribute via Builder API to reference predefined gradient, then save SVG.",
+      "outputs": [
+        "update-path-fill-attribute-via-builder-api-to-reference-predefined-gradien-54939/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "update-stroke-width-attribute-of-a-polyline-element-directly-through-build-54957",
+      "file": "update-stroke-width-attribute-of-a-polyline-element-directly-through-build-54957/update-stroke-width-attribute-of-a-polyline-element-directly-through-build-54957.cs",
+      "task_id": 54957,
+      "task": "Update stroke-width attribute of a polyline element directly through Builder API to increase line thickness uniformly, then save.",
+      "outputs": [
+        "update-stroke-width-attribute-of-a-polyline-element-directly-through-build-54957/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "use-addrule-to-add-a-rectangle-selector-defining-stroke-width-and-dash-arr-54933",
+      "file": "use-addrule-to-add-a-rectangle-selector-defining-stroke-width-and-dash-arr-54933/use-addrule-to-add-a-rectangle-selector-defining-stroke-width-and-dash-arr-54933.cs",
+      "task_id": 54933,
+      "task": "Use AddRule to add a rectangle selector defining stroke width and dash array properties, then save.",
+      "outputs": [
+        "use-addrule-to-add-a-rectangle-selector-defining-stroke-width-and-dash-arr-54933/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "use-addrule-to-create-a-selector-for-path-elements-that-sets-both-fill-rul-54945",
+      "file": "use-addrule-to-create-a-selector-for-path-elements-that-sets-both-fill-rul-54945/use-addrule-to-create-a-selector-for-path-elements-that-sets-both-fill-rul-54945.cs",
+      "task_id": 54945,
+      "task": "Use AddRule to create a selector for path elements that sets both fill-rule and clip-rule properties, then save.",
+      "outputs": [
+        "use-addrule-to-create-a-selector-for-path-elements-that-sets-both-fill-rul-54945/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-addrule-to-define-a-selector-for-polygons-setting-fill-opacity-to-0-5-54954",
+      "file": "use-addrule-to-define-a-selector-for-polygons-setting-fill-opacity-to-0-5-54954/use-addrule-to-define-a-selector-for-polygons-setting-fill-opacity-to-0-5-54954.cs",
+      "task_id": 54954,
+      "task": "Use AddRule to define a selector for polygons setting fill-opacity to 0.5 and stroke-dasharray to 5,5, then save.",
+      "outputs": [
+        "use-addrule-to-define-a-selector-for-polygons-setting-fill-opacity-to-0-5-54954/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-add-a-style-element-with-css-rules-and-save-the-54684",
+      "file": "use-the-svg-builder-api-to-add-a-style-element-with-css-rules-and-save-the-54684/use-the-svg-builder-api-to-add-a-style-element-with-css-rules-and-save-the-54684.cs",
+      "task_id": 54684,
+      "task": "Use the SVG Builder API to add a style element with CSS rules and save the styled SVG.",
+      "outputs": [
+        "use-the-svg-builder-api-to-add-a-style-element-with-css-rules-and-save-the-54684/outputs/styled.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    }
+  ]
+}
