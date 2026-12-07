@@ -1,0 +1,36 @@
+# Aspose.SVG for .NET — Agentic Examples
+
+> 1184 C# examples for the [Aspose.SVG for .NET](https://products.aspose.com/svg/net/) API, built, run and output-checked on `net10.0` with Aspose.SVG 26.9.0.
+
+## Key Resources
+
+- [Repository](https://github.com/aspose-svg/agentic-net-examples): categories and statistics
+- [agents.md](https://github.com/aspose-svg/agentic-net-examples/blob/main/agents.md): instructions for AI agents
+- [index.json](https://github.com/aspose-svg/agentic-net-examples/blob/main/index.json): machine-readable catalogue
+- [Sample inputs](https://github.com/aspose-svg/agentic-net-examples/tree/main/input): files the examples load
+- [Aspose.SVG for .NET documentation](https://docs.aspose.com/svg/net/)
+- [Aspose.SVG for .NET API reference](https://reference.aspose.com/svg/net/)
+
+## Categories
+
+- [Builders](https://github.com/aspose-svg/agentic-net-examples/tree/main/builders): 75 examples — building SVG documents in code with the fluent SVG Builder API (SVGSVGElementBuilder and the element builders)
+- [Colors](https://github.com/aspose-svg/agentic-net-examples/tree/main/colors): 126 examples — reading, converting and changing colors of SVG elements
+- [Configuration](https://github.com/aspose-svg/agentic-net-examples/tree/main/configuration): 3 examples — configuring the environment SVG documents load and render in (Configuration, services, sandboxing and user-agent settings)
+- [Conversion](https://github.com/aspose-svg/agentic-net-examples/tree/main/conversion): 317 examples — converting and rendering SVG to raster images, PDF and XPS, and vectorizing raster images to SVG
+- [Documents](https://github.com/aspose-svg/agentic-net-examples/tree/main/documents): 68 examples — loading, saving and managing SVG documents and their external resources
+- [Filters](https://github.com/aspose-svg/agentic-net-examples/tree/main/filters): 97 examples — applying SVG filter effects such as blur, shadows, lighting and color matrices
+- [Gradients](https://github.com/aspose-svg/agentic-net-examples/tree/main/gradients): 51 examples — creating and editing linear and radial gradients
+- [Merging](https://github.com/aspose-svg/agentic-net-examples/tree/main/merging): 14 examples — combining several SVG documents into one output
+- [Nodes](https://github.com/aspose-svg/agentic-net-examples/tree/main/nodes): 84 examples — navigating and editing the SVG DOM: elements, attributes, CSS selectors and XPath
+- [Optimization](https://github.com/aspose-svg/agentic-net-examples/tree/main/optimization): 31 examples — reducing SVG size with SVGOptimizer (path precision, collapsing groups, removing metadata)
+- [Paints](https://github.com/aspose-svg/agentic-net-examples/tree/main/paints): 30 examples — fills, strokes and patterns of SVG elements
+- [Paths](https://github.com/aspose-svg/agentic-net-examples/tree/main/paths): 35 examples — creating and editing SVG paths and basic shapes
+- [Styles](https://github.com/aspose-svg/agentic-net-examples/tree/main/styles): 78 examples — styling SVG with CSS: style sheets, classes, inline styles and fonts
+- [Text](https://github.com/aspose-svg/agentic-net-examples/tree/main/text): 29 examples — SVG text: fonts, text on a path, and converting text to outlines (VectorizeText)
+- [Transformations](https://github.com/aspose-svg/agentic-net-examples/tree/main/transformations): 146 examples — translating, rotating, scaling and skewing SVG elements
+
+## Machine Access
+
+- Catalogue: `GET https://github.com/aspose-svg/agentic-net-examples/raw/main/index.json`
+- Category catalogue: `GET https://github.com/aspose-svg/agentic-net-examples/raw/main/{category}/index.json`
+- Agent instructions: `GET https://github.com/aspose-svg/agentic-net-examples/raw/main/agents.md`

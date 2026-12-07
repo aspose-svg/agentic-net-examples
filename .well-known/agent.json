@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "name": "Aspose.SVG Examples Agent",
+  "description": "AI agent (SvgForge MCP) that generates, builds, runs and output-checks C# examples for Aspose.SVG for .NET: 1184 examples in 15 categories (net10.0, Aspose.SVG 26.9.0).",
+  "url": "https://github.com/aspose-svg/agentic-net-examples",
+  "capabilities": [
+    "Generate C# console examples for Aspose.SVG for .NET",
+    "Build and run each example on .NET and check its output files",
+    "Publish validated examples to GitHub as pull requests",
+    "Generate per-category documentation (README.md, agents.md, index.json)"
+  ],
+  "supported_operations": [
+    "Builders",
+    "Colors",
+    "Configuration",
+    "Conversion",
+    "Documents",
+    "Filters",
+    "Gradients",
+    "Merging",
+    "Nodes",
+    "Optimization",
+    "Paints",
+    "Paths",
+    "Styles",
+    "Text",
+    "Transformations"
+  ],
+  "input_format": "Natural language task description",
+  "output_format": "C# console program (.cs) and the files it produces",
+  "product": "Aspose.SVG for .NET",
+  "product_version": "26.9.0",
+  "framework": "net10.0",
+  "language": "csharp",
+  "repository": {
+    "url": "https://github.com/aspose-svg/agentic-net-examples",
+    "index": "https://github.com/aspose-svg/agentic-net-examples/raw/refs/heads/main/index.json",
+    "agents_md": "https://github.com/aspose-svg/agentic-net-examples/raw/refs/heads/main/agents.md",
+    "llms_txt": "https://github.com/aspose-svg/agentic-net-examples/raw/refs/heads/main/llms.txt"
+  },
+  "contact": {
+    "issues": "https://github.com/aspose-svg/agentic-net-examples/issues"
+  },
+  "statistics": {
+    "total_examples": 1184,
+    "total_categories": 15,
+    "last_updated": "2026-12-07"
+  }
+}
