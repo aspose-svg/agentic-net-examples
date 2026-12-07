@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text><defs><linearGradient id="lgCopy" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#CCCCCC"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient></defs>
+    <rect id="targetRect" x="10" y="10" width="180" height="180" fill="url(#lgCopy)"/>
+</svg>

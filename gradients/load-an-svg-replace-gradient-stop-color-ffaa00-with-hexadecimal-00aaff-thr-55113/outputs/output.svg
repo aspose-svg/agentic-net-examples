@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text>
+  <defs>
+    <linearGradient id="grad1">
+      <stop offset="0%" stop-color="#00AAFF"/>
+      <stop offset="100%" stop-color="#00FF00"/>
+    </linearGradient>
+    <radialGradient id="grad2">
+      <stop offset="30%" stop-color="#00AAFF"/>
+      <stop offset="70%" style="stop-color: rgb(18, 52, 86); stop-opacity: 1;"/>
+    </radialGradient>
+  </defs>
+  <rect x="10" y="10" width="180" height="180" fill="url(#grad1)"/>
+  <circle cx="100" cy="100" r="50" fill="url(#grad2)"/>
+</svg>
