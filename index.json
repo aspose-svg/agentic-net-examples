@@ -3,8 +3,8 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 866,
-  "total_categories": 10,
+  "total_examples": 896,
+  "total_categories": 11,
   "categories": [
     {
       "slug": "builders",
@@ -55,6 +55,11 @@
       "slug": "optimization",
       "display_name": "Optimization",
       "total": 31
+    },
+    {
+      "slug": "paints",
+      "display_name": "Paints",
+      "total": 30
     }
   ]
 }

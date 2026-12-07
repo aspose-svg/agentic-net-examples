@@ -1,0 +1,676 @@
+{
+  "category": "paints",
+  "display_name": "Paints",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 30,
+  "generated": "2026-12-07",
+  "common_pattern": "Create → build with the Builder API → Save",
+  "examples": [
+    {
+      "name": "add-a-pattern-with-paintbuilder-reference-it-via-paintserverid-for-fill-an-55058",
+      "file": "add-a-pattern-with-paintbuilder-reference-it-via-paintserverid-for-fill-an-55058/add-a-pattern-with-paintbuilder-reference-it-via-paintserverid-for-fill-an-55058.cs",
+      "task_id": 55058,
+      "task": "Add a pattern with PaintBuilder, reference it via PaintServerId for fill and stroke of a shape, then save.",
+      "outputs": [
+        "add-a-pattern-with-paintbuilder-reference-it-via-paintserverid-for-fill-an-55058/outputs/pattern-shape.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "apply-a-linear-gradient-to-a-polyline-stroke-while-keeping-its-fill-solid-55051",
+      "file": "apply-a-linear-gradient-to-a-polyline-stroke-while-keeping-its-fill-solid-55051/apply-a-linear-gradient-to-a-polyline-stroke-while-keeping-its-fill-solid-55051.cs",
+      "task_id": 55051,
+      "task": "Apply a linear gradient to a polyline stroke while keeping its fill solid, then save SVG.",
+      "outputs": [
+        "apply-a-linear-gradient-to-a-polyline-stroke-while-keeping-its-fill-solid-55051/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "apply-a-linear-gradient-to-text-fill-while-using-a-solid-stroke-then-save-55061",
+      "file": "apply-a-linear-gradient-to-text-fill-while-using-a-solid-stroke-then-save-55061/apply-a-linear-gradient-to-text-fill-while-using-a-solid-stroke-then-save-55061.cs",
+      "task_id": 55061,
+      "task": "Apply a linear gradient to text fill while using a solid stroke, then save the SVG file.",
+      "outputs": [
+        "apply-a-linear-gradient-to-text-fill-while-using-a-solid-stroke-then-save-55061/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "apply-a-pattern-fill-to-a-path-element-while-using-a-solid-stroke-color-an-55046",
+      "file": "apply-a-pattern-fill-to-a-path-element-while-using-a-solid-stroke-color-an-55046/apply-a-pattern-fill-to-a-path-element-while-using-a-solid-stroke-color-an-55046.cs",
+      "task_id": 55046,
+      "task": "Apply a pattern fill to a path element while using a solid stroke color, and generate SVG.",
+      "outputs": [
+        "apply-a-pattern-fill-to-a-path-element-while-using-a-solid-stroke-color-an-55046/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-a-red-to-blue-linear-gradient-using-paintbuilder-apply-to-path-strok-55040",
+      "file": "build-a-red-to-blue-linear-gradient-using-paintbuilder-apply-to-path-strok-55040/build-a-red-to-blue-linear-gradient-using-paintbuilder-apply-to-path-strok-55040.cs",
+      "task_id": 55040,
+      "task": "Build a red‑to‑blue linear gradient using PaintBuilder, apply to path stroke, and write SVG.",
+      "outputs": [
+        "build-a-red-to-blue-linear-gradient-using-paintbuilder-apply-to-path-strok-55040/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-an-svg-applying-a-pattern-defined-with-addpattern-to-one-shape-and-a-55048",
+      "file": "build-an-svg-applying-a-pattern-defined-with-addpattern-to-one-shape-and-a-55048/build-an-svg-applying-a-pattern-defined-with-addpattern-to-one-shape-and-a-55048.cs",
+      "task_id": 55048,
+      "task": "Build an SVG applying a pattern defined with AddPattern to one shape and a gradient to another; save the resulting artifact to a local file.",
+      "outputs": [
+        "build-an-svg-applying-a-pattern-defined-with-addpattern-to-one-shape-and-a-55048/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-an-svg-where-a-rectangle-uses-a-pattern-fill-and-a-circle-uses-gradi-55057",
+      "file": "build-an-svg-where-a-rectangle-uses-a-pattern-fill-and-a-circle-uses-gradi-55057/build-an-svg-where-a-rectangle-uses-a-pattern-fill-and-a-circle-uses-gradi-55057.cs",
+      "task_id": 55057,
+      "task": "Build an SVG where a rectangle uses a pattern fill and a circle uses gradient fill, then save.",
+      "outputs": [
+        "build-an-svg-where-a-rectangle-uses-a-pattern-fill-and-a-circle-uses-gradi-55057/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-an-svg-with-a-shape-having-both-pattern-fill-and-gradient-stroke-the-55064",
+      "file": "build-an-svg-with-a-shape-having-both-pattern-fill-and-gradient-stroke-the-55064/build-an-svg-with-a-shape-having-both-pattern-fill-and-gradient-stroke-the-55064.cs",
+      "task_id": 55064,
+      "task": "Build an SVG with a shape having both pattern fill and gradient stroke, then generate file.",
+      "outputs": [
+        "build-an-svg-with-a-shape-having-both-pattern-fill-and-gradient-stroke-the-55064/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "combine-a-pattern-fill-on-one-shape-and-a-linear-gradient-on-another-withi-55042",
+      "file": "combine-a-pattern-fill-on-one-shape-and-a-linear-gradient-on-another-withi-55042/combine-a-pattern-fill-on-one-shape-and-a-linear-gradient-on-another-withi-55042.cs",
+      "task_id": 55042,
+      "task": "Combine a pattern fill on one shape and a linear gradient on another within a single SVG; save the resulting artifact to a local file.",
+      "outputs": [
+        "combine-a-pattern-fill-on-one-shape-and-a-linear-gradient-on-another-withi-55042/outputs/combined.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "combine-fluent-builder-calls-to-set-fill-pattern-stroke-gradient-and-opaci-55056",
+      "file": "combine-fluent-builder-calls-to-set-fill-pattern-stroke-gradient-and-opaci-55056/combine-fluent-builder-calls-to-set-fill-pattern-stroke-gradient-and-opaci-55056.cs",
+      "task_id": 55056,
+      "task": "Combine fluent builder calls to set fill pattern, stroke gradient, and opacity on a shape, then generate SVG.",
+      "outputs": [
+        "combine-fluent-builder-calls-to-set-fill-pattern-stroke-gradient-and-opaci-55056/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "configure-a-circle-s-fill-with-a-gradient-and-its-stroke-with-a-pattern-us-55053",
+      "file": "configure-a-circle-s-fill-with-a-gradient-and-its-stroke-with-a-pattern-us-55053/configure-a-circle-s-fill-with-a-gradient-and-its-stroke-with-a-pattern-us-55053.cs",
+      "task_id": 55053,
+      "task": "Configure a circle's fill with a gradient and its stroke with a pattern using PaintBuilder, then save.",
+      "outputs": [
+        "configure-a-circle-s-fill-with-a-gradient-and-its-stroke-with-a-pattern-us-55053/outputs/circle-gradient-pattern.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "configure-a-shape-s-fill-using-paintserverid-referencing-a-gradient-set-so-55063",
+      "file": "configure-a-shape-s-fill-using-paintserverid-referencing-a-gradient-set-so-55063/configure-a-shape-s-fill-using-paintserverid-referencing-a-gradient-set-so-55063.cs",
+      "task_id": 55063,
+      "task": "Configure a shape's fill using PaintServerId referencing a gradient, set solid stroke color, then save SVG.",
+      "outputs": [
+        "configure-a-shape-s-fill-using-paintserverid-referencing-a-gradient-set-so-55063/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Drawing",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-gradient-transitioning-from-transparent-to-opaque-apply-to-rectan-55055",
+      "file": "create-a-gradient-transitioning-from-transparent-to-opaque-apply-to-rectan-55055/create-a-gradient-transitioning-from-transparent-to-opaque-apply-to-rectan-55055.cs",
+      "task_id": 55055,
+      "task": "Create a gradient transitioning from transparent to opaque, apply to rectangle fill, and save SVG.",
+      "outputs": [
+        "create-a-gradient-transitioning-from-transparent-to-opaque-apply-to-rectan-55055/outputs/gradient-rect.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-gradient-with-custom-stop-colors-apply-it-to-a-polygon-stroke-and-55059",
+      "file": "create-a-gradient-with-custom-stop-colors-apply-it-to-a-polygon-stroke-and-55059/create-a-gradient-with-custom-stop-colors-apply-it-to-a-polygon-stroke-and-55059.cs",
+      "task_id": 55059,
+      "task": "Create a gradient with custom stop colors, apply it to a polygon stroke, and output the SVG.",
+      "outputs": [
+        "create-a-gradient-with-custom-stop-colors-apply-it-to-a-polygon-stroke-and-55059/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-pattern-reference-it-in-a-rectangle-fill-and-output-the-svg-file",
+      "file": "create-a-pattern-reference-it-in-a-rectangle-fill-and-output-the-svg-file/create-a-pattern-reference-it-in-a-rectangle-fill-and-output-the-svg-file.cs",
+      "task_id": 55062,
+      "task": "Create a pattern, reference it in a rectangle fill, and output the SVG file.",
+      "outputs": [
+        "create-a-pattern-reference-it-in-a-rectangle-fill-and-output-the-svg-file/outputs/pattern-rect.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-visible-svg-line-define-a-linear-gradient-in-defs-reference-it-fr-55044",
+      "file": "create-a-visible-svg-line-define-a-linear-gradient-in-defs-reference-it-fr-55044/create-a-visible-svg-line-define-a-linear-gradient-in-defs-reference-it-fr-55044.cs",
+      "task_id": 55044,
+      "task": "Create a visible SVG line, define a linear gradient in defs, reference it from the line's stroke with PaintBuilder, and save SVG.",
+      "outputs": [
+        "create-a-visible-svg-line-define-a-linear-gradient-in-defs-reference-it-fr-55044/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-reusable-dots-pattern-reference-it-via-paintserverid-in-a-polygon-f-55039",
+      "file": "create-reusable-dots-pattern-reference-it-via-paintserverid-in-a-polygon-f-55039/create-reusable-dots-pattern-reference-it-via-paintserverid-in-a-polygon-f-55039.cs",
+      "task_id": 55039,
+      "task": "Create reusable \"dots\" pattern, reference it via PaintServerId in a polygon fill, then save.",
+      "outputs": [
+        "create-reusable-dots-pattern-reference-it-via-paintserverid-in-a-polygon-f-55039/outputs/dotsPattern.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-reusable-waves-pattern-reference-it-in-multiple-shapes-fills-and-ou-55050",
+      "file": "create-reusable-waves-pattern-reference-it-in-multiple-shapes-fills-and-ou-55050/create-reusable-waves-pattern-reference-it-in-multiple-shapes-fills-and-ou-55050.cs",
+      "task_id": 55050,
+      "task": "Create reusable \"waves\" pattern, reference it in multiple shapes' fills, and output the SVG.",
+      "outputs": [
+        "create-reusable-waves-pattern-reference-it-in-multiple-shapes-fills-and-ou-55050/outputs/waves.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-two-distinct-patterns-apply-one-to-a-rectangle-and-the-other-to-a-c-55045",
+      "file": "create-two-distinct-patterns-apply-one-to-a-rectangle-and-the-other-to-a-c-55045/create-two-distinct-patterns-apply-one-to-a-rectangle-and-the-other-to-a-c-55045.cs",
+      "task_id": 55045,
+      "task": "Create two distinct patterns, apply one to a rectangle and the other to a circle, then output SVG.",
+      "outputs": [
+        "create-two-distinct-patterns-apply-one-to-a-rectangle-and-the-other-to-a-c-55045/outputs/patterns.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-diagonal-stripe-pattern-with-paintbuilder-fill-a-circle-and-outpu-55038",
+      "file": "define-a-diagonal-stripe-pattern-with-paintbuilder-fill-a-circle-and-outpu-55038/define-a-diagonal-stripe-pattern-with-paintbuilder-fill-a-circle-and-outpu-55038.cs",
+      "task_id": 55038,
+      "task": "Define a diagonal stripe pattern with PaintBuilder, fill a circle, and output the SVG.",
+      "outputs": [
+        "define-a-diagonal-stripe-pattern-with-paintbuilder-fill-a-circle-and-outpu-55038/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-gradient-with-paintbuilder-assign-it-to-multiple-shapes-fills-and-55065",
+      "file": "define-a-gradient-with-paintbuilder-assign-it-to-multiple-shapes-fills-and-55065/define-a-gradient-with-paintbuilder-assign-it-to-multiple-shapes-fills-and-55065.cs",
+      "task_id": 55065,
+      "task": "Define a gradient with PaintBuilder, assign it to multiple shapes' fills, and save the combined SVG.",
+      "outputs": [
+        "define-a-gradient-with-paintbuilder-assign-it-to-multiple-shapes-fills-and-55065/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-linear-gradient-with-offset-stops-use-paintserverid-for-text-fill-55047",
+      "file": "define-a-linear-gradient-with-offset-stops-use-paintserverid-for-text-fill-55047/define-a-linear-gradient-with-offset-stops-use-paintserverid-for-text-fill-55047.cs",
+      "task_id": 55047,
+      "task": "Define a linear gradient with offset stops, use PaintServerId for text fill, and save SVG.",
+      "outputs": [
+        "define-a-linear-gradient-with-offset-stops-use-paintserverid-for-text-fill-55047/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "define-a-pattern-apply-it-to-a-path-element-and-output-the-resulting-svg-file",
+      "file": "define-a-pattern-apply-it-to-a-path-element-and-output-the-resulting-svg-file/define-a-pattern-apply-it-to-a-path-element-and-output-the-resulting-svg-file.cs",
+      "task_id": 55054,
+      "task": "Define a pattern, apply it to a path element, and output the resulting SVG file.",
+      "outputs": [
+        "define-a-pattern-apply-it-to-a-path-element-and-output-the-resulting-svg-file/outputs/pattern-path.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-pattern-containing-an-image-with-a-local-file-reference-in-defs-a-55052",
+      "file": "define-a-pattern-containing-an-image-with-a-local-file-reference-in-defs-a-55052/define-a-pattern-containing-an-image-with-a-local-file-reference-in-defs-a-55052.cs",
+      "task_id": 55052,
+      "task": "Define a pattern containing an image with a local file reference in defs, apply it to a rectangle fill, and save SVG with its local resources.",
+      "outputs": [
+        "define-a-pattern-containing-an-image-with-a-local-file-reference-in-defs-a-55052/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "image.png"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "define-a-pattern-repeating-a-small-star-shape-fill-a-complex-path-and-gene-55060",
+      "file": "define-a-pattern-repeating-a-small-star-shape-fill-a-complex-path-and-gene-55060/define-a-pattern-repeating-a-small-star-shape-fill-a-complex-path-and-gene-55060.cs",
+      "task_id": 55060,
+      "task": "Define a pattern repeating a small star shape, fill a complex path, and generate the SVG document.",
+      "outputs": [
+        "define-a-pattern-repeating-a-small-star-shape-fill-a-complex-path-and-gene-55060/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-reusable-pattern-containing-circles-and-squares-in-defs-through-n-55043",
+      "file": "define-a-reusable-pattern-containing-circles-and-squares-in-defs-through-n-55043/define-a-reusable-pattern-containing-circles-and-squares-in-defs-through-n-55043.cs",
+      "task_id": 55043,
+      "task": "Define a reusable pattern containing circles and squares in defs through nested builder calls, apply its PaintServerId to an ellipse fill, and save SVG.",
+      "outputs": [
+        "define-a-reusable-pattern-containing-circles-and-squares-in-defs-through-n-55043/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "define-a-three-stop-linear-gradient-assign-it-to-rectangle-fill-and-genera-55041",
+      "file": "define-a-three-stop-linear-gradient-assign-it-to-rectangle-fill-and-genera-55041/define-a-three-stop-linear-gradient-assign-it-to-rectangle-fill-and-genera-55041.cs",
+      "task_id": 55041,
+      "task": "Define a three‑stop linear gradient, assign it to rectangle fill, and generate SVG document.",
+      "outputs": [
+        "define-a-three-stop-linear-gradient-assign-it-to-rectangle-fill-and-genera-55041/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "fluently-chain-configuration-to-set-rectangle-fill-pattern-and-stroke-colo-55049",
+      "file": "fluently-chain-configuration-to-set-rectangle-fill-pattern-and-stroke-colo-55049/fluently-chain-configuration-to-set-rectangle-fill-pattern-and-stroke-colo-55049.cs",
+      "task_id": 55049,
+      "task": "Fluently chain configuration to set rectangle fill pattern and stroke color in one statement, then save.",
+      "outputs": [
+        "fluently-chain-configuration-to-set-rectangle-fill-pattern-and-stroke-colo-55049/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "insert-a-pattern-definition-into-an-svg-and-apply-it-to-an-element-then-sa-54617",
+      "file": "insert-a-pattern-definition-into-an-svg-and-apply-it-to-an-element-then-sa-54617/insert-a-pattern-definition-into-an-svg-and-apply-it-to-an-element-then-sa-54617.cs",
+      "task_id": 54617,
+      "task": "Insert a pattern definition into an SVG and apply it to an element, then save the SVG.",
+      "outputs": [
+        "insert-a-pattern-definition-into-an-svg-and-apply-it-to-an-element-then-sa-54617/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "instantiate-paintbuilder-add-a-star-pattern-fill-a-rectangle-and-save-the-55037",
+      "file": "instantiate-paintbuilder-add-a-star-pattern-fill-a-rectangle-and-save-the-55037/instantiate-paintbuilder-add-a-star-pattern-fill-a-rectangle-and-save-the-55037.cs",
+      "task_id": 55037,
+      "task": "Instantiate PaintBuilder, add a star pattern, fill a rectangle, and save the SVG file.",
+      "outputs": [
+        "instantiate-paintbuilder-add-a-star-pattern-fill-a-rectangle-and-save-the-55037/outputs/pattern-stars.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    }
+  ]
+}
