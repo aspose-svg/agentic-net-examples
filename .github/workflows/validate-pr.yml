@@ -32,7 +32,7 @@ jobs:
             ok=1
             grep -qE 'static (async Task|void) Main' "$file" || { echo "::error file=$file::no Main() entry point"; ok=0; }
             grep -q 'using Aspose.Svg' "$file" || { echo "::error file=$file::does not use Aspose.SVG"; ok=0; }
-            if grep -qE '[A-Za-z]:\\|file:///[A-Za-z]:' "$file"; then echo "::error file=$file::absolute local path"; ok=0; fi
+            if grep -qE '"[A-Za-z]:[\\/]|file:///[A-Za-z]:' "$file"; then echo "::error file=$file::absolute local path"; ok=0; fi
             if grep -qE 'Console[.]Read(Line|Key)' "$file"; then echo "::warning file=$file::waits for console input"; fi
             if [ $ok = 1 ]; then PASS=$((PASS + 1)); else FAIL=$((FAIL + 1)); fi
           done <<< "$CHANGED"
