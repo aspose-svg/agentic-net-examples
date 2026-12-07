@@ -1,0 +1,85 @@
+{
+  "category": "configuration",
+  "display_name": "Configuration",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 3,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "configure-a-local-fonts-lookup-folder-before-loading-an-svg-add-a-global-t-54999",
+      "file": "configure-a-local-fonts-lookup-folder-before-loading-an-svg-add-a-global-t-54999/configure-a-local-fonts-lookup-folder-before-loading-an-svg-add-a-global-t-54999.cs",
+      "task_id": 54999,
+      "task": "Configure a local fonts lookup folder before loading an SVG, add a global text CSS rule, outline the text with SVGSaveOptions.VectorizeText, and save SVG.",
+      "outputs": [
+        "configure-a-local-fonts-lookup-folder-before-loading-an-svg-add-a-global-t-54999/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "document.CreateElementNS(…)"
+      ]
+    },
+    {
+      "name": "configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979",
+      "file": "configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979/configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979.cs",
+      "task_id": 54979,
+      "task": "Configure IUserAgentService.FontsSettings.SetFontsLookupFolder before loading a local SVG, outline its text with SVGSaveOptions.VectorizeText, and save SVG.",
+      "outputs": [
+        "configure-iuseragentservice-fontssettings-setfontslookupfolder-before-load-54979/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Services",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "new SVGSaveOptions { VectorizeText = true }",
+        "new Configuration()"
+      ]
+    },
+    {
+      "name": "create-a-configuration-before-loading-an-svg-set-iuseragentservice-charset-54986",
+      "file": "create-a-configuration-before-loading-an-svg-set-iuseragentservice-charset-54986/create-a-configuration-before-loading-an-svg-set-iuseragentservice-charset-54986.cs",
+      "task_id": 54986,
+      "task": "Create a Configuration before loading an SVG, set IUserAgentService.CharSet to match its input encoding, load the local document with that configuration, and save SVG.",
+      "outputs": [
+        "create-a-configuration-before-loading-an-svg-set-iuseragentservice-charset-54986/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Services",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "new Configuration()"
+      ]
+    }
+  ]
+}
