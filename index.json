@@ -3,13 +3,18 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 75,
-  "total_categories": 1,
+  "total_examples": 201,
+  "total_categories": 2,
   "categories": [
     {
       "slug": "builders",
       "display_name": "Builders",
       "total": 75
+    },
+    {
+      "slug": "colors",
+      "display_name": "Colors",
+      "total": 126
     }
   ]
 }

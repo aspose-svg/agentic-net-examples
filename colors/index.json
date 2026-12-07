@@ -1,0 +1,2793 @@
+{
+  "category": "colors",
+  "display_name": "Colors",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 126,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "change-the-fill-attribute-of-an-element-in-an-svg-then-save-the-modified-s-54614",
+      "file": "change-the-fill-attribute-of-an-element-in-an-svg-then-save-the-modified-s-54614/change-the-fill-attribute-of-an-element-in-an-svg-then-save-the-modified-s-54614.cs",
+      "task_id": 54614,
+      "task": "Change the fill attribute of an element in an SVG, then save the modified SVG file.",
+      "outputs": [
+        "change-the-fill-attribute-of-an-element-in-an-svg-then-save-the-modified-s-54614/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "change-the-stroke-attribute-of-elements-in-an-svg-to-a-new-value-and-save-54613",
+      "file": "change-the-stroke-attribute-of-elements-in-an-svg-to-a-new-value-and-save-54613/change-the-stroke-attribute-of-elements-in-an-svg-to-a-new-value-and-save-54613.cs",
+      "task_id": 54613,
+      "task": "Change the stroke attribute of elements in an SVG to a new value and save the document.",
+      "outputs": [
+        "change-the-stroke-attribute-of-elements-in-an-svg-to-a-new-value-and-save-54613/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "generate-an-svg-with-a-programmatically-defined-fill-and-save-the-svg-for-54621",
+      "file": "generate-an-svg-with-a-programmatically-defined-fill-and-save-the-svg-for-54621/generate-an-svg-with-a-programmatically-defined-fill-and-save-the-svg-for-54621.cs",
+      "task_id": 54621,
+      "task": "Generate an SVG with a programmatically defined fill and save the SVG for later use.",
+      "outputs": [
+        "generate-an-svg-with-a-programmatically-defined-fill-and-save-the-svg-for-54621/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55134",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55134/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55134.cs",
+      "task_id": 55134,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff0000 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55134/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55135",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55135/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55135.cs",
+      "task_id": 55135,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #00ff00 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55135/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55136",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55136/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55136.cs",
+      "task_id": 55136,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #0000ff using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55136/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55137",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55137/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55137.cs",
+      "task_id": 55137,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ffff00 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55137/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55138",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55138/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55138.cs",
+      "task_id": 55138,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff00ff using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55138/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55139",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55139/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55139.cs",
+      "task_id": 55139,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #00ffff using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55139/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55140",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55140/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55140.cs",
+      "task_id": 55140,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #c0c0c0 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55140/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55141",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55141/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55141.cs",
+      "task_id": 55141,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #808080 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55141/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55142",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55142/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55142.cs",
+      "task_id": 55142,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ffa500 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55142/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55143",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55143/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55143.cs",
+      "task_id": 55143,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #800080 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55143/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55144",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55144/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55144.cs",
+      "task_id": 55144,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff4500 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55144/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55145",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55145/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55145.cs",
+      "task_id": 55145,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #1e90ff using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55145/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55146",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55146/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55146.cs",
+      "task_id": 55146,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #32cd32 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55146/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55147",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55147/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55147.cs",
+      "task_id": 55147,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff1493 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55147/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55148",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55148/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55148.cs",
+      "task_id": 55148,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #8b0000 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55148/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55149",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55149/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55149.cs",
+      "task_id": 55149,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ffd700 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55149/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55150",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55150/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55150.cs",
+      "task_id": 55150,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #00bfff using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55150/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55151",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55151/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55151.cs",
+      "task_id": 55151,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff69b4 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55151/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55152",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55152/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55152.cs",
+      "task_id": 55152,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #7fff00 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55152/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55153",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55153/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55153.cs",
+      "task_id": 55153,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff8c00 using an inline style, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55153/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55154",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55154/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55154.cs",
+      "task_id": 55154,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff6347 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55154/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55155",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55155/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55155.cs",
+      "task_id": 55155,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #4682b4 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55155/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55156",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55156/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55156.cs",
+      "task_id": 55156,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #6a5acd using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55156/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55157",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55157/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55157.cs",
+      "task_id": 55157,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #20b2aa using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55157/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55158",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55158/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55158.cs",
+      "task_id": 55158,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #d2691e using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55158/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55159",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55159/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55159.cs",
+      "task_id": 55159,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #b22222 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55159/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55160",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55160/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55160.cs",
+      "task_id": 55160,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #ff4500 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55160/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55161",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55161/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55161.cs",
+      "task_id": 55161,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #2e8b57 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55161/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55162",
+      "file": "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55162/load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55162.cs",
+      "task_id": 55162,
+      "task": "Load a local SVG, create a rectangle covering its viewBox, prepend it before painted content, set its fill to #add8e6 using an internal CSS rule, and save the updated SVG.",
+      "outputs": [
+        "load-a-local-svg-create-a-rectangle-covering-its-viewbox-prepend-it-before-55162/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-apply-a-css-selector-to-change-fill-color-of-all-pat-54647",
+      "file": "load-a-local-svg-file-apply-a-css-selector-to-change-fill-color-of-all-pat-54647/load-a-local-svg-file-apply-a-css-selector-to-change-fill-color-of-all-pat-54647.cs",
+      "task_id": 54647,
+      "task": "Load a local SVG file, apply a CSS selector to change fill color of all <path> elements, and save.",
+      "outputs": [
+        "load-a-local-svg-file-apply-a-css-selector-to-change-fill-color-of-all-pat-54647/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-select-all-circle-elements-with-queryselectorall-cha-54665",
+      "file": "load-a-local-svg-file-select-all-circle-elements-with-queryselectorall-cha-54665/load-a-local-svg-file-select-all-circle-elements-with-queryselectorall-cha-54665.cs",
+      "task_id": 54665,
+      "task": "Load a local SVG file, select all <circle> elements with QuerySelectorAll, change fill to \"#00FF00\", and save.",
+      "outputs": [
+        "load-a-local-svg-file-select-all-circle-elements-with-queryselectorall-cha-54665/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666",
+      "file": "load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs",
+      "task_id": 54666,
+      "task": "Load a local SVG file, use XPath \"//rect[@id='background']\" to change fill to \"#FFFFFF\", and save.",
+      "outputs": [
+        "load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Dom.XPath",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.Evaluate(…) (XPath)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-a-background-rectangle-covering-the-canvas-with-fill-color-55129",
+      "file": "load-an-svg-add-a-background-rectangle-covering-the-canvas-with-fill-color-55129/load-an-svg-add-a-background-rectangle-covering-the-canvas-with-fill-color-55129.cs",
+      "task_id": 55129,
+      "task": "Load an SVG, add a background rectangle covering the canvas with fill color RGBA 255,255,255,0.5, then save.",
+      "outputs": [
+        "load-an-svg-add-a-background-rectangle-covering-the-canvas-with-fill-color-55129/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-a-visible-line-from-0-0-to-200-200-with-stroke-00ff00-and-55126",
+      "file": "load-an-svg-add-a-visible-line-from-0-0-to-200-200-with-stroke-00ff00-and-55126/load-an-svg-add-a-visible-line-from-0-0-to-200-200-with-stroke-00ff00-and-55126.cs",
+      "task_id": 55126,
+      "task": "Load an SVG, add a visible line from 0,0 to 200,200 with stroke #00FF00 and stroke-width 2, and save.",
+      "outputs": [
+        "load-an-svg-add-a-visible-line-from-0-0-to-200-200-with-stroke-00ff00-and-55126/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-add-the-comment-generated-locally-and-save-the-updated-svg",
+      "file": "load-an-svg-add-the-comment-generated-locally-and-save-the-updated-svg/load-an-svg-add-the-comment-generated-locally-and-save-the-updated-svg.cs",
+      "task_id": 54659,
+      "task": "Load an SVG, add the comment \"Generated locally\", and save the updated SVG.",
+      "outputs": [
+        "load-an-svg-add-the-comment-generated-locally-and-save-the-updated-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-hsla-240-100-50-0-5-to-stroke-of-all-line-elements-then-save",
+      "file": "load-an-svg-apply-hsla-240-100-50-0-5-to-stroke-of-all-line-elements-then-save/load-an-svg-apply-hsla-240-100-50-0-5-to-stroke-of-all-line-elements-then-save.cs",
+      "task_id": 55117,
+      "task": "Load an SVG, apply HSLA 240,100%,50%,0.5 to stroke of all <line> elements, then save.",
+      "outputs": [
+        "load-an-svg-apply-hsla-240-100-50-0-5-to-stroke-of-all-line-elements-then-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-rgba-128-0-128-0-3-to-fill-of-all-polygon-elements-and-save",
+      "file": "load-an-svg-apply-rgba-128-0-128-0-3-to-fill-of-all-polygon-elements-and-save/load-an-svg-apply-rgba-128-0-128-0-3-to-fill-of-all-polygon-elements-and-save.cs",
+      "task_id": 55116,
+      "task": "Load an SVG, apply RGBA 128,0,128,0.3 to fill of all <polygon> elements, and save.",
+      "outputs": [
+        "load-an-svg-apply-rgba-128-0-128-0-3-to-fill-of-all-polygon-elements-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-fill-attributes-of-all-circles-and-save-to-a-zip-archiv-54721",
+      "file": "load-an-svg-change-fill-attributes-of-all-circles-and-save-to-a-zip-archiv-54721/load-an-svg-change-fill-attributes-of-all-circles-and-save-to-a-zip-archiv-54721.cs",
+      "task_id": 54721,
+      "task": "Load an SVG, change fill attributes of all circles, and save to a zip archive; implement the documented custom ResourceHandler using System.IO.Compression and package the SVG with local resources.",
+      "outputs": [
+        "load-an-svg-change-fill-attributes-of-all-circles-and-save-to-a-zip-archiv-54721/outputs/output.zip"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.IO",
+        "System.IO.Compression"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-fill-color-of-all-circle-elements-to-named-red-and-save-55102",
+      "file": "load-an-svg-change-fill-color-of-all-circle-elements-to-named-red-and-save-55102/load-an-svg-change-fill-color-of-all-circle-elements-to-named-red-and-save-55102.cs",
+      "task_id": 55102,
+      "task": "Load an SVG, change fill color of all <circle> elements to named red, and save the SVG.",
+      "outputs": [
+        "load-an-svg-change-fill-color-of-all-circle-elements-to-named-red-and-save-55102/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-fill-color-of-all-path-elements-to-rgb-255-0-255-and-sa-55104",
+      "file": "load-an-svg-change-fill-color-of-all-path-elements-to-rgb-255-0-255-and-sa-55104/load-an-svg-change-fill-color-of-all-path-elements-to-rgb-255-0-255-and-sa-55104.cs",
+      "task_id": 55104,
+      "task": "Load an SVG, change fill color of all <path> elements to RGB 255,0,255, and save the modified SVG.",
+      "outputs": [
+        "load-an-svg-change-fill-color-of-all-path-elements-to-rgb-255-0-255-and-sa-55104/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-fill-color-of-all-rect-elements-to-hexadecimal-00ff00-t-55103",
+      "file": "load-an-svg-change-fill-color-of-all-rect-elements-to-hexadecimal-00ff00-t-55103/load-an-svg-change-fill-color-of-all-rect-elements-to-hexadecimal-00ff00-t-55103.cs",
+      "task_id": 55103,
+      "task": "Load an SVG, change fill color of all <rect> elements to hexadecimal #00FF00, then save the updated file.",
+      "outputs": [
+        "load-an-svg-change-fill-color-of-all-rect-elements-to-hexadecimal-00ff00-t-55103/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-stroke-color-of-all-line-elements-to-hexadecimal-123abc-55105",
+      "file": "load-an-svg-change-stroke-color-of-all-line-elements-to-hexadecimal-123abc-55105/load-an-svg-change-stroke-color-of-all-line-elements-to-hexadecimal-123abc-55105.cs",
+      "task_id": 55105,
+      "task": "Load an SVG, change stroke color of all <line> elements to hexadecimal #123ABC, and save the edited SVG.",
+      "outputs": [
+        "load-an-svg-change-stroke-color-of-all-line-elements-to-hexadecimal-123abc-55105/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-stroke-color-of-all-polygon-elements-using-rgba-0-128-2-55107",
+      "file": "load-an-svg-change-stroke-color-of-all-polygon-elements-using-rgba-0-128-2-55107/load-an-svg-change-stroke-color-of-all-polygon-elements-using-rgba-0-128-2-55107.cs",
+      "task_id": 55107,
+      "task": "Load an SVG, change stroke color of all <polygon> elements using RGBA 0,128,255,0.5, and save.",
+      "outputs": [
+        "load-an-svg-change-stroke-color-of-all-polygon-elements-using-rgba-0-128-2-55107/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106",
+      "file": "load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106/load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106.cs",
+      "task_id": 55106,
+      "task": "Load an SVG, change stroke color of all <polyline> elements to the named color blue, then save.",
+      "outputs": [
+        "load-an-svg-change-stroke-color-of-all-polyline-elements-to-the-named-colo-55106/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-convert-hexadecimal-1a2b3c-to-rgb-and-write-the-result-to-a-te-55120",
+      "file": "load-an-svg-convert-hexadecimal-1a2b3c-to-rgb-and-write-the-result-to-a-te-55120/load-an-svg-convert-hexadecimal-1a2b3c-to-rgb-and-write-the-result-to-a-te-55120.cs",
+      "task_id": 55120,
+      "task": "Load an SVG, convert hexadecimal #1A2B3C to RGB and write the result to a text file.",
+      "outputs": [
+        "load-an-svg-convert-hexadecimal-1a2b3c-to-rgb-and-write-the-result-to-a-te-55120/outputs/color.txt"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")"
+      ]
+    },
+    {
+      "name": "load-an-svg-convert-hexadecimal-ff4500-to-rgb-equivalent-and-save-the-conv-55121",
+      "file": "load-an-svg-convert-hexadecimal-ff4500-to-rgb-equivalent-and-save-the-conv-55121/load-an-svg-convert-hexadecimal-ff4500-to-rgb-equivalent-and-save-the-conv-55121.cs",
+      "task_id": 55121,
+      "task": "Load an SVG, convert hexadecimal #FF4500 to RGB equivalent and save the conversion output in a JSON file.",
+      "outputs": [
+        "load-an-svg-convert-hexadecimal-ff4500-to-rgb-equivalent-and-save-the-conv-55121/outputs/output.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")"
+      ]
+    },
+    {
+      "name": "load-an-svg-convert-hsla-60-100-50-1-to-hexadecimal-and-store-the-value-in-55122",
+      "file": "load-an-svg-convert-hsla-60-100-50-1-to-hexadecimal-and-store-the-value-in-55122/load-an-svg-convert-hsla-60-100-50-1-to-hexadecimal-and-store-the-value-in-55122.cs",
+      "task_id": 55122,
+      "task": "Load an SVG, convert HSLA 60,100%,50%,1 to hexadecimal and store the value in a JSON file.",
+      "outputs": [
+        "load-an-svg-convert-hsla-60-100-50-1-to-hexadecimal-and-store-the-value-in-55122/outputs/color.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-a-new-circle-with-fill-color-ff8800-add-it-to-the-docum-55124",
+      "file": "load-an-svg-create-a-new-circle-with-fill-color-ff8800-add-it-to-the-docum-55124/load-an-svg-create-a-new-circle-with-fill-color-ff8800-add-it-to-the-docum-55124.cs",
+      "task_id": 55124,
+      "task": "Load an SVG, create a new <circle> with fill color #FF8800, add it to the document, then save.",
+      "outputs": [
+        "load-an-svg-create-a-new-circle-with-fill-color-ff8800-add-it-to-the-docum-55124/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125",
+      "file": "load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125/load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125.cs",
+      "task_id": 55125,
+      "task": "Load an SVG, create <rect> element with width 100, height 50, and stroke color #123456, then save.",
+      "outputs": [
+        "load-an-svg-create-rect-element-with-width-100-height-50-and-stroke-color-55125/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-the-textcontent-of-its-style-element-to-replace-css-class-55197",
+      "file": "load-an-svg-edit-the-textcontent-of-its-style-element-to-replace-css-class-55197/load-an-svg-edit-the-textcontent-of-its-style-element-to-replace-css-class-55197.cs",
+      "task_id": 55197,
+      "task": "Load an SVG, edit the TextContent of its style element to replace CSS class fill declarations, and save SVG.",
+      "outputs": [
+        "load-an-svg-edit-the-textcontent-of-its-style-element-to-replace-css-class-55197/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Text.RegularExpressions"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-colors-and-create-a-csv-listing-each-color-code-with-o-55101",
+      "file": "load-an-svg-extract-colors-and-create-a-csv-listing-each-color-code-with-o-55101/load-an-svg-extract-colors-and-create-a-csv-listing-each-color-code-with-o-55101.cs",
+      "task_id": 55101,
+      "task": "Load an SVG, extract colors and create a CSV listing each color code with occurrence count, then save.",
+      "outputs": [
+        "load-an-svg-extract-colors-and-create-a-csv-listing-each-color-code-with-o-55101/outputs/colors.csv"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-unique-colors-and-generate-an-svg-palette-displaying-e-55100",
+      "file": "load-an-svg-extract-unique-colors-and-generate-an-svg-palette-displaying-e-55100/load-an-svg-extract-unique-colors-and-generate-an-svg-palette-displaying-e-55100.cs",
+      "task_id": 55100,
+      "task": "Load an SVG, extract unique colors and generate an SVG palette displaying each color a square, then save.",
+      "outputs": [
+        "load-an-svg-extract-unique-colors-and-generate-an-svg-palette-displaying-e-55100/outputs/palette.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-extract-unique-colors-from-attributes-styles-and-gradients-and-55099",
+      "file": "load-an-svg-extract-unique-colors-from-attributes-styles-and-gradients-and-55099/load-an-svg-extract-unique-colors-from-attributes-styles-and-gradients-and-55099.cs",
+      "task_id": 55099,
+      "task": "Load an SVG, extract unique colors from attributes, styles, and gradients, and save as JSON report.",
+      "outputs": [
+        "load-an-svg-extract-unique-colors-from-attributes-styles-and-gradients-and-55099/outputs/colors.json"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO",
+        "System.Text.Json"
+      ],
+      "key_apis": [
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-prepend-a-canvas-sized-background-rectangle-and-use-internal-c-55118",
+      "file": "load-an-svg-prepend-a-canvas-sized-background-rectangle-and-use-internal-c-55118/load-an-svg-prepend-a-canvas-sized-background-rectangle-and-use-internal-c-55118.cs",
+      "task_id": 55118,
+      "task": "Load an SVG, prepend a canvas-sized background rectangle and use internal CSS to set its fill to #EFEFEF, then save.",
+      "outputs": [
+        "load-an-svg-prepend-a-canvas-sized-background-rectangle-and-use-internal-c-55118/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-prepend-a-canvas-sized-background-rectangle-apply-its-fill-thr-55180",
+      "file": "load-an-svg-prepend-a-canvas-sized-background-rectangle-apply-its-fill-thr-55180/load-an-svg-prepend-a-canvas-sized-background-rectangle-apply-its-fill-thr-55180.cs",
+      "task_id": 55180,
+      "task": "Load an SVG, prepend a canvas-sized background rectangle, apply its fill through a CSS rule, and save.",
+      "outputs": [
+        "load-an-svg-prepend-a-canvas-sized-background-rectangle-apply-its-fill-thr-55180/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-prepend-a-canvas-sized-rectangle-with-inline-fill-lightgray-be-55119",
+      "file": "load-an-svg-prepend-a-canvas-sized-rectangle-with-inline-fill-lightgray-be-55119/load-an-svg-prepend-a-canvas-sized-rectangle-with-inline-fill-lightgray-be-55119.cs",
+      "task_id": 55119,
+      "task": "Load an SVG, prepend a canvas-sized rectangle with inline fill lightgray behind existing content, and save.",
+      "outputs": [
+        "load-an-svg-prepend-a-canvas-sized-rectangle-with-inline-fill-lightgray-be-55119/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-remove-fill-attributes-from-all-path-elements-and-save-to-a-file",
+      "file": "load-an-svg-remove-fill-attributes-from-all-path-elements-and-save-to-a-file/load-an-svg-remove-fill-attributes-from-all-path-elements-and-save-to-a-file.cs",
+      "task_id": 54712,
+      "task": "Load an SVG, remove fill attributes from all path elements, and save to a file.",
+      "outputs": [
+        "load-an-svg-remove-fill-attributes-from-all-path-elements-and-save-to-a-file/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-remove-stroke-attributes-from-all-polyline-elements-and-save-t-54738",
+      "file": "load-an-svg-remove-stroke-attributes-from-all-polyline-elements-and-save-t-54738/load-an-svg-remove-stroke-attributes-from-all-polyline-elements-and-save-t-54738.cs",
+      "task_id": 54738,
+      "task": "Load an SVG, remove stroke attributes from all polyline elements, and save to a zip archive; implement the documented custom ResourceHandler using System.IO.Compression and package the SVG with local resources.",
+      "outputs": [
+        "load-an-svg-remove-stroke-attributes-from-all-polyline-elements-and-save-t-54738/outputs/output.zip"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.IO",
+        "System.IO.Compression"
+      ],
+      "key_apis": [
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-all-fill-colors-named-red-with-hsla-0-100-50-0-4-and-s-55130",
+      "file": "load-an-svg-replace-all-fill-colors-named-red-with-hsla-0-100-50-0-4-and-s-55130/load-an-svg-replace-all-fill-colors-named-red-with-hsla-0-100-50-0-4-and-s-55130.cs",
+      "task_id": 55130,
+      "task": "Load an SVG, replace all fill colors named red with HSLA 0,100%,50%,0.4, and save the updated SVG.",
+      "outputs": [
+        "load-an-svg-replace-all-fill-colors-named-red-with-hsla-0-100-50-0-4-and-s-55130/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-all-instances-of-the-named-color-green-with-rgba-0-255-55112",
+      "file": "load-an-svg-replace-all-instances-of-the-named-color-green-with-rgba-0-255-55112/load-an-svg-replace-all-instances-of-the-named-color-green-with-rgba-0-255-55112.cs",
+      "task_id": 55112,
+      "task": "Load an SVG, replace all instances of the named color green with RGBA 0,255,0,0.6, and save.",
+      "outputs": [
+        "load-an-svg-replace-all-instances-of-the-named-color-green-with-rgba-0-255-55112/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-all-stroke-colors-named-black-with-rgba-0-0-0-0-6-then-55131",
+      "file": "load-an-svg-replace-all-stroke-colors-named-black-with-rgba-0-0-0-0-6-then-55131/load-an-svg-replace-all-stroke-colors-named-black-with-rgba-0-0-0-0-6-then-55131.cs",
+      "task_id": 55131,
+      "task": "Load an SVG, replace all stroke colors named black with RGBA 0,0,0,0.6, then save the document.",
+      "outputs": [
+        "load-an-svg-replace-all-stroke-colors-named-black-with-rgba-0-0-0-0-6-then-55131/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-fill-color-cccccc-with-fill-color-333333-throughout-th-55111",
+      "file": "load-an-svg-replace-fill-color-cccccc-with-fill-color-333333-throughout-th-55111/load-an-svg-replace-fill-color-cccccc-with-fill-color-333333-throughout-th-55111.cs",
+      "task_id": 55111,
+      "task": "Load an SVG, replace fill color #CCCCCC with fill color #333333 throughout the document, and save SVG.",
+      "outputs": [
+        "load-an-svg-replace-fill-color-cccccc-with-fill-color-333333-throughout-th-55111/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196",
+      "file": "load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196.cs",
+      "task_id": 55196,
+      "task": "Load an SVG, select gradient stop children inside defs, update their stop-color attributes, and save.",
+      "outputs": [
+        "load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-fill-opacity-of-all-ellipse-elements-to-0-4-and-write-upda-55114",
+      "file": "load-an-svg-set-fill-opacity-of-all-ellipse-elements-to-0-4-and-write-upda-55114/load-an-svg-set-fill-opacity-of-all-ellipse-elements-to-0-4-and-write-upda-55114.cs",
+      "task_id": 55114,
+      "task": "Load an SVG, set fill-opacity of all <ellipse> elements to 0.4, and write updated SVG to disk.",
+      "outputs": [
+        "load-an-svg-set-fill-opacity-of-all-ellipse-elements-to-0-4-and-write-upda-55114/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-global-fill-opacity-to-0-5-for-the-entire-document-and-sav-55132",
+      "file": "load-an-svg-set-global-fill-opacity-to-0-5-for-the-entire-document-and-sav-55132/load-an-svg-set-global-fill-opacity-to-0-5-for-the-entire-document-and-sav-55132.cs",
+      "task_id": 55132,
+      "task": "Load an SVG, set global fill-opacity to 0.5 for the entire document and save the result.",
+      "outputs": [
+        "load-an-svg-set-global-fill-opacity-to-0-5-for-the-entire-document-and-sav-55132/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133",
+      "file": "load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133.cs",
+      "task_id": 55133,
+      "task": "Load an SVG, set global stroke-opacity to 0.3 for all elements and save the updated file.",
+      "outputs": [
+        "load-an-svg-set-global-stroke-opacity-to-0-3-for-all-elements-and-save-the-55133/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-set-stroke-opacity-of-all-path-elements-to-0-75-then-save-the-55115",
+      "file": "load-an-svg-set-stroke-opacity-of-all-path-elements-to-0-75-then-save-the-55115/load-an-svg-set-stroke-opacity-of-all-path-elements-to-0-75-then-save-the-55115.cs",
+      "task_id": 55115,
+      "task": "Load an SVG, set stroke-opacity of all <path> elements to 0.75, then save the resulting SVG file.",
+      "outputs": [
+        "load-an-svg-set-stroke-opacity-of-all-path-elements-to-0-75-then-save-the-55115/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-update-color-declarations-in-the-textcontent-of-its-style-elem-55195",
+      "file": "load-an-svg-update-color-declarations-in-the-textcontent-of-its-style-elem-55195/load-an-svg-update-color-declarations-in-the-textcontent-of-its-style-elem-55195.cs",
+      "task_id": 55195,
+      "task": "Load an SVG, update color declarations in the TextContent of its style element, and save SVG.",
+      "outputs": [
+        "load-an-svg-update-color-declarations-in-the-textcontent-of-its-style-elem-55195/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Text.RegularExpressions"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)"
+      ]
+    },
+    {
+      "name": "load-svg-add-a-background-rectangle-with-a-solid-color-then-save-the-svg",
+      "file": "load-svg-add-a-background-rectangle-with-a-solid-color-then-save-the-svg/load-svg-add-a-background-rectangle-with-a-solid-color-then-save-the-svg.cs",
+      "task_id": 55179,
+      "task": "Load SVG, add a background rectangle with a solid color, then save the SVG.",
+      "outputs": [
+        "load-svg-add-a-background-rectangle-with-a-solid-color-then-save-the-svg/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-adjust-the-overall-opacity-attribute-on-the-root-element-to-50-th-55190",
+      "file": "load-svg-adjust-the-overall-opacity-attribute-on-the-root-element-to-50-th-55190/load-svg-adjust-the-overall-opacity-attribute-on-the-root-element-to-50-th-55190.cs",
+      "task_id": 55190,
+      "task": "Load SVG, adjust the overall opacity attribute on the root element to 50%, then save.",
+      "outputs": [
+        "load-svg-adjust-the-overall-opacity-attribute-on-the-root-element-to-50-th-55190/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-apply-an-hsla-transparent-stroke-to-a-circle-element-then-save-th-55176",
+      "file": "load-svg-apply-an-hsla-transparent-stroke-to-a-circle-element-then-save-th-55176/load-svg-apply-an-hsla-transparent-stroke-to-a-circle-element-then-save-th-55176.cs",
+      "task_id": 55176,
+      "task": "Load SVG, apply an HSLA transparent stroke to a circle element, then save the updated SVG.",
+      "outputs": [
+        "load-svg-apply-an-hsla-transparent-stroke-to-a-circle-element-then-save-th-55176/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-svg-apply-an-rgba-transparent-fill-to-a-rectangle-element-then-save-t-55175",
+      "file": "load-svg-apply-an-rgba-transparent-fill-to-a-rectangle-element-then-save-t-55175/load-svg-apply-an-rgba-transparent-fill-to-a-rectangle-element-then-save-t-55175.cs",
+      "task_id": 55175,
+      "task": "Load SVG, apply an RGBA transparent fill to a rectangle element, then save the modified SVG.",
+      "outputs": [
+        "load-svg-apply-an-rgba-transparent-fill-to-a-rectangle-element-then-save-t-55175/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-convert-an-rgba-color-to-hsla-using-the-color-class-apply-the-new-55169",
+      "file": "load-svg-convert-an-rgba-color-to-hsla-using-the-color-class-apply-the-new-55169/load-svg-convert-an-rgba-color-to-hsla-using-the-color-class-apply-the-new-55169.cs",
+      "task_id": 55169,
+      "task": "Load SVG, convert an RGBA color to HSLA using the Color class, apply the new color, then save.",
+      "outputs": [
+        "load-svg-convert-an-rgba-color-to-hsla-using-the-color-class-apply-the-new-55169/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-parse-a-hex-color-with-the-color-class-replace-it-with-a-named-co-55168",
+      "file": "load-svg-parse-a-hex-color-with-the-color-class-replace-it-with-a-named-co-55168/load-svg-parse-a-hex-color-with-the-color-class-replace-it-with-a-named-co-55168.cs",
+      "task_id": 55168,
+      "task": "Load SVG, parse a hex color with the Color class, replace it with a named color, then save.",
+      "outputs": [
+        "load-svg-parse-a-hex-color-with-the-color-class-replace-it-with-a-named-co-55168/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-a-css-inline-style-color-with-a-new-rgba-transparent-valu-55193",
+      "file": "load-svg-replace-a-css-inline-style-color-with-a-new-rgba-transparent-valu-55193/load-svg-replace-a-css-inline-style-color-with-a-new-rgba-transparent-valu-55193.cs",
+      "task_id": 55193,
+      "task": "Load SVG, replace a CSS inline style color with a new RGBA transparent value, then save.",
+      "outputs": [
+        "load-svg-replace-a-css-inline-style-color-with-a-new-rgba-transparent-valu-55193/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-a-css-inline-style-color-with-an-hsla-transparent-value-t-55194",
+      "file": "load-svg-replace-a-css-inline-style-color-with-an-hsla-transparent-value-t-55194/load-svg-replace-a-css-inline-style-color-with-an-hsla-transparent-value-t-55194.cs",
+      "task_id": 55194,
+      "task": "Load SVG, replace a CSS inline style color with an HSLA transparent value, then save.",
+      "outputs": [
+        "load-svg-replace-a-css-inline-style-color-with-an-hsla-transparent-value-t-55194/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.Style.SetProperty(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-colors-in-both-fill-and-stroke-attributes-using-the-color-55189",
+      "file": "load-svg-replace-colors-in-both-fill-and-stroke-attributes-using-the-color-55189/load-svg-replace-colors-in-both-fill-and-stroke-attributes-using-the-color-55189.cs",
+      "task_id": 55189,
+      "task": "Load SVG, replace colors in both fill and stroke attributes using the Color class conversion, then save.",
+      "outputs": [
+        "load-svg-replace-colors-in-both-fill-and-stroke-attributes-using-the-color-55189/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-colors-in-inline-style-attributes-using-getattribute-and-55183",
+      "file": "load-svg-replace-colors-in-inline-style-attributes-using-getattribute-and-55183/load-svg-replace-colors-in-inline-style-attributes-using-getattribute-and-55183.cs",
+      "task_id": 55183,
+      "task": "Load SVG, replace colors in inline style attributes using GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-colors-in-inline-style-attributes-using-getattribute-and-55183/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-colors-in-presentation-attributes-using-getattribute-and-55182",
+      "file": "load-svg-replace-colors-in-presentation-attributes-using-getattribute-and-55182/load-svg-replace-colors-in-presentation-attributes-using-getattribute-and-55182.cs",
+      "task_id": 55182,
+      "task": "Load SVG, replace colors in presentation attributes using GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-colors-in-presentation-attributes-using-getattribute-and-55182/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-fill-attributes-matching-a-hex-code-with-a-new-hex-code-v-55187",
+      "file": "load-svg-replace-fill-attributes-matching-a-hex-code-with-a-new-hex-code-v-55187/load-svg-replace-fill-attributes-matching-a-hex-code-with-a-new-hex-code-v-55187.cs",
+      "task_id": 55187,
+      "task": "Load SVG, replace fill attributes matching a hex code with a new hex code via SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-fill-attributes-matching-a-hex-code-with-a-new-hex-code-v-55187/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-fill-attributes-of-a-target-color-via-getattribute-and-se-55163",
+      "file": "load-svg-replace-fill-attributes-of-a-target-color-via-getattribute-and-se-55163/load-svg-replace-fill-attributes-of-a-target-color-via-getattribute-and-se-55163.cs",
+      "task_id": 55163,
+      "task": "Load SVG, replace fill attributes of a target color via GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-fill-attributes-of-a-target-color-via-getattribute-and-se-55163/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-inline-style-color-definitions-using-getattribute-and-set-55166",
+      "file": "load-svg-replace-inline-style-color-definitions-using-getattribute-and-set-55166/load-svg-replace-inline-style-color-definitions-using-getattribute-and-set-55166.cs",
+      "task_id": 55166,
+      "task": "Load SVG, replace inline style color definitions using GetAttribute and SetAttribute, then save the updated SVG.",
+      "outputs": [
+        "load-svg-replace-inline-style-color-definitions-using-getattribute-and-set-55166/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-stroke-attributes-matching-a-hex-code-with-a-new-hex-code-55188",
+      "file": "load-svg-replace-stroke-attributes-matching-a-hex-code-with-a-new-hex-code-55188/load-svg-replace-stroke-attributes-matching-a-hex-code-with-a-new-hex-code-55188.cs",
+      "task_id": 55188,
+      "task": "Load SVG, replace stroke attributes matching a hex code with a new hex code via SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-stroke-attributes-matching-a-hex-code-with-a-new-hex-code-55188/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-stroke-attributes-of-a-specific-color-using-getattribute-55164",
+      "file": "load-svg-replace-stroke-attributes-of-a-specific-color-using-getattribute-55164/load-svg-replace-stroke-attributes-of-a-specific-color-using-getattribute-55164.cs",
+      "task_id": 55164,
+      "task": "Load SVG, replace stroke attributes of a specific color using GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-stroke-attributes-of-a-specific-color-using-getattribute-55164/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-the-entire-color-palette-by-converting-each-color-with-th-55167",
+      "file": "load-svg-replace-the-entire-color-palette-by-converting-each-color-with-th-55167/load-svg-replace-the-entire-color-palette-by-converting-each-color-with-th-55167.cs",
+      "task_id": 55167,
+      "task": "Load SVG, replace the entire color palette by converting each color with the Color class, then save.",
+      "outputs": [
+        "load-svg-replace-the-entire-color-palette-by-converting-each-color-with-th-55167/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-select-all-elements-with-a-given-stroke-using-queryselectorall-ch-55171",
+      "file": "load-svg-select-all-elements-with-a-given-stroke-using-queryselectorall-ch-55171/load-svg-select-all-elements-with-a-given-stroke-using-queryselectorall-ch-55171.cs",
+      "task_id": 55171,
+      "task": "Load SVG, select all elements with a given stroke using QuerySelectorAll, change the stroke color, then save.",
+      "outputs": [
+        "load-svg-select-all-elements-with-a-given-stroke-using-queryselectorall-ch-55171/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-select-elements-with-a-specific-fill-using-queryselector-replace-55170",
+      "file": "load-svg-select-elements-with-a-specific-fill-using-queryselector-replace-55170/load-svg-select-elements-with-a-specific-fill-using-queryselector-replace-55170.cs",
+      "task_id": 55170,
+      "task": "Load SVG, select elements with a specific fill using QuerySelector, replace the fill, then save.",
+      "outputs": [
+        "load-svg-select-elements-with-a-specific-fill-using-queryselector-replace-55170/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-fill-opacity-on-a-shape-to-make-its-fill-partially-transparen-55173",
+      "file": "load-svg-set-fill-opacity-on-a-shape-to-make-its-fill-partially-transparen-55173/load-svg-set-fill-opacity-on-a-shape-to-make-its-fill-partially-transparen-55173.cs",
+      "task_id": 55173,
+      "task": "Load SVG, set fill-opacity on a shape to make its fill partially transparent, then save.",
+      "outputs": [
+        "load-svg-set-fill-opacity-on-a-shape-to-make-its-fill-partially-transparen-55173/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-fill-opacity-to-0-3-on-a-specific-path-element-then-save",
+      "file": "load-svg-set-fill-opacity-to-0-3-on-a-specific-path-element-then-save/load-svg-set-fill-opacity-to-0-3-on-a-specific-path-element-then-save.cs",
+      "task_id": 55191,
+      "task": "Load SVG, set fill-opacity to 0.3 on a specific path element, then save.",
+      "outputs": [
+        "load-svg-set-fill-opacity-to-0-3-on-a-specific-path-element-then-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-stroke-opacity-on-a-path-to-create-semi-transparent-outlines-55174",
+      "file": "load-svg-set-stroke-opacity-on-a-path-to-create-semi-transparent-outlines-55174/load-svg-set-stroke-opacity-on-a-path-to-create-semi-transparent-outlines-55174.cs",
+      "task_id": 55174,
+      "task": "Load SVG, set stroke-opacity on a path to create semi‑transparent outlines, then save.",
+      "outputs": [
+        "load-svg-set-stroke-opacity-on-a-path-to-create-semi-transparent-outlines-55174/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-set-stroke-opacity-to-0-4-on-a-group-of-elements-selected-by-quer-55192",
+      "file": "load-svg-set-stroke-opacity-to-0-4-on-a-group-of-elements-selected-by-quer-55192/load-svg-set-stroke-opacity-to-0-4-on-a-group-of-elements-selected-by-quer-55192.cs",
+      "task_id": 55192,
+      "task": "Load SVG, set stroke-opacity to 0.4 on a group of elements selected by QuerySelectorAll, then save.",
+      "outputs": [
+        "load-svg-set-stroke-opacity-to-0-4-on-a-group-of-elements-selected-by-quer-55192/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-update-the-opacity-attribute-on-a-group-element-to-increase-trans-55172",
+      "file": "load-svg-update-the-opacity-attribute-on-a-group-element-to-increase-trans-55172/load-svg-update-the-opacity-attribute-on-a-group-element-to-increase-trans-55172.cs",
+      "task_id": 55172,
+      "task": "Load SVG, update the opacity attribute on a group element to increase transparency, then save.",
+      "outputs": [
+        "load-svg-update-the-opacity-attribute-on-a-group-element-to-increase-trans-55172/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-use-the-builder-api-to-insert-a-background-element-with-a-chosen-55181",
+      "file": "load-svg-use-the-builder-api-to-insert-a-background-element-with-a-chosen-55181/load-svg-use-the-builder-api-to-insert-a-background-element-with-a-chosen-55181.cs",
+      "task_id": 55181,
+      "task": "Load SVG, use the Builder API to insert a background element with a chosen color, then save.",
+      "outputs": [
+        "load-svg-use-the-builder-api-to-insert-a-background-element-with-a-chosen-55181/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "parse-hex-abcdef-with-color-fromstring-convert-its-components-to-the-hsl-c-55123",
+      "file": "parse-hex-abcdef-with-color-fromstring-convert-its-components-to-the-hsl-c-55123/parse-hex-abcdef-with-color-fromstring-convert-its-components-to-the-hsl-c-55123.cs",
+      "task_id": 55123,
+      "task": "Parse HEX #ABCDEF with Color.FromString, convert its components to the HSL color model, include the color's alpha value, and write an HSLA string to a local text report.",
+      "outputs": [
+        "parse-hex-abcdef-with-color-fromstring-convert-its-components-to-the-hsl-c-55123/outputs/color_report.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-hwb-180-20-30-using-color-fromstring-convert-to-rgb-with-torgbstring-55219",
+      "file": "parse-hwb-180-20-30-using-color-fromstring-convert-to-rgb-with-torgbstring-55219/parse-hwb-180-20-30-using-color-fromstring-convert-to-rgb-with-torgbstring-55219.cs",
+      "task_id": 55219,
+      "task": "Parse \"hwb(180 20% 30%)\" using Color.FromString, convert to RGB with ToRgbString, and save the result to a local text file.",
+      "outputs": [
+        "parse-hwb-180-20-30-using-color-fromstring-convert-to-rgb-with-torgbstring-55219/outputs/output.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-hwb-210-10-20-using-color-fromstring-convert-to-rgb-with-torgbstring-55203",
+      "file": "parse-hwb-210-10-20-using-color-fromstring-convert-to-rgb-with-torgbstring-55203/parse-hwb-210-10-20-using-color-fromstring-convert-to-rgb-with-torgbstring-55203.cs",
+      "task_id": 55203,
+      "task": "Parse \"hwb(210 10% 20%)\" using Color.FromString, convert to RGB with ToRgbString, and save the result to a local text file.",
+      "outputs": [
+        "parse-hwb-210-10-20-using-color-fromstring-convert-to-rgb-with-torgbstring-55203/outputs/output.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-cmyk-color-cmyk-0-0-0-0-using-color-fromstring-and-write-its-rgb-55208",
+      "file": "parse-the-cmyk-color-cmyk-0-0-0-0-using-color-fromstring-and-write-its-rgb-55208/parse-the-cmyk-color-cmyk-0-0-0-0-using-color-fromstring-and-write-its-rgb-55208.cs",
+      "task_id": 55208,
+      "task": "Parse the CMYK color \"cmyk(0,0,0,0)\" using Color.FromString and write its RGB string to cmyk_rgb.txt.",
+      "outputs": [
+        "parse-the-cmyk-color-cmyk-0-0-0-0-using-color-fromstring-and-write-its-rgb-55208/outputs/cmyk_rgb.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-css-color-ff5733-with-color-fromstring-normalize-to-hex-and-writ-55217",
+      "file": "parse-the-css-color-ff5733-with-color-fromstring-normalize-to-hex-and-writ-55217/parse-the-css-color-ff5733-with-color-fromstring-normalize-to-hex-and-writ-55217.cs",
+      "task_id": 55217,
+      "task": "Parse the CSS color \"#FF5733\" with Color.FromString, normalize to HEX, and write the result to normalized_color.txt.",
+      "outputs": [
+        "parse-the-css-color-ff5733-with-color-fromstring-normalize-to-hex-and-writ-55217/outputs/normalized_color.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-css-color-hsl-0-100-50-using-color-fromstring-convert-to-rgba-he-55225",
+      "file": "parse-the-css-color-hsl-0-100-50-using-color-fromstring-convert-to-rgba-he-55225/parse-the-css-color-hsl-0-100-50-using-color-fromstring-convert-to-rgba-he-55225.cs",
+      "task_id": 55225,
+      "task": "Parse the CSS color \"hsl(0,100%,50%)\" using Color.FromString, convert to RGBA HEX via ToRgbaHexString, and write to hsl_rgbahex.txt.",
+      "outputs": [
+        "parse-the-css-color-hsl-0-100-50-using-color-fromstring-convert-to-rgba-he-55225/outputs/hsl_rgbahex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-hex-color-1a2b3c-with-color-fromstring-and-save-its-rgb-string-t-55198",
+      "file": "parse-the-hex-color-1a2b3c-with-color-fromstring-and-save-its-rgb-string-t-55198/parse-the-hex-color-1a2b3c-with-color-fromstring-and-save-its-rgb-string-t-55198.cs",
+      "task_id": 55198,
+      "task": "Parse the HEX color \"#1A2B3C\" with Color.FromString and save its RGB string to output.txt.",
+      "outputs": [
+        "parse-the-hex-color-1a2b3c-with-color-fromstring-and-save-its-rgb-string-t-55198/outputs/output.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-hsl-color-hsl-210-40-20-with-color-fromstring-and-save-its-rgb-s-55201",
+      "file": "parse-the-hsl-color-hsl-210-40-20-with-color-fromstring-and-save-its-rgb-s-55201/parse-the-hsl-color-hsl-210-40-20-with-color-fromstring-and-save-its-rgb-s-55201.cs",
+      "task_id": 55201,
+      "task": "Parse the HSL color \"hsl(210,40%,20%)\" with Color.FromString and save its RGB string into hsl_to_rgb.txt.",
+      "outputs": [
+        "parse-the-hsl-color-hsl-210-40-20-with-color-fromstring-and-save-its-rgb-s-55201/outputs/hsl_to_rgb.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-hsla-color-hsla-210-40-20-0-7-using-color-fromstring-and-write-i-55202",
+      "file": "parse-the-hsla-color-hsla-210-40-20-0-7-using-color-fromstring-and-write-i-55202/parse-the-hsla-color-hsla-210-40-20-0-7-using-color-fromstring-and-write-i-55202.cs",
+      "task_id": 55202,
+      "task": "Parse the HSLA color \"hsla(210,40%,20%,0.7)\" using Color.FromString and write its HEX string to hsla_hex.txt.",
+      "outputs": [
+        "parse-the-hsla-color-hsla-210-40-20-0-7-using-color-fromstring-and-write-i-55202/outputs/hsla_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-lab-color-lab-50-20-30-with-color-fromstring-and-save-its-hex-st-55204",
+      "file": "parse-the-lab-color-lab-50-20-30-with-color-fromstring-and-save-its-hex-st-55204/parse-the-lab-color-lab-50-20-30-with-color-fromstring-and-save-its-hex-st-55204.cs",
+      "task_id": 55204,
+      "task": "Parse the LAB color \"lab(50 20 -30)\" with Color.FromString and save its HEX string to lab_hex.txt.",
+      "outputs": [
+        "parse-the-lab-color-lab-50-20-30-with-color-fromstring-and-save-its-hex-st-55204/outputs/lab_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-lab-color-lab-70-10-10-with-color-fromstring-obtain-its-hex-via-55220",
+      "file": "parse-the-lab-color-lab-70-10-10-with-color-fromstring-obtain-its-hex-via-55220/parse-the-lab-color-lab-70-10-10-with-color-fromstring-obtain-its-hex-via-55220.cs",
+      "task_id": 55220,
+      "task": "Parse the LAB color \"lab(70 10 -10)\" with Color.FromString, obtain its HEX via ToRgbHexString, and write to lab_hex.txt.",
+      "outputs": [
+        "parse-the-lab-color-lab-70-10-10-with-color-fromstring-obtain-its-hex-via-55220/outputs/lab_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-lch-color-lch-60-30-120-using-color-fromstring-and-write-its-rgb-55205",
+      "file": "parse-the-lch-color-lch-60-30-120-using-color-fromstring-and-write-its-rgb-55205/parse-the-lch-color-lch-60-30-120-using-color-fromstring-and-write-its-rgb-55205.cs",
+      "task_id": 55205,
+      "task": "Parse the LCH color \"lch(60 30 120)\" using Color.FromString and write its RGB string to lch_rgb.txt.",
+      "outputs": [
+        "parse-the-lch-color-lch-60-30-120-using-color-fromstring-and-write-its-rgb-55205/outputs/lch_rgb.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-lch-color-lch-80-40-200-using-color-fromstring-convert-to-rgba-h-55221",
+      "file": "parse-the-lch-color-lch-80-40-200-using-color-fromstring-convert-to-rgba-h-55221/parse-the-lch-color-lch-80-40-200-using-color-fromstring-convert-to-rgba-h-55221.cs",
+      "task_id": 55221,
+      "task": "Parse the LCH color \"lch(80 40 200)\" using Color.FromString, convert to RGBA HEX via ToRgbaHexString, and store result in lch_rgbahex.txt.",
+      "outputs": [
+        "parse-the-lch-color-lch-80-40-200-using-color-fromstring-convert-to-rgba-h-55221/outputs/lch_rgbahex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-named-color-goldenrod-using-color-fromstring-and-write-its-rgba-55210",
+      "file": "parse-the-named-color-goldenrod-using-color-fromstring-and-write-its-rgba-55210/parse-the-named-color-goldenrod-using-color-fromstring-and-write-its-rgba-55210.cs",
+      "task_id": 55210,
+      "task": "Parse the named color \"goldenrod\" using Color.FromString and write its RGBA HEX to goldenrod_rgbahex.txt.",
+      "outputs": [
+        "parse-the-named-color-goldenrod-using-color-fromstring-and-write-its-rgba-55210/outputs/goldenrod_rgbahex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-named-color-steelblue-with-color-fromstring-and-save-its-rgb-str-55209",
+      "file": "parse-the-named-color-steelblue-with-color-fromstring-and-save-its-rgb-str-55209/parse-the-named-color-steelblue-with-color-fromstring-and-save-its-rgb-str-55209.cs",
+      "task_id": 55209,
+      "task": "Parse the named color \"steelblue\" with Color.FromString and save its RGB string to steelblue_rgb.txt.",
+      "outputs": [
+        "parse-the-named-color-steelblue-with-color-fromstring-and-save-its-rgb-str-55209/outputs/steelblue_rgb.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-oklab-color-oklab-0-4-0-05-0-1-via-color-fromstring-normalize-to-55222",
+      "file": "parse-the-oklab-color-oklab-0-4-0-05-0-1-via-color-fromstring-normalize-to-55222/parse-the-oklab-color-oklab-0-4-0-05-0-1-via-color-fromstring-normalize-to-55222.cs",
+      "task_id": 55222,
+      "task": "Parse the OKLAB color \"oklab(0.4 0.05 0.1)\" via Color.FromString, normalize to RGB string with ToRgbString, and save to oklab_rgb.txt.",
+      "outputs": [
+        "parse-the-oklab-color-oklab-0-4-0-05-0-1-via-color-fromstring-normalize-to-55222/outputs/oklab_rgb.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-oklab-color-oklab-0-5-0-1-0-2-via-color-fromstring-and-output-it-55206",
+      "file": "parse-the-oklab-color-oklab-0-5-0-1-0-2-via-color-fromstring-and-output-it-55206/parse-the-oklab-color-oklab-0-5-0-1-0-2-via-color-fromstring-and-output-it-55206.cs",
+      "task_id": 55206,
+      "task": "Parse the OKLAB color \"oklab(0.5 0.1 0.2)\" via Color.FromString and output its RGBA HEX to oklab_rgbahex.txt.",
+      "outputs": [
+        "parse-the-oklab-color-oklab-0-5-0-1-0-2-via-color-fromstring-and-output-it-55206/outputs/oklab_rgbahex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-oklch-color-oklch-0-6-0-2-120-with-color-fromstring-and-save-its-55207",
+      "file": "parse-the-oklch-color-oklch-0-6-0-2-120-with-color-fromstring-and-save-its-55207/parse-the-oklch-color-oklch-0-6-0-2-120-with-color-fromstring-and-save-its-55207.cs",
+      "task_id": 55207,
+      "task": "Parse the OKLCH color \"oklch(0.6 0.2 120)\" with Color.FromString and save its HEX string to oklch_hex.txt.",
+      "outputs": [
+        "parse-the-oklch-color-oklch-0-6-0-2-120-with-color-fromstring-and-save-its-55207/outputs/oklch_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-oklch-color-oklch-0-7-0-3-250-with-color-fromstring-convert-to-h-55223",
+      "file": "parse-the-oklch-color-oklch-0-7-0-3-250-with-color-fromstring-convert-to-h-55223/parse-the-oklch-color-oklch-0-7-0-3-250-with-color-fromstring-convert-to-h-55223.cs",
+      "task_id": 55223,
+      "task": "Parse the OKLCH color \"oklch(0.7 0.3 250)\" with Color.FromString, convert to HEX using ToRgbHexString, and write to oklch_hex.txt.",
+      "outputs": [
+        "parse-the-oklch-color-oklch-0-7-0-3-250-with-color-fromstring-convert-to-h-55223/outputs/oklch_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-rgb-color-rgb-26-43-60-using-color-fromstring-and-write-its-hex-55199",
+      "file": "parse-the-rgb-color-rgb-26-43-60-using-color-fromstring-and-write-its-hex-55199/parse-the-rgb-color-rgb-26-43-60-using-color-fromstring-and-write-its-hex-55199.cs",
+      "task_id": 55199,
+      "task": "Parse the RGB color \"rgb(26,43,60)\" using Color.FromString and write its HEX representation to result.txt.",
+      "outputs": [
+        "parse-the-rgb-color-rgb-26-43-60-using-color-fromstring-and-write-its-hex-55199/outputs/result.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "parse-the-rgba-color-rgba-26-43-60-0-5-via-color-fromstring-and-output-its-55200",
+      "file": "parse-the-rgba-color-rgba-26-43-60-0-5-via-color-fromstring-and-output-its-55200/parse-the-rgba-color-rgba-26-43-60-0-5-via-color-fromstring-and-output-its-55200.cs",
+      "task_id": 55200,
+      "task": "Parse the RGBA color \"rgba(26,43,60,0.5)\" via Color.FromString and output its RGBA HEX to colors.hex.",
+      "outputs": [
+        "parse-the-rgba-color-rgba-26-43-60-0-5-via-color-fromstring-and-output-its-55200/outputs/colors.hex"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-cmyk-data-txt-parse-each-cmyk-definition-via-color-fromstring-convert-55216",
+      "file": "read-cmyk-data-txt-parse-each-cmyk-definition-via-color-fromstring-convert-55216/read-cmyk-data-txt-parse-each-cmyk-definition-via-color-fromstring-convert-55216.cs",
+      "task_id": 55216,
+      "task": "Read cmyk_data.txt, parse each CMYK definition via Color.FromString, convert to HEX using ToRgbHexString, and output to cmyk_hex.txt.",
+      "outputs": [
+        "read-cmyk-data-txt-parse-each-cmyk-definition-via-color-fromstring-convert-55216/outputs/cmyk_data.txt",
+        "read-cmyk-data-txt-parse-each-cmyk-definition-via-color-fromstring-convert-55216/outputs/cmyk_hex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-colors-input-txt-parse-each-css-color-with-color-fromstring-and-save-55211",
+      "file": "read-colors-input-txt-parse-each-css-color-with-color-fromstring-and-save-55211/read-colors-input-txt-parse-each-css-color-with-color-fromstring-and-save-55211.cs",
+      "task_id": 55211,
+      "task": "Read colors_input.txt, parse each CSS color with Color.FromString, and save normalized HEX strings to colors_normalized.txt.",
+      "outputs": [
+        "read-colors-input-txt-parse-each-css-color-with-color-fromstring-and-save-55211/outputs/colors_input.txt",
+        "read-colors-input-txt-parse-each-css-color-with-color-fromstring-and-save-55211/outputs/colors_normalized.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-hex-strings-from-hex-list-txt-parse-each-with-color-fromstring-conver-55212",
+      "file": "read-hex-strings-from-hex-list-txt-parse-each-with-color-fromstring-conver-55212/read-hex-strings-from-hex-list-txt-parse-each-with-color-fromstring-conver-55212.cs",
+      "task_id": 55212,
+      "task": "Read HEX strings from hex_list.txt, parse each with Color.FromString, convert using ToRgbString, and write rgb_output.txt.",
+      "outputs": [
+        "read-hex-strings-from-hex-list-txt-parse-each-with-color-fromstring-conver-55212/outputs/hex_list.txt",
+        "read-hex-strings-from-hex-list-txt-parse-each-with-color-fromstring-conver-55212/outputs/rgb_output.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-hsl-values-txt-parse-each-hsl-entry-via-color-fromstring-convert-to-h-55214",
+      "file": "read-hsl-values-txt-parse-each-hsl-entry-via-color-fromstring-convert-to-h-55214/read-hsl-values-txt-parse-each-hsl-entry-via-color-fromstring-convert-to-h-55214.cs",
+      "task_id": 55214,
+      "task": "Read hsl_values.txt, parse each HSL entry via Color.FromString, convert to HEX with ToRgbHexString, and store in hsl_hex.txt.",
+      "outputs": [
+        "read-hsl-values-txt-parse-each-hsl-entry-via-color-fromstring-convert-to-h-55214/outputs/hsl_hex.txt",
+        "read-hsl-values-txt-parse-each-hsl-entry-via-color-fromstring-convert-to-h-55214/outputs/hsl_values.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-mixed-colors-txt-parse-each-color-with-color-fromstring-convert-to-rg-55224",
+      "file": "read-mixed-colors-txt-parse-each-color-with-color-fromstring-convert-to-rg-55224/read-mixed-colors-txt-parse-each-color-with-color-fromstring-convert-to-rg-55224.cs",
+      "task_id": 55224,
+      "task": "Read mixed_colors.txt, parse each color with Color.FromString, convert to RGB and HEX, and save to combined_output.txt.",
+      "outputs": [
+        "read-mixed-colors-txt-parse-each-color-with-color-fromstring-convert-to-rg-55224/outputs/combined_output.txt",
+        "read-mixed-colors-txt-parse-each-color-with-color-fromstring-convert-to-rg-55224/outputs/mixed_colors.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-names-txt-parse-each-named-color-using-color-fromstring-convert-to-rg-55215",
+      "file": "read-names-txt-parse-each-named-color-using-color-fromstring-convert-to-rg-55215/read-names-txt-parse-each-named-color-using-color-fromstring-convert-to-rg-55215.cs",
+      "task_id": 55215,
+      "task": "Read names.txt, parse each named color using Color.FromString, convert to RGB strings with ToRgbString, and save to named_rgb.txt.",
+      "outputs": [
+        "read-names-txt-parse-each-named-color-using-color-fromstring-convert-to-rg-55215/outputs/named_rgb.txt",
+        "read-names-txt-parse-each-named-color-using-color-fromstring-convert-to-rg-55215/outputs/names.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-palette-txt-parse-each-color-with-color-fromstring-convert-to-rgba-he-55218",
+      "file": "read-palette-txt-parse-each-color-with-color-fromstring-convert-to-rgba-he-55218/read-palette-txt-parse-each-color-with-color-fromstring-convert-to-rgba-he-55218.cs",
+      "task_id": 55218,
+      "task": "Read palette.txt, parse each color with Color.FromString, convert to RGBA HEX via ToRgbaHexString, and generate palette_rgbahex.txt.",
+      "outputs": [
+        "read-palette-txt-parse-each-color-with-color-fromstring-convert-to-rgba-he-55218/outputs/palette.txt",
+        "read-palette-txt-parse-each-color-with-color-fromstring-convert-to-rgba-he-55218/outputs/palette_rgbahex.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "read-rgb-list-txt-parse-each-with-color-fromstring-convert-to-rgba-hex-via-55213",
+      "file": "read-rgb-list-txt-parse-each-with-color-fromstring-convert-to-rgba-hex-via-55213/read-rgb-list-txt-parse-each-with-color-fromstring-convert-to-rgba-hex-via-55213.cs",
+      "task_id": 55213,
+      "task": "Read rgb_list.txt, parse each with Color.FromString, convert to RGBA HEX via ToRgbaHexString, and write to rgbahex_output.txt.",
+      "outputs": [
+        "read-rgb-list-txt-parse-each-with-color-fromstring-convert-to-rgba-hex-via-55213/outputs/rgb_list.txt",
+        "read-rgb-list-txt-parse-each-with-color-fromstring-convert-to-rgba-hex-via-55213/outputs/rgbahex_output.txt"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": []
+    },
+    {
+      "name": "set-the-fill-attribute-of-a-group-element-and-save-the-modified-svg-to-a-m-54703",
+      "file": "set-the-fill-attribute-of-a-group-element-and-save-the-modified-svg-to-a-m-54703/set-the-fill-attribute-of-a-group-element-and-save-the-modified-svg-to-a-m-54703.cs",
+      "task_id": 54703,
+      "task": "Set the fill attribute of a group element and save the modified SVG to a memory stream; write the resulting stream bytes to a local SVG file.",
+      "outputs": [
+        "set-the-fill-attribute-of-a-group-element-and-save-the-modified-svg-to-a-m-54703/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    }
+  ]
+}
