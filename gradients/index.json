@@ -1,0 +1,1178 @@
+{
+  "category": "gradients",
+  "display_name": "Gradients",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 51,
+  "generated": "2026-12-07",
+  "common_pattern": "Load → query / edit the DOM → Save",
+  "examples": [
+    {
+      "name": "add-gradienttransform-to-lineargradient-to-scale-it-affecting-rectangle-fi-54970",
+      "file": "add-gradienttransform-to-lineargradient-to-scale-it-affecting-rectangle-fi-54970/add-gradienttransform-to-lineargradient-to-scale-it-affecting-rectangle-fi-54970.cs",
+      "task_id": 54970,
+      "task": "Add gradientTransform to linearGradient to scale it, affecting rectangle fill, then save SVG.",
+      "outputs": [
+        "add-gradienttransform-to-lineargradient-to-scale-it-affecting-rectangle-fi-54970/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "adjust-radialgradient-fy-attribute-to-move-focal-point-vertically-for-subt-54963",
+      "file": "adjust-radialgradient-fy-attribute-to-move-focal-point-vertically-for-subt-54963/adjust-radialgradient-fy-attribute-to-move-focal-point-vertically-for-subt-54963.cs",
+      "task_id": 54963,
+      "task": "Adjust radialGradient fy attribute to move focal point vertically for subtle shading, then save SVG.",
+      "outputs": [
+        "adjust-radialgradient-fy-attribute-to-move-focal-point-vertically-for-subt-54963/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-lineargradient-with-multiple-stop-color-stops-reference-it-in-sev-54942",
+      "file": "create-a-lineargradient-with-multiple-stop-color-stops-reference-it-in-sev-54942/create-a-lineargradient-with-multiple-stop-color-stops-reference-it-in-sev-54942.cs",
+      "task_id": 54942,
+      "task": "Create a linearGradient with multiple stop-color stops, reference it in several shapes, then save SVG.",
+      "outputs": [
+        "create-a-lineargradient-with-multiple-stop-color-stops-reference-it-in-sev-54942/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-radialgradient-with-focal-point-offset-apply-to-multiple-circles-54950",
+      "file": "create-a-radialgradient-with-focal-point-offset-apply-to-multiple-circles-54950/create-a-radialgradient-with-focal-point-offset-apply-to-multiple-circles-54950.cs",
+      "task_id": 54950,
+      "task": "Create a radialGradient with focal point offset, apply to multiple circles, then save SVG.",
+      "outputs": [
+        "create-a-radialgradient-with-focal-point-offset-apply-to-multiple-circles-54950/outputs/radial-focal.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-radialgradient-with-large-radius-apply-to-multiple-path-strokes-t-54965",
+      "file": "create-a-radialgradient-with-large-radius-apply-to-multiple-path-strokes-t-54965/create-a-radialgradient-with-large-radius-apply-to-multiple-path-strokes-t-54965.cs",
+      "task_id": 54965,
+      "task": "Create a radialGradient with large radius, apply to multiple path strokes, then save SVG.",
+      "outputs": [
+        "create-a-radialgradient-with-large-radius-apply-to-multiple-path-strokes-t-54965/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "define-a-lineargradient-with-multiple-stops-reference-it-in-shape-fills-th-54959",
+      "file": "define-a-lineargradient-with-multiple-stops-reference-it-in-shape-fills-th-54959/define-a-lineargradient-with-multiple-stops-reference-it-in-shape-fills-th-54959.cs",
+      "task_id": 54959,
+      "task": "Define a linearGradient with multiple stops, reference it in shape fills, then save SVG.",
+      "outputs": [
+        "define-a-lineargradient-with-multiple-stops-reference-it-in-shape-fills-th-54959/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "edit-a-lineargradient-definition-to-transition-from-red-to-yellow-and-assi-54937",
+      "file": "edit-a-lineargradient-definition-to-transition-from-red-to-yellow-and-assi-54937/edit-a-lineargradient-definition-to-transition-from-red-to-yellow-and-assi-54937.cs",
+      "task_id": 54937,
+      "task": "Edit a linearGradient definition to transition from red to yellow and assign it as rectangle fill, then save.",
+      "outputs": [
+        "edit-a-lineargradient-definition-to-transition-from-red-to-yellow-and-assi-54937/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "edit-a-lineargradient-to-set-its-xlink-href-attribute-referencing-another-54962",
+      "file": "edit-a-lineargradient-to-set-its-xlink-href-attribute-referencing-another-54962/edit-a-lineargradient-to-set-its-xlink-href-attribute-referencing-another-54962.cs",
+      "task_id": 54962,
+      "task": "Edit a linearGradient to set its xlink:href attribute referencing another gradient, creating a gradient inheritance chain, then save.",
+      "outputs": [
+        "edit-a-lineargradient-to-set-its-xlink-href-attribute-referencing-another-54962/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "edit-a-radialgradient-to-create-a-green-to-transparent-fade-and-apply-it-t-54938",
+      "file": "edit-a-radialgradient-to-create-a-green-to-transparent-fade-and-apply-it-t-54938/edit-a-radialgradient-to-create-a-green-to-transparent-fade-and-apply-it-t-54938.cs",
+      "task_id": 54938,
+      "task": "Edit a radialGradient to create a green-to-transparent fade and apply it to ellipse stroke, then save.",
+      "outputs": [
+        "edit-a-radialgradient-to-create-a-green-to-transparent-fade-and-apply-it-t-54938/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "edit-lineargradient-to-add-gradientunits-attribute-set-to-userspaceonuse-f-54955",
+      "file": "edit-lineargradient-to-add-gradientunits-attribute-set-to-userspaceonuse-f-54955/edit-lineargradient-to-add-gradientunits-attribute-set-to-userspaceonuse-f-54955.cs",
+      "task_id": 54955,
+      "task": "Edit linearGradient to add gradientUnits attribute set to userSpaceOnUse for precise coordinate control, then save.",
+      "outputs": [
+        "edit-lineargradient-to-add-gradientunits-attribute-set-to-userspaceonuse-f-54955/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "edit-lineargradient-to-add-stops-at-0-50-and-100-for-smooth-transition-the-54946",
+      "file": "edit-lineargradient-to-add-stops-at-0-50-and-100-for-smooth-transition-the-54946/edit-lineargradient-to-add-stops-at-0-50-and-100-for-smooth-transition-the-54946.cs",
+      "task_id": 54946,
+      "task": "Edit linearGradient to add stops at 0%, 50% and 100% for smooth transition, then save SVG.",
+      "outputs": [
+        "edit-lineargradient-to-add-stops-at-0-50-and-100-for-smooth-transition-the-54946/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-lineargradient-fill-with-stop-colors-ff0000-and-0000ff-t-55127",
+      "file": "load-an-svg-apply-lineargradient-fill-with-stop-colors-ff0000-and-0000ff-t-55127/load-an-svg-apply-lineargradient-fill-with-stop-colors-ff0000-and-0000ff-t-55127.cs",
+      "task_id": 55127,
+      "task": "Load an SVG, apply linearGradient fill with stop colors #FF0000 and #0000FF to new rectangle, then save.",
+      "outputs": [
+        "load-an-svg-apply-lineargradient-fill-with-stop-colors-ff0000-and-0000ff-t-55127/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-apply-radialgradient-fill-with-stops-hsla-0-100-50-1-and-00ff0-55128",
+      "file": "load-an-svg-apply-radialgradient-fill-with-stops-hsla-0-100-50-1-and-00ff0-55128/load-an-svg-apply-radialgradient-fill-with-stops-hsla-0-100-50-1-and-00ff0-55128.cs",
+      "task_id": 55128,
+      "task": "Load an SVG, apply radialGradient fill with stops HSLA 0,100%,50%,1 and #00FF00 to new circle, then save.",
+      "outputs": [
+        "load-an-svg-apply-radialgradient-fill-with-stops-hsla-0-100-50-1-and-00ff0-55128/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-lineargradient-stop-color-values-to-change-the-last-stop-55109",
+      "file": "load-an-svg-edit-lineargradient-stop-color-values-to-change-the-last-stop-55109/load-an-svg-edit-lineargradient-stop-color-values-to-change-the-last-stop-55109.cs",
+      "task_id": 55109,
+      "task": "Load an SVG, edit linearGradient stop-color values to change the last stop to HSLA 120,100%,50%,0.8, then save.",
+      "outputs": [
+        "load-an-svg-edit-lineargradient-stop-color-values-to-change-the-last-stop-55109/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-lineargradient-stop-color-values-to-replace-the-first-sto-55108",
+      "file": "load-an-svg-edit-lineargradient-stop-color-values-to-replace-the-first-sto-55108/load-an-svg-edit-lineargradient-stop-color-values-to-replace-the-first-sto-55108.cs",
+      "task_id": 55108,
+      "task": "Load an SVG, edit linearGradient stop-color values to replace the first stop with hexadecimal #FF0000, then save.",
+      "outputs": [
+        "load-an-svg-edit-lineargradient-stop-color-values-to-replace-the-first-sto-55108/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-radialgradient-stop-color-values-to-update-the-middle-sto-55110",
+      "file": "load-an-svg-edit-radialgradient-stop-color-values-to-update-the-middle-sto-55110/load-an-svg-edit-radialgradient-stop-color-values-to-update-the-middle-sto-55110.cs",
+      "task_id": 55110,
+      "task": "Load an SVG, edit radialGradient stop-color values to update the middle stop to hexadecimal #00FFFF, then save.",
+      "outputs": [
+        "load-an-svg-edit-radialgradient-stop-color-values-to-update-the-middle-sto-55110/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-replace-gradient-stop-color-ffaa00-with-hexadecimal-00aaff-thr-55113",
+      "file": "load-an-svg-replace-gradient-stop-color-ffaa00-with-hexadecimal-00aaff-thr-55113/load-an-svg-replace-gradient-stop-color-ffaa00-with-hexadecimal-00aaff-thr-55113.cs",
+      "task_id": 55113,
+      "task": "Load an SVG, replace gradient stop-color #FFAA00 with hexadecimal #00AAFF throughout the file, then save.",
+      "outputs": [
+        "load-an-svg-replace-gradient-stop-color-ffaa00-with-hexadecimal-00aaff-thr-55113/outputs/output.svg",
+        "load-an-svg-replace-gradient-stop-color-ffaa00-with-hexadecimal-00aaff-thr-55113/outputs/source.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-artwork-svg-add-radial-gradient-rgnew-with-cx-30-cy-30-r-20-via-setat-55242",
+      "file": "load-artwork-svg-add-radial-gradient-rgnew-with-cx-30-cy-30-r-20-via-setat-55242/load-artwork-svg-add-radial-gradient-rgnew-with-cx-30-cy-30-r-20-via-setat-55242.cs",
+      "task_id": 55242,
+      "task": "Load artwork.svg, add radial gradient #rgNew with cx=\"30%\" cy=\"30%\" r=\"20%\" via SetAttribute, save artwork_radial.svg; create stop children at offsets 0 and 1, give them different colors, and reference the gradient from a visible shape's fill before saving.",
+      "outputs": [
+        "load-artwork-svg-add-radial-gradient-rgnew-with-cx-30-cy-30-r-20-via-setat-55242/outputs/artwork.svg",
+        "load-artwork-svg-add-radial-gradient-rgnew-with-cx-30-cy-30-r-20-via-setat-55242/outputs/artwork_radial.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-design-step1-svg-add-second-stop-to-linear-gradient-lgmulti-with-offs-55247",
+      "file": "load-design-step1-svg-add-second-stop-to-linear-gradient-lgmulti-with-offs-55247/load-design-step1-svg-add-second-stop-to-linear-gradient-lgmulti-with-offs-55247.cs",
+      "task_id": 55247,
+      "task": "Load design_step1.svg, add second stop to linear gradient #lgMulti with offset 0.5 and color #777777 using SetAttribute, save design_step2.svg.",
+      "outputs": [
+        "load-design-step1-svg-add-second-stop-to-linear-gradient-lgmulti-with-offs-55247/outputs/design_step1.svg",
+        "load-design-step1-svg-add-second-stop-to-linear-gradient-lgmulti-with-offs-55247/outputs/design_step2.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-design-step2-svg-add-third-stop-to-linear-gradient-lgmulti-offset-1-c-55248",
+      "file": "load-design-step2-svg-add-third-stop-to-linear-gradient-lgmulti-offset-1-c-55248/load-design-step2-svg-add-third-stop-to-linear-gradient-lgmulti-offset-1-c-55248.cs",
+      "task_id": 55248,
+      "task": "Load design_step2.svg, add third stop to linear gradient #lgMulti offset 1 color #FFFFFF via SetAttribute, save design_multi.svg.",
+      "outputs": [
+        "load-design-step2-svg-add-third-stop-to-linear-gradient-lgmulti-offset-1-c-55248/outputs/design_multi.svg",
+        "load-design-step2-svg-add-third-stop-to-linear-gradient-lgmulti-offset-1-c-55248/outputs/design_step2.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246",
+      "file": "load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246/load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246.cs",
+      "task_id": 55246,
+      "task": "Load design.svg, create linear gradient #lgMulti and set first stop offset 0 color #111111 via SetAttribute, save design_step1.svg; create stop children at offsets 0 and 1, give them different colors, and reference the gradient from a visible shape's fill before saving.",
+      "outputs": [
+        "load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246/outputs/design.svg",
+        "load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246/outputs/design_step1.svg",
+        "load-design-svg-create-linear-gradient-lgmulti-and-set-first-stop-offset-0-55246/outputs/design_step2.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-diagram-svg-create-new-lineargradient-element-with-id-newlinear-appen-55230",
+      "file": "load-diagram-svg-create-new-lineargradient-element-with-id-newlinear-appen-55230/load-diagram-svg-create-new-lineargradient-element-with-id-newlinear-appen-55230.cs",
+      "task_id": 55230,
+      "task": "Load diagram.svg, create new linearGradient element with id newLinear, append to <defs> using AppendChild, save newdefs.svg; create stop children at offsets 0 and 1, give them different colors, and reference the gradient from a visible shape's fill before saving.",
+      "outputs": [
+        "load-diagram-svg-create-new-lineargradient-element-with-id-newlinear-appen-55230/outputs/diagram.svg",
+        "load-diagram-svg-create-new-lineargradient-element-with-id-newlinear-appen-55230/outputs/newdefs.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-diagram-svg-find-radial-gradient-rga-select-its-first-stop-child-set-55227",
+      "file": "load-diagram-svg-find-radial-gradient-rga-select-its-first-stop-child-set-55227/load-diagram-svg-find-radial-gradient-rga-select-its-first-stop-child-set-55227.cs",
+      "task_id": 55227,
+      "task": "Load diagram.svg, find radial gradient rgA, select its first stop child, set stop-color to #00AAFF, and save updated.svg.",
+      "outputs": [
+        "load-diagram-svg-find-radial-gradient-rga-select-its-first-stop-child-set-55227/outputs/diagram.svg",
+        "load-diagram-svg-find-radial-gradient-rga-select-its-first-stop-child-set-55227/outputs/updated.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-diagram-svg-set-linear-gradient-lgnew-attributes-x1-10-y1-10-x2-90-y2-55243",
+      "file": "load-diagram-svg-set-linear-gradient-lgnew-attributes-x1-10-y1-10-x2-90-y2-55243/load-diagram-svg-set-linear-gradient-lgnew-attributes-x1-10-y1-10-x2-90-y2-55243.cs",
+      "task_id": 55243,
+      "task": "Load diagram.svg, set linear gradient #lgNew attributes x1=\"10%\" y1=\"10%\" x2=\"90%\" y2=\"90%\" via SetAttribute, save diagram_attrs.svg.",
+      "outputs": [
+        "load-diagram-svg-set-linear-gradient-lgnew-attributes-x1-10-y1-10-x2-90-y2-55243/outputs/diagram.svg",
+        "load-diagram-svg-set-linear-gradient-lgnew-attributes-x1-10-y1-10-x2-90-y2-55243/outputs/diagram_attrs.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-input-svg-find-linear-gradient-lg1-select-its-first-stop-child-set-st-55226",
+      "file": "load-input-svg-find-linear-gradient-lg1-select-its-first-stop-child-set-st-55226/load-input-svg-find-linear-gradient-lg1-select-its-first-stop-child-set-st-55226.cs",
+      "task_id": 55226,
+      "task": "Load input.svg, find linear gradient lg1, select its first stop child, set stop-color to #FF5733, and save edited.svg.",
+      "outputs": [
+        "load-input-svg-find-linear-gradient-lg1-select-its-first-stop-child-set-st-55226/outputs/edited.svg",
+        "load-input-svg-find-linear-gradient-lg1-select-its-first-stop-child-set-st-55226/outputs/input.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-layout-step1-svg-add-second-stop-to-radial-gradient-rgnew-with-offset-55234",
+      "file": "load-layout-step1-svg-add-second-stop-to-radial-gradient-rgnew-with-offset-55234/load-layout-step1-svg-add-second-stop-to-radial-gradient-rgnew-with-offset-55234.cs",
+      "task_id": 55234,
+      "task": "Load layout_step1.svg, add second stop to radial gradient #rgNew with offset 1 and stop-color #FEDCBA using SetAttribute, save layout_final.svg.",
+      "outputs": [
+        "load-layout-step1-svg-add-second-stop-to-radial-gradient-rgnew-with-offset-55234/outputs/layout_final.svg",
+        "load-layout-step1-svg-add-second-stop-to-radial-gradient-rgnew-with-offset-55234/outputs/layout_step1.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-layout-svg-insert-stop-element-into-radial-gradient-rgnew-with-offset-55233",
+      "file": "load-layout-svg-insert-stop-element-into-radial-gradient-rgnew-with-offset-55233/load-layout-svg-insert-stop-element-into-radial-gradient-rgnew-with-offset-55233.cs",
+      "task_id": 55233,
+      "task": "Load layout.svg, insert stop element into radial gradient #rgNew with offset 0 and stop-color #ABCDEF via SetAttribute, save layout_step1.svg.",
+      "outputs": [
+        "load-layout-svg-insert-stop-element-into-radial-gradient-rgnew-with-offset-55233/outputs/layout.svg",
+        "load-layout-svg-insert-stop-element-into-radial-gradient-rgnew-with-offset-55233/outputs/layout_step1.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-map-step1-svg-add-second-stop-to-linear-gradient-lgnew-with-color-222-55238",
+      "file": "load-map-step1-svg-add-second-stop-to-linear-gradient-lgnew-with-color-222-55238/load-map-step1-svg-add-second-stop-to-linear-gradient-lgnew-with-color-222-55238.cs",
+      "task_id": 55238,
+      "task": "Load map_step1.svg, add second stop to linear gradient #lgNew with color #222222 offset 1 using SetAttribute, save map_with_gradient.svg.",
+      "outputs": [
+        "load-map-step1-svg-add-second-stop-to-linear-gradient-lgnew-with-color-222-55238/outputs/map_step1.svg",
+        "load-map-step1-svg-add-second-stop-to-linear-gradient-lgnew-with-color-222-55238/outputs/map_with_gradient.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237",
+      "file": "load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237/load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237.cs",
+      "task_id": 55237,
+      "task": "Load map.svg, create linear gradient #lgNew with first stop color #111111 offset 0 via SetAttribute, save map_step1.svg; create stop children at offsets 0 and 1, give them different colors, and reference the gradient from a visible shape's fill before saving.",
+      "outputs": [
+        "load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237/outputs/map.svg",
+        "load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237/outputs/map_final.svg",
+        "load-map-svg-create-linear-gradient-lgnew-with-first-stop-color-111111-off-55237/outputs/map_step1.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-scene-svg-create-linear-gradient-lgcopy-with-stop-children-at-offsets-55241",
+      "file": "load-scene-svg-create-linear-gradient-lgcopy-with-stop-children-at-offsets-55241/load-scene-svg-create-linear-gradient-lgcopy-with-stop-children-at-offsets-55241.cs",
+      "task_id": 55241,
+      "task": "Load scene.svg, create linear gradient lgCopy with stop children at offsets 0 and 1 colored #CCCCCC and #FFFFFF, assign it to a rectangle's fill, and save SVG.",
+      "outputs": [
+        "load-scene-svg-create-linear-gradient-lgcopy-with-stop-children-at-offsets-55241/outputs/output.svg",
+        "load-scene-svg-create-linear-gradient-lgcopy-with-stop-children-at-offsets-55241/outputs/scene.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-a-specific-stop-color-in-a-gradient-using-getattribute-an-55185",
+      "file": "load-svg-replace-a-specific-stop-color-in-a-gradient-using-getattribute-an-55185/load-svg-replace-a-specific-stop-color-in-a-gradient-using-getattribute-an-55185.cs",
+      "task_id": 55185,
+      "task": "Load SVG, replace a specific stop-color in a gradient using GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-a-specific-stop-color-in-a-gradient-using-getattribute-an-55185/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-gradient-stop-color-values-matching-a-given-color-via-get-55165",
+      "file": "load-svg-replace-gradient-stop-color-values-matching-a-given-color-via-get-55165/load-svg-replace-gradient-stop-color-values-matching-a-given-color-via-get-55165.cs",
+      "task_id": 55165,
+      "task": "Load SVG, replace gradient stop-color values matching a given color via GetAttribute and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-gradient-stop-color-values-matching-a-given-color-via-get-55165/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-gradient-stop-colors-using-the-color-class-to-convert-for-55184",
+      "file": "load-svg-replace-gradient-stop-colors-using-the-color-class-to-convert-for-55184/load-svg-replace-gradient-stop-colors-using-the-color-class-to-convert-for-55184.cs",
+      "task_id": 55184,
+      "task": "Load SVG, replace gradient stop colors using the Color class to convert formats, then save.",
+      "outputs": [
+        "load-svg-replace-gradient-stop-colors-using-the-color-class-to-convert-for-55184/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "Aspose.Svg.Drawing",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-svg-replace-multiple-gradient-stop-colors-by-iterating-with-querysele-55186",
+      "file": "load-svg-replace-multiple-gradient-stop-colors-by-iterating-with-querysele-55186/load-svg-replace-multiple-gradient-stop-colors-by-iterating-with-querysele-55186.cs",
+      "task_id": 55186,
+      "task": "Load SVG, replace multiple gradient stop colors by iterating with QuerySelectorAll and SetAttribute, then save.",
+      "outputs": [
+        "load-svg-replace-multiple-gradient-stop-colors-by-iterating-with-querysele-55186/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.Collections.Generic"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "modify-radialgradient-cx-and-cy-attributes-to-center-it-within-a-rectangle-54956",
+      "file": "modify-radialgradient-cx-and-cy-attributes-to-center-it-within-a-rectangle-54956/modify-radialgradient-cx-and-cy-attributes-to-center-it-within-a-rectangle-54956.cs",
+      "task_id": 54956,
+      "task": "Modify radialGradient cx and cy attributes to center it within a rectangle, then save SVG.",
+      "outputs": [
+        "modify-radialgradient-cx-and-cy-attributes-to-center-it-within-a-rectangle-54956/outputs/modified.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-artwork-svg-select-linear-gradient-gradientx-via-queryselector-modify-55228",
+      "file": "open-artwork-svg-select-linear-gradient-gradientx-via-queryselector-modify-55228/open-artwork-svg-select-linear-gradient-gradientx-via-queryselector-modify-55228.cs",
+      "task_id": 55228,
+      "task": "Open artwork.svg, select linear gradient #gradientX via QuerySelector, modify first stop offset to 0.25 with SetAttribute, save result.svg.",
+      "outputs": [
+        "open-artwork-svg-select-linear-gradient-gradientx-via-queryselector-modify-55228/outputs/artwork.svg",
+        "open-artwork-svg-select-linear-gradient-gradientx-via-queryselector-modify-55228/outputs/result.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-design-svg-add-stop-child-to-gradient-lg2-with-offset-0-5-and-stop-co-55232",
+      "file": "open-design-svg-add-stop-child-to-gradient-lg2-with-offset-0-5-and-stop-co-55232/open-design-svg-add-stop-child-to-gradient-lg2-with-offset-0-5-and-stop-co-55232.cs",
+      "task_id": 55232,
+      "task": "Open design.svg, add stop child to gradient #lg2 with offset 0.5 and stop-color #123456 using SetAttribute, save design_updated.svg.",
+      "outputs": [
+        "open-design-svg-add-stop-child-to-gradient-lg2-with-offset-0-5-and-stop-co-55232/outputs/design.svg",
+        "open-design-svg-add-stop-child-to-gradient-lg2-with-offset-0-5-and-stop-co-55232/outputs/design_updated.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-layout-svg-modify-second-stop-color-in-linear-gradient-lg1-to-00aabb-55245",
+      "file": "open-layout-svg-modify-second-stop-color-in-linear-gradient-lg1-to-00aabb-55245/open-layout-svg-modify-second-stop-color-in-linear-gradient-lg1-to-00aabb-55245.cs",
+      "task_id": 55245,
+      "task": "Open layout.svg, modify second stop color in linear gradient #lg1 to #00AABB via SetAttribute, save layout_stop2.svg.",
+      "outputs": [
+        "open-layout-svg-modify-second-stop-color-in-linear-gradient-lg1-to-00aabb-55245/outputs/layout.svg",
+        "open-layout-svg-modify-second-stop-color-in-linear-gradient-lg1-to-00aabb-55245/outputs/layout_stop2.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Collections",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-vector-svg-edit-stop-colors-of-linear-gradient-save-modified-svg-as-v-55255",
+      "file": "open-vector-svg-edit-stop-colors-of-linear-gradient-save-modified-svg-as-v-55255/open-vector-svg-edit-stop-colors-of-linear-gradient-save-modified-svg-as-v-55255.cs",
+      "task_id": 55255,
+      "task": "Open vector.svg, edit stop colors of linear gradient, save modified SVG as vector_mod.svg.",
+      "outputs": [
+        "open-vector-svg-edit-stop-colors-of-linear-gradient-save-modified-svg-as-v-55255/outputs/vector.svg",
+        "open-vector-svg-edit-stop-colors-of-linear-gradient-save-modified-svg-as-v-55255/outputs/vector_mod.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-vector-svg-modify-radial-gradient-rg3-stop-offsets-to-0-2-and-0-8-usi-55240",
+      "file": "open-vector-svg-modify-radial-gradient-rg3-stop-offsets-to-0-2-and-0-8-usi-55240/open-vector-svg-modify-radial-gradient-rg3-stop-offsets-to-0-2-and-0-8-usi-55240.cs",
+      "task_id": 55240,
+      "task": "Open vector.svg, modify radial gradient #rg3 stop offsets to 0.2 and 0.8 using SetAttribute, save vector_offsets.svg.",
+      "outputs": [
+        "open-vector-svg-modify-radial-gradient-rg3-stop-offsets-to-0-2-and-0-8-usi-55240/outputs/vector.svg",
+        "open-vector-svg-modify-radial-gradient-rg3-stop-offsets-to-0-2-and-0-8-usi-55240/outputs/vector_offsets.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "open-vector-svg-set-linear-gradient-lg3-attributes-x1-0-y1-0-x2-100-y2-0-v-55235",
+      "file": "open-vector-svg-set-linear-gradient-lg3-attributes-x1-0-y1-0-x2-100-y2-0-v-55235/open-vector-svg-set-linear-gradient-lg3-attributes-x1-0-y1-0-x2-100-y2-0-v-55235.cs",
+      "task_id": 55235,
+      "task": "Open vector.svg, set linear gradient #lg3 attributes x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\" via SetAttribute, save vector_attrs.svg.",
+      "outputs": [
+        "open-vector-svg-set-linear-gradient-lg3-attributes-x1-0-y1-0-x2-100-y2-0-v-55235/outputs/vector.svg",
+        "open-vector-svg-set-linear-gradient-lg3-attributes-x1-0-y1-0-x2-100-y2-0-v-55235/outputs/vector_attrs.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "read-chart-svg-edit-linear-gradient-lg5-stop-colors-to-ff0000-and-00ff00-r-55239",
+      "file": "read-chart-svg-edit-linear-gradient-lg5-stop-colors-to-ff0000-and-00ff00-r-55239/read-chart-svg-edit-linear-gradient-lg5-stop-colors-to-ff0000-and-00ff00-r-55239.cs",
+      "task_id": 55239,
+      "task": "Read chart.svg, edit linear gradient #lg5 stop colors to #FF0000 and #00FF00 respectively via SetAttribute, save chart_colors.svg.",
+      "outputs": [
+        "read-chart-svg-edit-linear-gradient-lg5-stop-colors-to-ff0000-and-00ff00-r-55239/outputs/chart.svg",
+        "read-chart-svg-edit-linear-gradient-lg5-stop-colors-to-ff0000-and-00ff00-r-55239/outputs/chart_colors.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "read-illustration-svg-add-radialgradient-element-id-radialnew-inside-defs-55231",
+      "file": "read-illustration-svg-add-radialgradient-element-id-radialnew-inside-defs-55231/read-illustration-svg-add-radialgradient-element-id-radialnew-inside-defs-55231.cs",
+      "task_id": 55231,
+      "task": "Read illustration.svg, add radialGradient element id radialNew inside <defs> via AppendChild, save radial_added.svg; create stop children at offsets 0 and 1, give them different colors, and reference the gradient from a visible shape's fill before saving.",
+      "outputs": [
+        "read-illustration-svg-add-radialgradient-element-id-radialnew-inside-defs-55231/outputs/illustration.svg",
+        "read-illustration-svg-add-radialgradient-element-id-radialnew-inside-defs-55231/outputs/radial_added.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "read-map-svg-change-stop-color-of-first-stop-in-radial-gradient-rg1-to-ffa-55244",
+      "file": "read-map-svg-change-stop-color-of-first-stop-in-radial-gradient-rg1-to-ffa-55244/read-map-svg-change-stop-color-of-first-stop-in-radial-gradient-rg1-to-ffa-55244.cs",
+      "task_id": 55244,
+      "task": "Read map.svg, change stop-color of first stop in radial gradient #rg1 to #FFAA00 using SetAttribute, save map_stop1.svg.",
+      "outputs": [
+        "read-map-svg-change-stop-color-of-first-stop-in-radial-gradient-rg1-to-ffa-55244/outputs/map.svg",
+        "read-map-svg-change-stop-color-of-first-stop-in-radial-gradient-rg1-to-ffa-55244/outputs/map_stop1.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "read-scene-svg-modify-radial-gradient-rg2-attributes-cx-50-cy-50-r-40-usin-55236",
+      "file": "read-scene-svg-modify-radial-gradient-rg2-attributes-cx-50-cy-50-r-40-usin-55236/read-scene-svg-modify-radial-gradient-rg2-attributes-cx-50-cy-50-r-40-usin-55236.cs",
+      "task_id": 55236,
+      "task": "Read scene.svg, modify radial gradient #rg2 attributes cx=\"50%\" cy=\"50%\" r=\"40%\" using SetAttribute, save scene_modified.svg.",
+      "outputs": [
+        "read-scene-svg-modify-radial-gradient-rg2-attributes-cx-50-cy-50-r-40-usin-55236/outputs/scene.svg",
+        "read-scene-svg-modify-radial-gradient-rg2-attributes-cx-50-cy-50-r-40-usin-55236/outputs/scene_modified.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "read-scene-svg-query-radial-gradient-radial1-update-second-stop-offset-to-55229",
+      "file": "read-scene-svg-query-radial-gradient-radial1-update-second-stop-offset-to-55229/read-scene-svg-query-radial-gradient-radial1-update-second-stop-offset-to-55229.cs",
+      "task_id": 55229,
+      "task": "Read scene.svg, query radial gradient #radial1, update second stop offset to 0.75 using SetAttribute, write modified.svg.",
+      "outputs": [
+        "read-scene-svg-query-radial-gradient-radial1-update-second-stop-offset-to-55229/outputs/modified.svg",
+        "read-scene-svg-query-radial-gradient-radial1-update-second-stop-offset-to-55229/outputs/scene.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System",
+        "System.IO"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.QuerySelectorAll(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "set-gradienttransform-on-radialgradient-to-rotate-it-for-dynamic-effect-on-54947",
+      "file": "set-gradienttransform-on-radialgradient-to-rotate-it-for-dynamic-effect-on-54947/set-gradienttransform-on-radialgradient-to-rotate-it-for-dynamic-effect-on-54947.cs",
+      "task_id": 54947,
+      "task": "Set gradientTransform on radialGradient to rotate it for dynamic effect on a star, then save SVG.",
+      "outputs": [
+        "set-gradienttransform-on-radialgradient-to-rotate-it-for-dynamic-effect-on-54947/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "document.CreateElementNS(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "set-radialgradient-spreadmethod-to-pad-to-prevent-repeat-beyond-radius-the-54971",
+      "file": "set-radialgradient-spreadmethod-to-pad-to-prevent-repeat-beyond-radius-the-54971/set-radialgradient-spreadmethod-to-pad-to-prevent-repeat-beyond-radius-the-54971.cs",
+      "task_id": 54971,
+      "task": "Set radialGradient spreadMethod to pad to prevent repeat beyond radius, then save SVG.",
+      "outputs": [
+        "set-radialgradient-spreadmethod-to-pad-to-prevent-repeat-beyond-radius-the-54971/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Dom",
+        "System"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)"
+      ]
+    },
+    {
+      "name": "update-stop-color-attribute-of-a-gradient-stop-directly-via-builder-api-to-54948",
+      "file": "update-stop-color-attribute-of-a-gradient-stop-directly-via-builder-api-to-54948/update-stop-color-attribute-of-a-gradient-stop-directly-via-builder-api-to-54948.cs",
+      "task_id": 54948,
+      "task": "Update stop-color attribute of a gradient stop directly via Builder API to change gradient hue, then save.",
+      "outputs": [
+        "update-stop-color-attribute-of-a-gradient-stop-directly-via-builder-api-to-54948/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-create-a-circle-with-a-radial-gradient-fill-and-54677",
+      "file": "use-the-svg-builder-api-to-create-a-circle-with-a-radial-gradient-fill-and-54677/use-the-svg-builder-api-to-create-a-circle-with-a-radial-gradient-fill-and-54677.cs",
+      "task_id": 54677,
+      "task": "Use the SVG Builder API to create a circle with a radial gradient fill and save as builder_circle.svg.",
+      "outputs": [
+        "use-the-svg-builder-api-to-create-a-circle-with-a-radial-gradient-fill-and-54677/outputs/builder_circle.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-define-a-linear-gradient-and-apply-it-to-a-rect-54682",
+      "file": "use-the-svg-builder-api-to-define-a-linear-gradient-and-apply-it-to-a-rect-54682/use-the-svg-builder-api-to-define-a-linear-gradient-and-apply-it-to-a-rect-54682.cs",
+      "task_id": 54682,
+      "task": "Use the SVG Builder API to define a linear gradient and apply it to a rectangle, then save.",
+      "outputs": [
+        "use-the-svg-builder-api-to-define-a-linear-gradient-and-apply-it-to-a-rect-54682/outputs/linear-gradient.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    }
+  ]
+}

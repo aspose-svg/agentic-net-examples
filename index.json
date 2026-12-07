@@ -3,8 +3,8 @@
   "version": "26.9.0",
   "framework": "net10.0",
   "generated": "2026-12-07",
-  "total_examples": 686,
-  "total_categories": 6,
+  "total_examples": 737,
+  "total_categories": 7,
   "categories": [
     {
       "slug": "builders",
@@ -35,6 +35,11 @@
       "slug": "filters",
       "display_name": "Filters",
       "total": 97
+    },
+    {
+      "slug": "gradients",
+      "display_name": "Gradients",
+      "total": 51
     }
   ]
 }
