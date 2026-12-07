@@ -3,8 +3,8 @@ product: Aspose.SVG for .NET
 language: csharp
 framework: net10.0
 version: 26.9.0
-total_examples: 737
-categories: 7
+total_examples: 751
+categories: 8
 generated: 2026-12-07
 ---
 
@@ -20,7 +20,7 @@ generated: 2026-12-07
 | Repository | [aspose-svg/agentic-net-examples](https://github.com/aspose-svg/agentic-net-examples) |
 | Product | Aspose.SVG for .NET 26.9.0 |
 | Framework | net10.0 |
-| Examples | 737 in 7 categories |
+| Examples | 751 in 8 categories |
 
 ## Persona
 
@@ -99,9 +99,9 @@ The most used verified corrections across all categories:
 | `new SVGSaveOptions { VectorizeText = true }` | [Load an SVG, append a &lt;style&gt; element defining baseline shift and export to PDF; first save the outlined document with SVGSaveOptions.VectorizeText, then render the outlined document to a local PDF file.](conversion/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092/load-an-svg-append-a-style-element-defining-baseline-shift-and-export-to-p-55092.cs) |
 | `new ImageVectorizer(…)` | [Convert a PNG image to SVG with vectorization and save the SVG file.](conversion/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file/convert-a-png-image-to-svg-with-vectorization-and-save-the-svg-file.cs) |
 | `SVGOptimizer.Optimize(…)` | [Load an SVG file, edit markup to collapse whitespace, optimize the document, and save the result as SVGZ; use documented SVGOptimizer options for cleanup and SVGDocument.Save with SVGSaveFormat.SVGZ for compression.](conversion/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755/load-an-svg-file-edit-markup-to-collapse-whitespace-optimize-the-document-54755.cs) |
-| `new SvgRenderer() + renderer.Render(device, …)` | [Load a .svgz file with SVGDocument and render it directly to JPG, saving as output.jpg.](conversion/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-jpg-saving-as-54493/load-a-svgz-file-with-svgdocument-and-render-it-directly-to-jpg-saving-as-54493.cs) |
+| `new SvgRenderer() + renderer.Render(device, …)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
 | `new ImageDevice(…)` | [Load SVGZ file and render it to PNG using RenderTo with ImageDevice, then save the image.](conversion/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431/load-svgz-file-and-render-it-to-png-using-renderto-with-imagedevice-then-s-54431.cs) |
-| `new PdfDevice(…)` | [Load a local SVG document, configure page dimensions in PdfRenderingOptions, construct a PdfDevice with those options, call SVGDocument.RenderTo(device), and save the PDF.](conversion/load-a-local-svg-document-configure-page-dimensions-in-pdfrenderingoptions-54368/load-a-local-svg-document-configure-page-dimensions-in-pdfrenderingoptions-54368.cs) |
+| `new PdfDevice(…)` | [Load three SVG files, merge them into a single PDF document, and write the combined PDF to disk.](merging/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761/load-three-svg-files-merge-them-into-a-single-pdf-document-and-write-the-c-54761.cs) |
 | `document.QuerySelectorAll(…)` | [Load an SVG, select gradient stop children inside defs, update their stop-color attributes, and save.](colors/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196/load-an-svg-select-gradient-stop-children-inside-defs-update-their-stop-co-55196.cs) |
 | `document.GetElementById(…)` | [Apply inline style to a group element, then convert the SVG to PNG with the updated styling applied; save the resulting artifact to a local file.](conversion/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035/apply-inline-style-to-a-group-element-then-convert-the-svg-to-png-with-the-55035.cs) |
 | `document.Evaluate(…) (XPath)` | [Load a local SVG file, use XPath "//rect[@id='background']" to change fill to "#FFFFFF", and save.](colors/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666/load-a-local-svg-file-use-xpath-rect-id-background-to-change-fill-to-fffff-54666.cs) |
@@ -121,6 +121,7 @@ The most used verified corrections across all categories:
 | [Documents](documents/) | 68 | loading, saving and managing SVG documents and their external resources |
 | [Filters](filters/) | 97 | applying SVG filter effects such as blur, shadows, lighting and color matrices |
 | [Gradients](gradients/) | 51 | creating and editing linear and radial gradients |
+| [Merging](merging/) | 14 | combining several SVG documents into one output |
 
 ## Sample Input Files
 
@@ -138,4 +139,4 @@ Only examples that build, run and pass the output check are published.
 
 ---
 
-*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 737 examples · Updated 2026-12-07*
+*Maintained by [agent-aspose-svg-examples](https://github.com/agent-aspose-svg-examples) · 751 examples · Updated 2026-12-07*
