@@ -1,0 +1,799 @@
+{
+  "category": "paths",
+  "display_name": "Paths",
+  "product": "Aspose.SVG for .NET",
+  "version": "26.9.0",
+  "framework": "net10.0",
+  "total": 35,
+  "generated": "2026-12-07",
+  "common_pattern": "Create → build with the Builder API → Save",
+  "examples": [
+    {
+      "name": "add-a-c-segment-using-the-c-method-with-appropriate-control-points-assign-54904",
+      "file": "add-a-c-segment-using-the-c-method-with-appropriate-control-points-assign-54904/add-a-c-segment-using-the-c-method-with-appropriate-control-points-assign-54904.cs",
+      "task_id": 54904,
+      "task": "Add a C segment using the C method with appropriate control points; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "add-a-c-segment-using-the-c-method-with-appropriate-control-points-assign-54904/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "append-an-arc-segment-by-calling-the-a-method-with-radius-and-angle-parame-54906",
+      "file": "append-an-arc-segment-by-calling-the-a-method-with-radius-and-angle-parame-54906/append-an-arc-segment-by-calling-the-a-method-with-radius-and-angle-parame-54906.cs",
+      "task_id": 54906,
+      "task": "Append an Arc segment by calling the A method with radius and angle parameters; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "append-an-arc-segment-by-calling-the-a-method-with-radius-and-angle-parame-54906/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "apply-fluent-chaining-while-creating-a-path-with-m-l-and-z-assign-pathbuil-54913",
+      "file": "apply-fluent-chaining-while-creating-a-path-with-m-l-and-z-assign-pathbuil-54913/apply-fluent-chaining-while-creating-a-path-with-m-l-and-z-assign-pathbuil-54913.cs",
+      "task_id": 54913,
+      "task": "Apply fluent chaining while creating a path with M, L, and Z; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "apply-fluent-chaining-while-creating-a-path-with-m-l-and-z-assign-pathbuil-54913/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "attach-multiple-pathbuilder-instances-to-separate-path-elements-within-the-54923",
+      "file": "attach-multiple-pathbuilder-instances-to-separate-path-elements-within-the-54923/attach-multiple-pathbuilder-instances-to-separate-path-elements-within-the-54923.cs",
+      "task_id": 54923,
+      "task": "Attach multiple PathBuilder instances to separate <path> elements within the same SVG document; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "attach-multiple-pathbuilder-instances-to-separate-path-elements-within-the-54923/outputs/multiple-paths.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "attach-the-constructed-pathbuilder-to-a-path-element-using-svgpathelementb-54908",
+      "file": "attach-the-constructed-pathbuilder-to-a-path-element-using-svgpathelementb-54908/attach-the-constructed-pathbuilder-to-a-path-element-using-svgpathelementb-54908.cs",
+      "task_id": 54908,
+      "task": "Attach the constructed PathBuilder to a <path> element using SVGPathElementBuilder; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "attach-the-constructed-pathbuilder-to-a-path-element-using-svgpathelementb-54908/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "build-a-path-starting-with-m-then-an-arc-a-q-and-ending-with-z-assign-path-54925",
+      "file": "build-a-path-starting-with-m-then-an-arc-a-q-and-ending-with-z-assign-path-54925/build-a-path-starting-with-m-then-an-arc-a-q-and-ending-with-z-assign-path-54925.cs",
+      "task_id": 54925,
+      "task": "Build a path starting with M, then an Arc, a Q, and ending with Z; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "build-a-path-starting-with-m-then-an-arc-a-q-and-ending-with-z-assign-path-54925/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "build-an-svg-document-that-includes-a-text-element-following-a-custom-path-54919",
+      "file": "build-an-svg-document-that-includes-a-text-element-following-a-custom-path-54919/build-an-svg-document-that-includes-a-text-element-following-a-custom-path-54919.cs",
+      "task_id": 54919,
+      "task": "Build an SVG document that includes a text element following a custom path; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "build-an-svg-document-that-includes-a-text-element-following-a-custom-path-54919/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "build-an-svg-textpath-by-linking-a-text-element-to-a-pathbuilder-baseline-54911",
+      "file": "build-an-svg-textpath-by-linking-a-text-element-to-a-pathbuilder-baseline-54911/build-an-svg-textpath-by-linking-a-text-element-to-a-pathbuilder-baseline-54911.cs",
+      "task_id": 54911,
+      "task": "Build an SVG textPath by linking a <text> element to a PathBuilder baseline; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "build-an-svg-textpath-by-linking-a-text-element-to-a-pathbuilder-baseline-54911/outputs/textpath.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "close-the-current-path-by-invoking-z-to-create-a-sealed-shape-assign-pathb-54907",
+      "file": "close-the-current-path-by-invoking-z-to-create-a-sealed-shape-assign-pathb-54907/close-the-current-path-by-invoking-z-to-create-a-sealed-shape-assign-pathb-54907.cs",
+      "task_id": 54907,
+      "task": "Close the current path by invoking Z to create a sealed shape; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "close-the-current-path-by-invoking-z-to-create-a-sealed-shape-assign-pathb-54907/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "combine-a-q-segment-with-a-l-to-form-a-smooth-corner-shape-assign-pathbuil-54920",
+      "file": "combine-a-q-segment-with-a-l-to-form-a-smooth-corner-shape-assign-pathbuil-54920/combine-a-q-segment-with-a-l-to-form-a-smooth-corner-shape-assign-pathbuil-54920.cs",
+      "task_id": 54920,
+      "task": "Combine a Q segment with a L to form a smooth corner shape; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "combine-a-q-segment-with-a-l-to-form-a-smooth-corner-shape-assign-pathbuil-54920/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "combine-multiple-path-segments-on-the-same-pathbuilder-by-chaining-fluent-54909",
+      "file": "combine-multiple-path-segments-on-the-same-pathbuilder-by-chaining-fluent-54909/combine-multiple-path-segments-on-the-same-pathbuilder-by-chaining-fluent-54909.cs",
+      "task_id": 54909,
+      "task": "Combine multiple path segments on the same PathBuilder by chaining fluent commands; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "combine-multiple-path-segments-on-the-same-pathbuilder-by-chaining-fluent-54909/outputs/combined-path.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "combine-three-separate-pathbuilder-instances-into-a-single-g-group-using-n-54929",
+      "file": "combine-three-separate-pathbuilder-instances-into-a-single-g-group-using-n-54929/combine-three-separate-pathbuilder-instances-into-a-single-g-group-using-n-54929.cs",
+      "task_id": 54929,
+      "task": "Combine three separate PathBuilder instances into a single <g> group using nested builders; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "combine-three-separate-pathbuilder-instances-into-a-single-g-group-using-n-54929/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "construct-a-circle-approximation-path-using-multiple-c-segments-for-smooth-54918",
+      "file": "construct-a-circle-approximation-path-using-multiple-c-segments-for-smooth-54918/construct-a-circle-approximation-path-using-multiple-c-segments-for-smooth-54918.cs",
+      "task_id": 54918,
+      "task": "Construct a circle approximation path using multiple C segments for smooth curvature; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "construct-a-circle-approximation-path-using-multiple-c-segments-for-smooth-54918/outputs/circle-approx.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "construct-a-nonempty-svg-path-with-pathbuilder-add-it-with-svgsvgelementbu-54930",
+      "file": "construct-a-nonempty-svg-path-with-pathbuilder-add-it-with-svgsvgelementbu-54930/construct-a-nonempty-svg-path-with-pathbuilder-add-it-with-svgsvgelementbu-54930.cs",
+      "task_id": 54930,
+      "task": "Construct a nonempty SVG path with PathBuilder, add it with SVGSVGElementBuilder, build the document, and save SVG; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "construct-a-nonempty-svg-path-with-pathbuilder-add-it-with-svgsvgelementbu-54930/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-compound-shape-by-combining-a-c-curve-and-an-arc-segment-assign-p-54915",
+      "file": "create-a-compound-shape-by-combining-a-c-curve-and-an-arc-segment-assign-p-54915/create-a-compound-shape-by-combining-a-c-curve-and-an-arc-segment-assign-p-54915.cs",
+      "task_id": 54915,
+      "task": "Create a compound shape by combining a C curve and an Arc segment; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "create-a-compound-shape-by-combining-a-c-curve-and-an-arc-segment-assign-p-54915/outputs/compound-path.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-nested-svg-structure-where-an-inner-svgsvgelementbuilder-contains-54927",
+      "file": "create-a-nested-svg-structure-where-an-inner-svgsvgelementbuilder-contains-54927/create-a-nested-svg-structure-where-an-inner-svgsvgelementbuilder-contains-54927.cs",
+      "task_id": 54927,
+      "task": "Create a nested SVG structure where an inner SVGSVGElementBuilder contains its own PathBuilder; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "create-a-nested-svg-structure-where-an-inner-svgsvgelementbuilder-contains-54927/outputs/nested.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "create-a-path-that-includes-an-arc-followed-by-a-c-for-complex-contour-ass-54921",
+      "file": "create-a-path-that-includes-an-arc-followed-by-a-c-for-complex-contour-ass-54921/create-a-path-that-includes-an-arc-followed-by-a-c-for-complex-contour-ass-54921.cs",
+      "task_id": 54921,
+      "task": "Create a path that includes an Arc followed by a C for complex contour; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "create-a-path-that-includes-an-arc-followed-by-a-c-for-complex-contour-ass-54921/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-a-pathbuilder-within-the-svg-builder-and-call-m-to-set-the-start-po-54902",
+      "file": "create-a-pathbuilder-within-the-svg-builder-and-call-m-to-set-the-start-po-54902/create-a-pathbuilder-within-the-svg-builder-and-call-m-to-set-the-start-po-54902.cs",
+      "task_id": 54902,
+      "task": "Create a PathBuilder within the SVG builder and call M to set the start point; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "create-a-pathbuilder-within-the-svg-builder-and-call-m-to-set-the-start-po-54902/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "create-an-svgdocument-build-a-visible-triangular-path-with-pathbuilder-m-l-54901",
+      "file": "create-an-svgdocument-build-a-visible-triangular-path-with-pathbuilder-m-l-54901/create-an-svgdocument-build-a-visible-triangular-path-with-pathbuilder-m-l-54901.cs",
+      "task_id": 54901,
+      "task": "Create an SVGDocument, build a visible triangular path with PathBuilder.M, L and Z, attach it to the root, and save SVG; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "create-an-svgdocument-build-a-visible-triangular-path-with-pathbuilder-m-l-54901/outputs/triangle_builder.svg",
+        "create-an-svgdocument-build-a-visible-triangular-path-with-pathbuilder-m-l-54901/outputs/triangle_string.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "demonstrate-fluent-chaining-of-m-c-and-z-in-an-svg-file-assign-pathbuilder-54924",
+      "file": "demonstrate-fluent-chaining-of-m-c-and-z-in-an-svg-file-assign-pathbuilder-54924/demonstrate-fluent-chaining-of-m-c-and-z-in-an-svg-file-assign-pathbuilder-54924.cs",
+      "task_id": 54924,
+      "task": "Demonstrate fluent chaining of M, C, and Z in an SVG file; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "demonstrate-fluent-chaining-of-m-c-and-z-in-an-svg-file-assign-pathbuilder-54924/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "embed-a-g-group-element-containing-a-path-using-the-builder-within-builder-54917",
+      "file": "embed-a-g-group-element-containing-a-path-using-the-builder-within-builder-54917/embed-a-g-group-element-containing-a-path-using-the-builder-within-builder-54917.cs",
+      "task_id": 54917,
+      "task": "Embed a <g> group element containing a path using the Builder‑within‑builder pattern; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "embed-a-g-group-element-containing-a-path-using-the-builder-within-builder-54917/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "generate-a-polyline-shape-by-chaining-multiple-l-commands-on-a-pathbuilder-54922",
+      "file": "generate-a-polyline-shape-by-chaining-multiple-l-commands-on-a-pathbuilder-54922/generate-a-polyline-shape-by-chaining-multiple-l-commands-on-a-pathbuilder-54922.cs",
+      "task_id": 54922,
+      "task": "Generate a polyline shape by chaining multiple L commands on a PathBuilder; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "generate-a-polyline-shape-by-chaining-multiple-l-commands-on-a-pathbuilder-54922/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "generate-a-simple-triangle-by-defining-three-l-commands-and-closing-the-pa-54910",
+      "file": "generate-a-simple-triangle-by-defining-three-l-commands-and-closing-the-pa-54910/generate-a-simple-triangle-by-defining-three-l-commands-and-closing-the-pa-54910.cs",
+      "task_id": 54910,
+      "task": "Generate a simple triangle by defining three L commands and closing the path; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "generate-a-simple-triangle-by-defining-three-l-commands-and-closing-the-pa-54910/outputs/triangle.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "generate-an-svg-document-containing-both-a-triangle-and-a-b-zier-curve-usi-54916",
+      "file": "generate-an-svg-document-containing-both-a-triangle-and-a-b-zier-curve-usi-54916/generate-an-svg-document-containing-both-a-triangle-and-a-b-zier-curve-usi-54916.cs",
+      "task_id": 54916,
+      "task": "Generate an SVG document containing both a triangle and a Bézier curve using separate PathBuilders; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "generate-an-svg-document-containing-both-a-triangle-and-a-b-zier-curve-usi-54916/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "insert-a-q-segment-using-the-q-method-for-smooth-curve-creation-assign-pat-54905",
+      "file": "insert-a-q-segment-using-the-q-method-for-smooth-curve-creation-assign-pat-54905/insert-a-q-segment-using-the-q-method-for-smooth-curve-creation-assign-pat-54905.cs",
+      "task_id": 54905,
+      "task": "Insert a Q segment using the Q method for smooth curve creation; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "insert-a-q-segment-using-the-q-method-for-smooth-curve-creation-assign-pat-54905/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-a-local-svg-file-edit-path-data-of-a-specific-path-element-and-save",
+      "file": "load-a-local-svg-file-edit-path-data-of-a-specific-path-element-and-save/load-a-local-svg-file-edit-path-data-of-a-specific-path-element-and-save.cs",
+      "task_id": 54643,
+      "task": "Load a local SVG file, edit path data of a specific <path> element, and save.",
+      "outputs": [
+        "load-a-local-svg-file-edit-path-data-of-a-specific-path-element-and-save/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-edit-a-path-s-d-attribute-and-save-the-document-to-a-memory-st-54714",
+      "file": "load-an-svg-edit-a-path-s-d-attribute-and-save-the-document-to-a-memory-st-54714/load-an-svg-edit-a-path-s-d-attribute-and-save-the-document-to-a-memory-st-54714.cs",
+      "task_id": 54714,
+      "task": "Load an SVG, edit a path's d attribute, and save the document to a memory stream; write the resulting stream bytes to a local SVG file.",
+      "outputs": [
+        "load-an-svg-edit-a-path-s-d-attribute-and-save-the-document-to-a-memory-st-54714/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-update-an-existing-shape-s-path-data-and-save-to-a-memory-stre-54699",
+      "file": "load-an-svg-update-an-existing-shape-s-path-data-and-save-to-a-memory-stre-54699/load-an-svg-update-an-existing-shape-s-path-data-and-save-to-a-memory-stre-54699.cs",
+      "task_id": 54699,
+      "task": "Load an SVG, update an existing shape's path data, and save to a memory stream; write the resulting stream bytes to a local SVG file.",
+      "outputs": [
+        "load-an-svg-update-an-existing-shape-s-path-data-and-save-to-a-memory-stre-54699/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Saving",
+        "Aspose.Svg.Saving.ResourceHandlers",
+        "System",
+        "System.IO",
+        "System.Linq"
+      ],
+      "key_apis": [
+        "new SVGDocument(\"input.svg\")",
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "load-an-svg-update-the-d-attribute-of-a-complex-path-and-save-to-a-file",
+      "file": "load-an-svg-update-the-d-attribute-of-a-complex-path-and-save-to-a-file/load-an-svg-update-the-d-attribute-of-a-complex-path-and-save-to-a-file.cs",
+      "task_id": 54726,
+      "task": "Load an SVG, update the d attribute of a complex path, and save to a file.",
+      "outputs": [
+        "load-an-svg-update-the-d-attribute-of-a-complex-path-and-save-to-a-file/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [
+        "input.svg"
+      ],
+      "namespaces": [
+        "Aspose.Svg",
+        "System"
+      ],
+      "key_apis": [
+        "document.Save(…)",
+        "element.SetAttribute(…)"
+      ]
+    },
+    {
+      "name": "produce-an-svg-document-containing-a-textpath-linking-a-text-element-to-a-54928",
+      "file": "produce-an-svg-document-containing-a-textpath-linking-a-text-element-to-a-54928/produce-an-svg-document-containing-a-textpath-linking-a-text-element-to-a-54928.cs",
+      "task_id": 54928,
+      "task": "Produce an SVG document containing a textPath linking a <text> element to a triangular path; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "produce-an-svg-document-containing-a-textpath-linking-a-text-element-to-a-54928/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-l-to-draw-straight-lines-from-the-current-point-to-specified-coordinat-54903",
+      "file": "use-l-to-draw-straight-lines-from-the-current-point-to-specified-coordinat-54903/use-l-to-draw-straight-lines-from-the-current-point-to-specified-coordinat-54903.cs",
+      "task_id": 54903,
+      "task": "Use L to draw straight lines from the current point to specified coordinates; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "use-l-to-draw-straight-lines-from-the-current-point-to-specified-coordinat-54903/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-nested-builders-to-construct-a-complex-svg-containing-multiple-path-el-54912",
+      "file": "use-nested-builders-to-construct-a-complex-svg-containing-multiple-path-el-54912/use-nested-builders-to-construct-a-complex-svg-containing-multiple-path-el-54912.cs",
+      "task_id": 54912,
+      "task": "Use nested builders to construct a complex SVG containing multiple <path> elements; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "use-nested-builders-to-construct-a-complex-svg-containing-multiple-path-el-54912/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-pathbuilder-addpathsegment-to-add-valid-custom-svg-path-data-assign-pa-54914",
+      "file": "use-pathbuilder-addpathsegment-to-add-valid-custom-svg-path-data-assign-pa-54914/use-pathbuilder-addpathsegment-to-add-valid-custom-svg-path-data-assign-pa-54914.cs",
+      "task_id": 54914,
+      "task": "Use PathBuilder.AddPathSegment to add valid custom SVG path data, assign PathBuilder.Build() to a path's d attribute, and save SVG; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "use-pathbuilder-addpathsegment-to-add-valid-custom-svg-path-data-assign-pa-54914/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-svgpathelementbuilder-to-set-the-d-attribute-from-a-pathbuilder-contai-54926",
+      "file": "use-svgpathelementbuilder-to-set-the-d-attribute-from-a-pathbuilder-contai-54926/use-svgpathelementbuilder-to-set-the-d-attribute-from-a-pathbuilder-contai-54926.cs",
+      "task_id": 54926,
+      "task": "Use SVGPathElementBuilder to set the \"d\" attribute from a PathBuilder containing combined segments; assign PathBuilder.Build() to a path d attribute, attach the path to the SVG root, and save SVG.",
+      "outputs": [
+        "use-svgpathelementbuilder-to-set-the-d-attribute-from-a-pathbuilder-contai-54926/outputs/output.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    },
+    {
+      "name": "use-the-svg-builder-api-to-generate-a-path-with-complex-commands-and-save-54681",
+      "file": "use-the-svg-builder-api-to-generate-a-path-with-complex-commands-and-save-54681/use-the-svg-builder-api-to-generate-a-path-with-complex-commands-and-save-54681.cs",
+      "task_id": 54681,
+      "task": "Use the SVG Builder API to generate a path with complex commands and save as builder_path.svg.",
+      "outputs": [
+        "use-the-svg-builder-api-to-generate-a-path-with-complex-commands-and-save-54681/outputs/builder_path.svg"
+      ],
+      "left_out": [],
+      "inputs": [],
+      "namespaces": [
+        "Aspose.Svg",
+        "Aspose.Svg.Builder",
+        "System",
+        "System.Drawing"
+      ],
+      "key_apis": [
+        "new SVGDocument()",
+        "document.Save(…)",
+        "new SVGSVGElementBuilder()"
+      ]
+    }
+  ]
+}
