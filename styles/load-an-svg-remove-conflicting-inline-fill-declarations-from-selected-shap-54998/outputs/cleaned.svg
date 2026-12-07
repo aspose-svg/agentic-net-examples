@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text>
+  <rect id="r1" class="selected" x="10" y="10" width="50" height="50"/>
+  <circle id="c1" class="selected" cx="100" cy="50" r="30"/>
+  <ellipse id="e1" cx="150" cy="150" rx="20" ry="10"/>
+  <rect id="r2" x="120" y="120" width="40" height="40" fill="green"/>
+<style>.selected { fill: rgb(255, 0, 255); }</style></svg>

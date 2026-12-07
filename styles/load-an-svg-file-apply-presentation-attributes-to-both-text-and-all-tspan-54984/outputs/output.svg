@@ -1,0 +1,12 @@
+<!--version="1.0" encoding="UTF-8"--><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="200" viewBox="0 0 420 200"><text y="15" style="font-family:Times New Roman; font-size:15px; fill:red;" >Evaluation Only. Created with Aspose.SVG. Copyright 2018-2026 Aspose Pty Ltd.</text>
+  <defs>
+    <path id="curve1" d="M 20 160 Q 210 60 400 160"/>
+  </defs>
+  <text id="title" x="20" y="40" font-family="Arial" font-size="24" fill="red">SVG Text Sample</text>
+  <text id="body" x="20" y="80" font-family="Times New Roman" font-size="24" fill="red">
+    Plain text with <tspan id="highlight" fill="red" font-weight="bold" font-size="24">highlighted</tspan> words.
+  </text>
+  <text id="curvedText" font-family="Verdana" font-size="24" fill="red">
+    <textPath id="textPath1" xlink:href="#curve1">Text following a quadratic curve path</textPath>
+  </text>
+</svg>

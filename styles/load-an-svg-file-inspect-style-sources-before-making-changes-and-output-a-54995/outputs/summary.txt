@@ -1,0 +1,143 @@
+=== <style> Elements ===
+<style> content:
+.shape { stroke: #222222; stroke-width: 2; }
+    .label { font-family: Arial, sans-serif; font-size: 16px; fill: #333333; }
+
+Element: <svg> Id: root
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <title> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <desc> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <style> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <defs> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <linearGradient> Id: linearGradient1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <stop> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <stop> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <radialGradient> Id: radialGradient1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <stop> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <stop> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <filter> Id: blurFilter1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <feGaussianBlur> Id: (none)
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <rect> Id: background
+  No inline style attribute.
+  Presentation attributes:
+    fill="#f8f8f8"
+
+Element: <g> Id: shapesGroup
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <rect> Id: rect1
+  No inline style attribute.
+  Presentation attributes:
+    fill="url(#linearGradient1)"
+
+Element: <circle> Id: circle1
+  No inline style attribute.
+  Presentation attributes:
+    fill="url(#radialGradient1)"
+
+Element: <ellipse> Id: ellipse1
+  No inline style attribute.
+  Presentation attributes:
+    fill="#ffd700"
+
+Element: <line> Id: line1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <polyline> Id: polyline1
+  No inline style attribute.
+  Presentation attributes:
+    fill="none"
+
+Element: <polygon> Id: polygon1
+  No inline style attribute.
+  Presentation attributes:
+    fill="#9370db"
+
+Element: <path> Id: path1
+  No inline style attribute.
+  Presentation attributes:
+    fill="#ff6347"
+
+Element: <text> Id: text1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <tspan> Id: tspan1
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <g> Id: colorSamples
+  No inline style attribute.
+  No presentation attributes.
+
+Element: <rect> Id: swatchGray
+  No inline style attribute.
+  Presentation attributes:
+    fill="#CCCCCC"
+
+Element: <circle> Id: dotRed
+  No inline style attribute.
+  Presentation attributes:
+    fill="red"
+    stroke="black"
+
+Element: <circle> Id: dotGreen
+  No inline style attribute.
+  Presentation attributes:
+    fill="green"
+
+Element: <line> Id: lineBlack
+  No inline style attribute.
+  Presentation attributes:
+    stroke="black"
+
+Element: <line> Id: lineHex
+  No inline style attribute.
+  Presentation attributes:
+    stroke="#336699"
+
+Element: <rect> Id: swatchStyled
+  Inline style attribute:
+    style="fill: grey; stroke: #333333; stroke-width: 2"
+  No presentation attributes.
+
