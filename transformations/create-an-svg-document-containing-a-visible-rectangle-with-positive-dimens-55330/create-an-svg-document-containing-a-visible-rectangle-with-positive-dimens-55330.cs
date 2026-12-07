@@ -1,0 +1,50 @@
+// Task: Create an SVG document containing a visible rectangle with positive dimensions, set fill to blue,
+//       apply rotate via SetAttribute on the rectangle's transform attribute, then save; attach the
+//       rectangle to the SVG root and save a local SVG file.
+
+using System;
+using Aspose.Svg;
+
+class Program
+{
+    static void Main()
+    {
+        // SVG namespace URI
+        const string SvgNamespace = "http://www.w3.org/2000/svg";
+
+        // Create a new SVG document
+        using (SVGDocument document = new SVGDocument())
+        {
+            // Get the root <svg> element
+            SVGSVGElement svgRoot = document.RootElement;
+
+            // Create a <rect> element
+            SVGRectElement rect = (SVGRectElement)document.CreateElementNS(SvgNamespace, "rect");
+
+            // Set rectangle geometry (positive dimensions)
+            rect.X.BaseVal.Value = 50;   // x position
+            rect.Y.BaseVal.Value = 30;   // y position
+            rect.Width.BaseVal.Value = 120; // width
+            rect.Height.BaseVal.Value = 80; // height
+
+            // Set fill color to blue (different from default)
+            rect.SetAttribute("fill", "blue");
+
+            // Compute centre of the rectangle for rotation
+            double cx = rect.X.BaseVal.Value + rect.Width.BaseVal.Value / 2.0;
+            double cy = rect.Y.BaseVal.Value + rect.Height.BaseVal.Value / 2.0;
+
+            // Apply rotation about the rectangle's centre using SetAttribute on the transform attribute
+            rect.SetAttribute("transform", $"rotate(45, {cx}, {cy})");
+
+            // Attach the rectangle to the SVG root
+            svgRoot.AppendChild(rect);
+
+            // Save the SVG document to a local file
+            string outputPath = "output.svg";
+            document.Save(outputPath);
+
+            Console.WriteLine($"Saved {outputPath}");
+        }
+    }
+}

@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>
+  <g id='shapesGroup' transform='translate(30,40)'>
+    <rect x='10' y='10' width='50' height='50' fill='red' />
+  </g>
+</svg>
